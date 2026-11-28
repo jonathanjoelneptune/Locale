@@ -1,41 +1,30 @@
 {
-  "generatedAt": "2026-11-28T17:07:08.903Z",
+  "generatedAt": "2026-11-28T18:56:30.063Z",
   "run": {
-    "startedAt": "2026-11-28T17:06:31.979Z",
+    "startedAt": "2026-11-28T18:56:26.250Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 99,
       "retry": 193,
-      "cold": 564,
-      "lowValue": 598,
+      "cold": 565,
+      "lowValue": 597,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 564,
+        "cold-sample": 565,
         "food-evidence": 11,
-        "low-value": 598
+        "low-value": 597
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "el-cajon",
-        "name": "El Cajon",
-        "group": "east-county",
-        "gapScore": 100,
-        "equityPriority": 206,
-        "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: TimeoutError The operation was aborted due to timeout | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
-      }
-    ],
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -65,45 +54,64 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12990593672",
-        "name": "Bento & Noodles",
+        "key": "san-diego|osm|way|377357190",
+        "name": "Tivoli Bar and Grill",
+        "category": "bar",
+        "website": "https://tivoli-bar-and-grill.restaurants-world.net/",
+        "attempts": 12,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-05T18:56:26.776Z",
+        "checkedAt": "2026-11-28T18:56:26.516Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|13759930667",
+        "name": "Tree House",
         "category": "restaurant",
-        "website": "https://bentoeastlake.com/",
+        "website": "https://treehousesm.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Bento & Noodles (cold-sample)",
+          "detail": "Checked 1 page on Tree House (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-26T17:07:06.401Z",
-        "checkedAt": "2026-11-28T17:07:03.379Z"
+        "nextCheckAt": "2027-02-26T18:56:29.013Z",
+        "checkedAt": "2026-11-28T18:56:26.776Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|1873965694",
-        "name": "Okan Diner",
+        "key": "san-diego|osm|node|885175816",
+        "name": "Olive Garden",
         "category": "restaurant",
-        "website": "https://www.okanusa.com/diner-full-menu.html",
+        "website": "https://www.olivegarden.com/locations/ca/la-mesa/la-mesa/1301",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Okan Diner (low-value)",
+          "detail": "Checked 1 page on Olive Garden (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-12T17:07:08.867Z",
-        "checkedAt": "2026-11-28T17:07:03.378Z"
+        "nextCheckAt": "2027-01-12T18:56:30.014Z",
+        "checkedAt": "2026-11-28T18:56:26.562Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -115,6 +123,7 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
+      "event-likely": 1,
       "low-value": 1,
       "cold-sample": 1
     },
@@ -127,12 +136,14 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "kearny-mesa": 1,
-      "eastlake": 1
+      "gaslamp": 1,
+      "la-mesa": 1,
+      "sorrento-valley": 1
     },
     "probeGroupCounts": {
-      "north-central": 1,
-      "south-bay": 1
+      "central-core": 1,
+      "east-county": 1,
+      "north-central": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -258,68 +269,68 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 3,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-11-28T17:07:08.869Z",
-    "durationMs": 36890,
+    "failed": 3,
+    "finishedAt": "2026-11-28T18:56:30.016Z",
+    "durationMs": 3766,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 98,
+      "due": 97,
       "retry": 193,
-      "cold": 565,
-      "lowValue": 597,
+      "cold": 566,
+      "lowValue": 596,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 565,
+        "cold-sample": 566,
         "food-evidence": 11,
-        "low-value": 597
+        "low-value": 596
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://overpass-api.de/api/interpreter returned 502",
-        "lastStartedAt": "2026-11-28T17:06:32.033Z",
-        "lastFinishedAt": "2026-11-28T17:06:33.224Z",
-        "lastLatencyMs": 1191,
-        "cooldownUntil": 1795885623224,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-11-28T17:06:33.224Z",
-        "lastFinishedAt": "2026-11-28T17:06:48.225Z",
-        "lastLatencyMs": 15001,
-        "cooldownUntil": 1795885638225,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-11-28T17:06:48.225Z",
-        "lastFinishedAt": "2026-11-28T17:07:03.226Z",
-        "lastLatencyMs": 15001,
-        "cooldownUntil": 1795885653226,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -329,23 +340,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 98,
-      "coldCount": 565,
-      "lowValueCount": 597,
+      "dueCount": 97,
+      "coldCount": 566,
+      "lowValueCount": 596,
       "laneCounts": {
-        "cold-sample": 565,
+        "cold-sample": 566,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 11,
-        "low-value": 597
+        "low-value": 596
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 193,
         "needs-website": 824,
-        "cold": 565,
-        "candidate": 540
+        "cold": 566,
+        "candidate": 539
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -386,7 +397,7 @@
         "tracked": 13,
         "completed": 7,
         "failed": 6,
-        "sweptThisRun": 1
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
