@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T12:40:36.885Z",
+  "generatedAt": "2026-11-29T17:48:54.551Z",
   "run": {
-    "startedAt": "2026-11-29T12:40:34.648Z",
+    "startedAt": "2026-11-29T17:47:52.358Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 96,
-      "retry": 194,
+      "due": 98,
+      "retry": 195,
       "cold": 573,
       "lowValue": 589,
       "qualified": 20,
@@ -24,7 +24,29 @@
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "ok",
+        "candidateCount": 0,
+        "newCount": 0
+      },
+      {
+        "regionId": "san-diego",
+        "id": "la-mesa",
+        "name": "La Mesa",
+        "group": "east-county",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass.private.coffee/api/interpreter: TimeoutError The operation was aborted due to timeout | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +76,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12634692501",
-        "name": "Bankhead Mississippi Style Cooking",
+        "key": "san-diego|osm|node|9301845251",
+        "name": "Pho La Jolla",
         "category": "restaurant",
-        "website": "https://www.bankheadmsstyle.com/",
+        "website": "https://www.pholajolla.com/",
+        "attempts": 1,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Pho La Jolla (low-value)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-13T17:48:52.615Z",
+        "checkedAt": "2026-11-29T17:48:51.485Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|31843114",
+        "name": "BJ's",
+        "category": "restaurant",
+        "website": "https://www.bjsrestaurants.com/locations/ca/mission-valley",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Bankhead Mississippi Style Cooking (cold-sample)",
+          "detail": "Checked 1 page on BJ's (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-27T12:40:35.691Z",
-        "checkedAt": "2026-11-29T12:40:34.965Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|13111284301",
-        "name": "Pho Hut & Grill",
-        "category": "restaurant",
-        "website": "https://pho-hut-n-grill.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "low-value",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-11-30T12:40:36.838Z",
-        "checkedAt": "2026-11-29T12:40:34.920Z"
+        "nextCheckAt": "2027-02-27T17:48:54.501Z",
+        "checkedAt": "2026-11-29T17:48:51.487Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,12 +138,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "kearny-mesa": 1,
-      "la-presa": 1
+      "university-city-utc": 1,
+      "fashion-valley": 1
     },
     "probeGroupCounts": {
       "north-central": 1,
-      "east-county": 1
+      "central-west": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -250,65 +272,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-11-29T12:40:36.843Z",
-    "durationMs": 2195,
+    "finishedAt": "2026-11-29T17:48:54.503Z",
+    "durationMs": 62145,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 95,
+      "due": 97,
       "retry": 195,
-      "cold": 573,
-      "lowValue": 589,
+      "cold": 574,
+      "lowValue": 588,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 573,
+        "cold-sample": 574,
         "food-evidence": 11,
-        "low-value": 589
+        "low-value": 588
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-11-29T17:47:52.439Z",
+        "lastFinishedAt": "2026-11-29T17:48:07.443Z",
+        "lastLatencyMs": 15004,
+        "cooldownUntil": 1795974517442,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
-        "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "attempts": 2,
+        "successes": 1,
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-11-29T17:48:21.295Z",
+        "lastFinishedAt": "2026-11-29T17:48:36.294Z",
+        "lastLatencyMs": 14999,
+        "cooldownUntil": 1795974546294,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-11-29T17:48:36.294Z",
+        "lastFinishedAt": "2026-11-29T17:48:51.295Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1795974561295,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,23 +340,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 95,
-      "coldCount": 573,
-      "lowValueCount": 589,
+      "dueCount": 97,
+      "coldCount": 574,
+      "lowValueCount": 588,
       "laneCounts": {
-        "cold-sample": 573,
+        "cold-sample": 574,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 11,
-        "low-value": 589
+        "low-value": 588
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 195,
         "needs-website": 824,
-        "cold": 573,
-        "candidate": 530
+        "cold": 574,
+        "candidate": 529
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -372,10 +394,10 @@
       },
       "coverageAreaSweeps": {
         "version": 2,
-        "tracked": 13,
-        "completed": 7,
+        "tracked": 14,
+        "completed": 8,
         "failed": 6,
-        "sweptThisRun": 0
+        "sweptThisRun": 2
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
