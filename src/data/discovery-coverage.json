@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-11-30T12:14:20.582Z",
+  "generatedAt": "2026-11-30T16:00:05.674Z",
   "run": {
-    "startedAt": "2026-11-30T12:14:08.394Z",
+    "startedAt": "2026-11-30T15:59:33.289Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 99,
+      "due": 98,
       "retry": 195,
-      "cold": 581,
-      "lowValue": 582,
+      "cold": 582,
+      "lowValue": 581,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 581,
+        "cold-sample": 582,
         "food-evidence": 10,
-        "low-value": 582
+        "low-value": 581
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "el-cajon",
+        "name": "El Cajon",
+        "group": "east-county",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: TimeoutError The operation was aborted due to timeout | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12105328075",
-        "name": "Prime Grill",
+        "key": "san-diego|osm|node|1557790060",
+        "name": "PT Eatery",
         "category": "restaurant",
-        "website": "https://www.kprimegrill.com/",
+        "website": "https://www.pteatery.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Prime Grill (low-value)",
+          "detail": "Checked 1 page on PT Eatery (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-14T12:14:10.091Z",
-        "checkedAt": "2026-11-30T12:14:08.601Z"
+        "nextCheckAt": "2027-01-14T16:00:05.549Z",
+        "checkedAt": "2026-11-30T16:00:04.454Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|8046167929",
-        "name": "The Clubhouse Grill",
+        "key": "san-diego|osm|node|12122650419",
+        "name": "Chef Zhu Chinese Cuisine",
         "category": "restaurant",
-        "website": "https://www.fairmont.com/san-diego/dining/the-clubhouse-grill/",
+        "website": "https://www.chefzhusd.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on The Clubhouse Grill (cold-sample)",
+          "detail": "Checked 1 page on Chef Zhu Chinese Cuisine (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-28T12:14:20.543Z",
-        "checkedAt": "2026-11-30T12:14:08.675Z"
+        "nextCheckAt": "2027-02-28T16:00:05.578Z",
+        "checkedAt": "2026-11-30T16:00:04.456Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -117,7 +128,7 @@
     },
     "probeAreaCounts": {
       "convoy": 1,
-      "carmel-valley": 1
+      "torrey-highlands": 1
     },
     "probeGroupCounts": {
       "north-central": 2
@@ -249,65 +260,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-11-30T12:14:20.545Z",
-    "durationMs": 12151,
+    "finishedAt": "2026-11-30T16:00:05.644Z",
+    "durationMs": 32355,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 98,
+      "due": 97,
       "retry": 195,
-      "cold": 582,
-      "lowValue": 581,
+      "cold": 583,
+      "lowValue": 580,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 582,
+        "cold-sample": 583,
         "food-evidence": 10,
-        "low-value": 581
+        "low-value": 580
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-11-30T15:59:33.480Z",
+        "lastFinishedAt": "2026-11-30T15:59:34.331Z",
+        "lastLatencyMs": 851,
+        "cooldownUntil": 1796054404331,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-11-30T15:59:34.331Z",
+        "lastFinishedAt": "2026-11-30T15:59:49.331Z",
+        "lastLatencyMs": 15000,
+        "cooldownUntil": 1796054419331,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-11-30T15:59:49.331Z",
+        "lastFinishedAt": "2026-11-30T16:00:04.331Z",
+        "lastLatencyMs": 15000,
+        "cooldownUntil": 1796054434331,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -317,23 +328,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 98,
-      "coldCount": 582,
-      "lowValueCount": 581,
+      "dueCount": 97,
+      "coldCount": 583,
+      "lowValueCount": 580,
       "laneCounts": {
-        "cold-sample": 582,
+        "cold-sample": 583,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 10,
-        "low-value": 581
+        "low-value": 580
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 195,
         "needs-website": 824,
-        "cold": 582,
-        "candidate": 521
+        "cold": 583,
+        "candidate": 520
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -374,7 +385,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
