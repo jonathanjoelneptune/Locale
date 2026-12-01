@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-01T02:21:29.351Z",
+  "generatedAt": "2026-12-01T07:12:12.254Z",
   "run": {
-    "startedAt": "2026-12-01T02:21:16.697Z",
+    "startedAt": "2026-12-01T07:11:23.362Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 99,
+      "due": 97,
       "retry": 195,
-      "cold": 585,
-      "lowValue": 578,
+      "cold": 586,
+      "lowValue": 577,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 585,
+        "cold-sample": 586,
         "food-evidence": 10,
-        "low-value": 578
+        "low-value": 577
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: TimeoutError The operation was aborted due to timeout | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,64 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|1974495839",
-        "name": "Uptown Tavern",
-        "category": "bar",
-        "website": "https://www.uptowntavernsd.com/",
-        "attempts": 5,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Uptown Tavern (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-29T02:21:18.231Z",
-        "checkedAt": "2026-12-01T02:21:16.899Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|9061017518",
-        "name": "Cucina Basilico",
+        "key": "san-diego|osm|node|11485728759",
+        "name": "El Pueblo",
         "category": "restaurant",
-        "website": "https://www.cucinabasilico.com/",
+        "website": "https://elpueblomex.com/locations/el-pueblo-mexican-food-in-carmel-valley/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Cucina Basilico (cold-sample)",
+          "detail": "Checked 2 pages on El Pueblo (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-01T02:21:19.160Z",
-        "checkedAt": "2026-12-01T02:21:18.231Z"
+        "nextCheckAt": "2027-03-01T07:12:09.551Z",
+        "checkedAt": "2026-12-01T07:12:08.540Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|7723071343",
-        "name": "Raki Raki Ramen",
+        "key": "san-diego|osm|node|12838470250",
+        "name": "Ramen Nagi",
         "category": "restaurant",
-        "website": "https://rakirakiramen.com/",
+        "website": "https://www.ramennagiusa.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Raki Raki Ramen (low-value)",
+          "detail": "Checked 1 page on Ramen Nagi (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-15T02:21:29.291Z",
-        "checkedAt": "2026-12-01T02:21:16.935Z"
+        "nextCheckAt": "2027-01-15T07:12:12.223Z",
+        "checkedAt": "2026-12-01T07:12:08.538Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -123,7 +115,6 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 1,
       "low-value": 1,
       "cold-sample": 1
     },
@@ -136,12 +127,10 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "hillcrest": 1,
-      "convoy": 1,
-      "tierrasanta": 1
+      "university-city-utc": 1,
+      "pacific-highlands-ranch": 1
     },
     "probeGroupCounts": {
-      "uptown-midcity": 1,
       "north-central": 2
     },
     "coverageEquity": {
@@ -206,7 +195,7 @@
             "zeroEventAreas": 15,
             "passRate": 0,
             "averageGapScore": 87.73684210526316,
-            "averageEvents": 19.42105263157895,
+            "averageEvents": 19,
             "averageVenues": 2.0526315789473686,
             "deficitScore": 93.60263157894737
           },
@@ -268,68 +257,68 @@
         "groups": {}
       }
     },
-    "probed": 3,
+    "probed": 2,
     "promoted": 0,
-    "failed": 3,
-    "finishedAt": "2026-12-01T02:21:29.312Z",
-    "durationMs": 12615,
+    "failed": 2,
+    "finishedAt": "2026-12-01T07:12:12.225Z",
+    "durationMs": 48863,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 97,
+      "due": 96,
       "retry": 195,
-      "cold": 586,
-      "lowValue": 577,
+      "cold": 587,
+      "lowValue": 576,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 586,
+        "cold-sample": 587,
         "food-evidence": 10,
-        "low-value": 577
+        "low-value": 576
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-01T07:11:23.410Z",
+        "lastFinishedAt": "2026-12-01T07:11:38.412Z",
+        "lastLatencyMs": 15002,
+        "cooldownUntil": 1796109128412,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-01T07:11:38.412Z",
+        "lastFinishedAt": "2026-12-01T07:11:53.413Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1796109143413,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-01T07:11:53.413Z",
+        "lastFinishedAt": "2026-12-01T07:12:08.414Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1796109158414,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -339,23 +328,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 97,
-      "coldCount": 586,
-      "lowValueCount": 577,
+      "dueCount": 96,
+      "coldCount": 587,
+      "lowValueCount": 576,
       "laneCounts": {
-        "cold-sample": 586,
+        "cold-sample": 587,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 10,
-        "low-value": 577
+        "low-value": 576
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 195,
         "needs-website": 824,
-        "cold": 586,
-        "candidate": 517
+        "cold": 587,
+        "candidate": 516
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -396,7 +385,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
