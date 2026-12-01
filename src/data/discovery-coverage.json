@@ -1,41 +1,30 @@
 {
-  "generatedAt": "2026-12-01T15:50:36.577Z",
+  "generatedAt": "2026-12-01T19:35:07.330Z",
   "run": {
-    "startedAt": "2026-12-01T15:50:01.507Z",
+    "startedAt": "2026-12-01T19:35:05.032Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 100,
+      "due": 99,
       "retry": 195,
-      "cold": 587,
-      "lowValue": 576,
+      "cold": 588,
+      "lowValue": 575,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 587,
+        "cold-sample": 588,
         "food-evidence": 10,
-        "low-value": 576
+        "low-value": 575
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "convoy",
-        "name": "Convoy District",
-        "group": "north-central",
-        "gapScore": 100,
-        "equityPriority": 206,
-        "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: TimeoutError The operation was aborted due to timeout | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
-      }
-    ],
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -65,45 +54,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31818413",
-        "name": "Red O Taste of Mexico",
+        "key": "san-diego|osm|node|655432503",
+        "name": "Regents Pizzeria",
         "category": "restaurant",
-        "website": "https://www.redorestaurant.com/",
+        "website": "https://www.regentspizza.com/",
         "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Red O Taste of Mexico (low-value)",
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-15T15:50:34.055Z",
-        "checkedAt": "2026-12-01T15:50:32.595Z"
+        "nextCheckAt": "2026-12-02T19:35:05.682Z",
+        "checkedAt": "2026-12-01T19:35:05.243Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31842962",
-        "name": "Piatti",
+        "key": "san-diego|osm|node|12660709350",
+        "name": "Shore Rider",
         "category": "restaurant",
-        "website": "https://lajolla.piatti.com/",
+        "website": "http://www.shoreridersd.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Piatti (cold-sample)",
+          "detail": "Checked 3 pages on Shore Rider (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-01T15:50:36.534Z",
-        "checkedAt": "2026-12-01T15:50:32.597Z"
+        "nextCheckAt": "2027-03-01T19:35:07.290Z",
+        "checkedAt": "2026-12-01T19:35:05.293Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -260,13 +249,13 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-01T15:50:36.541Z",
-    "durationMs": 35034,
+    "finishedAt": "2026-12-01T19:35:07.292Z",
+    "durationMs": 2260,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 99,
-      "retry": 195,
+      "due": 98,
+      "retry": 196,
       "cold": 588,
       "lowValue": 575,
       "qualified": 20,
@@ -283,42 +272,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://overpass-api.de/api/interpreter returned 502",
-        "lastStartedAt": "2026-12-01T15:50:01.571Z",
-        "lastFinishedAt": "2026-12-01T15:50:02.443Z",
-        "lastLatencyMs": 872,
-        "cooldownUntil": 1796140232443,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-12-01T15:50:02.443Z",
-        "lastFinishedAt": "2026-12-01T15:50:17.444Z",
-        "lastLatencyMs": 15001,
-        "cooldownUntil": 1796140247444,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-12-01T15:50:17.444Z",
-        "lastFinishedAt": "2026-12-01T15:50:32.445Z",
-        "lastLatencyMs": 15001,
-        "cooldownUntil": 1796140262445,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -328,7 +317,7 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 99,
+      "dueCount": 98,
       "coldCount": 588,
       "lowValueCount": 575,
       "laneCounts": {
@@ -341,10 +330,10 @@
       },
       "statusCounts": {
         "qualified": 20,
-        "retry": 195,
+        "retry": 196,
         "needs-website": 824,
         "cold": 588,
-        "candidate": 515
+        "candidate": 514
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -385,7 +374,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 1
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
