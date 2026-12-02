@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-02T13:46:15.769Z",
+  "generatedAt": "2026-12-02T15:45:28.602Z",
   "run": {
-    "startedAt": "2026-12-02T13:46:10.884Z",
+    "startedAt": "2026-12-02T15:45:21.058Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 105,
+      "due": 106,
       "retry": 197,
-      "cold": 590,
-      "lowValue": 572,
+      "cold": 591,
+      "lowValue": 571,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 590,
+        "cold-sample": 591,
         "food-evidence": 11,
-        "low-value": 572
+        "low-value": 571
       }
     },
     "seededFromRegistry": 0,
@@ -58,41 +58,79 @@
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12125587992",
-        "name": "Shan Xi Magic Kitchen",
-        "category": "restaurant",
-        "website": "https://www.shanximagickitchen.com/",
-        "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "key": "san-diego|osm|way|498782115",
+        "name": "The Whiskey House",
+        "category": "observed-venue",
+        "website": "https://www.thewhiskeyhousesd.com/",
+        "attempts": 9,
+        "status": "retry",
+        "probeLane": "exploratory",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Shan Xi Magic Kitchen (low-value)",
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-16T13:46:12.272Z",
-        "checkedAt": "2026-12-02T13:46:11.094Z"
+        "nextCheckAt": "2026-12-09T15:45:22.049Z",
+        "checkedAt": "2026-12-02T15:45:21.474Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|959856801",
-        "name": "Family House of Pancakes",
+        "key": "san-diego|osm|node|6549507497",
+        "name": "Border X Brewing",
+        "category": "bar",
+        "website": "https://borderxbrewing.com/",
+        "attempts": 8,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 520",
+          "statusCode": 520
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-09T15:45:22.826Z",
+        "checkedAt": "2026-12-02T15:45:21.338Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|596061014",
+        "name": "Filippi’s Pizza Grotto Chula Vista",
         "category": "restaurant",
-        "website": "https://www.familyhouseofpancakes.com/",
+        "website": "https://realcheesepizza.com/chula-vista",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Family House of Pancakes (cold-sample)",
+          "detail": "Checked 1 page on Filippi’s Pizza Grotto Chula Vista (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-02T13:46:15.727Z",
-        "checkedAt": "2026-12-02T13:46:11.135Z"
+        "nextCheckAt": "2027-03-02T15:45:24.235Z",
+        "checkedAt": "2026-12-02T15:45:22.826Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|12585797801",
+        "name": "Shawarma Guys",
+        "category": "restaurant",
+        "website": "https://theshawarmaguys.com/",
+        "attempts": 1,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Shawarma Guys (low-value)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-16T15:45:28.550Z",
+        "checkedAt": "2026-12-02T15:45:22.049Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -104,6 +142,8 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
+      "event-likely": 1,
+      "exploratory": 1,
       "low-value": 1,
       "cold-sample": 1
     },
@@ -116,12 +156,15 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "convoy": 1,
+      "barrio-logan": 1,
+      "columbia-district": 1,
+      "la-mesa": 1,
       "downtown-chula-vista": 1
     },
     "probeGroupCounts": {
-      "north-central": 1,
-      "south-bay": 1
+      "south-bay": 2,
+      "central-core": 1,
+      "east-county": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -247,27 +290,27 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 4,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-12-02T13:46:15.729Z",
-    "durationMs": 4845,
+    "failed": 4,
+    "finishedAt": "2026-12-02T15:45:28.565Z",
+    "durationMs": 7507,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 104,
+      "due": 103,
       "retry": 197,
-      "cold": 591,
-      "lowValue": 571,
+      "cold": 592,
+      "lowValue": 570,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 591,
+        "cold-sample": 592,
         "food-evidence": 11,
-        "low-value": 571
+        "low-value": 570
       }
     },
     "overpassEndpoints": [
@@ -318,23 +361,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 104,
-      "coldCount": 591,
-      "lowValueCount": 571,
+      "dueCount": 103,
+      "coldCount": 592,
+      "lowValueCount": 570,
       "laneCounts": {
-        "cold-sample": 591,
+        "cold-sample": 592,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 11,
-        "low-value": 571
+        "low-value": 570
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 197,
         "needs-website": 824,
-        "cold": 591,
-        "candidate": 510
+        "cold": 592,
+        "candidate": 509
       },
       "categoryCounts": {
         "nightclub": 8,
