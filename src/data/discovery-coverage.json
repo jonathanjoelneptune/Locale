@@ -1,30 +1,52 @@
 {
-  "generatedAt": "2026-12-02T15:45:28.602Z",
+  "generatedAt": "2026-12-03T05:29:37.735Z",
   "run": {
-    "startedAt": "2026-12-02T15:45:21.058Z",
+    "startedAt": "2026-12-03T05:28:40.860Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 106,
+      "due": 107,
       "retry": 197,
-      "cold": 591,
-      "lowValue": 571,
+      "cold": 592,
+      "lowValue": 570,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 591,
+        "cold-sample": 592,
         "food-evidence": 11,
-        "low-value": 571
+        "low-value": 570
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "ok",
+        "candidateCount": 0,
+        "newCount": 0
+      },
+      {
+        "regionId": "san-diego",
+        "id": "el-cajon",
+        "name": "El Cajon",
+        "group": "east-county",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass.private.coffee/api/interpreter: TimeoutError The operation was aborted due to timeout | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,83 +76,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|498782115",
-        "name": "The Whiskey House",
-        "category": "observed-venue",
-        "website": "https://www.thewhiskeyhousesd.com/",
-        "attempts": 9,
-        "status": "retry",
-        "probeLane": "exploratory",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-09T15:45:22.049Z",
-        "checkedAt": "2026-12-02T15:45:21.474Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|6549507497",
-        "name": "Border X Brewing",
-        "category": "bar",
-        "website": "https://borderxbrewing.com/",
-        "attempts": 8,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 520",
-          "statusCode": 520
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-09T15:45:22.826Z",
-        "checkedAt": "2026-12-02T15:45:21.338Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|596061014",
-        "name": "Filippi’s Pizza Grotto Chula Vista",
+        "key": "san-diego|osm|node|11640068570",
+        "name": "Signature Thai Cuisine",
         "category": "restaurant",
-        "website": "https://realcheesepizza.com/chula-vista",
-        "attempts": 2,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Filippi’s Pizza Grotto Chula Vista (cold-sample)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-03-02T15:45:24.235Z",
-        "checkedAt": "2026-12-02T15:45:22.826Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|12585797801",
-        "name": "Shawarma Guys",
-        "category": "restaurant",
-        "website": "https://theshawarmaguys.com/",
+        "website": "https://signaturethaicuisine.com/",
         "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Shawarma Guys (low-value)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-16T15:45:28.550Z",
-        "checkedAt": "2026-12-02T15:45:22.049Z"
+        "nextCheckAt": "2026-12-06T05:29:37.580Z",
+        "checkedAt": "2026-12-03T05:29:37.325Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|9215079095",
+        "name": "Metl Bar Restaurant -Gaslamp",
+        "category": "restaurant",
+        "website": "https://metlsd.com/",
+        "attempts": 4,
+        "status": "retry",
+        "probeLane": "food-evidence",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-31T05:29:37.661Z",
+        "checkedAt": "2026-12-03T05:29:37.323Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -142,10 +126,8 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 1,
-      "exploratory": 1,
-      "low-value": 1,
-      "cold-sample": 1
+      "cold-sample": 1,
+      "low-value": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -156,13 +138,10 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "barrio-logan": 1,
-      "columbia-district": 1,
-      "la-mesa": 1,
-      "downtown-chula-vista": 1
+      "cortez-hill": 1,
+      "la-mesa": 1
     },
     "probeGroupCounts": {
-      "south-bay": 2,
       "central-core": 1,
       "east-county": 1
     },
@@ -228,7 +207,7 @@
             "zeroEventAreas": 15,
             "passRate": 0,
             "averageGapScore": 87.73684210526316,
-            "averageEvents": 17.157894736842106,
+            "averageEvents": 16.105263157894736,
             "averageVenues": 2.0526315789473686,
             "deficitScore": 93.60263157894737
           },
@@ -290,17 +269,17 @@
         "groups": {}
       }
     },
-    "probed": 4,
+    "probed": 2,
     "promoted": 0,
-    "failed": 4,
-    "finishedAt": "2026-12-02T15:45:28.565Z",
-    "durationMs": 7507,
+    "failed": 2,
+    "finishedAt": "2026-12-03T05:29:37.684Z",
+    "durationMs": 56824,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 103,
-      "retry": 197,
-      "cold": 592,
+      "due": 106,
+      "retry": 199,
+      "cold": 591,
       "lowValue": 570,
       "qualified": 20,
       "needsWebsite": 933,
@@ -308,50 +287,50 @@
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 592,
-        "food-evidence": 11,
+        "cold-sample": 591,
+        "food-evidence": 12,
         "low-value": 570
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-03T05:28:41.054Z",
+        "lastFinishedAt": "2026-12-03T05:28:56.057Z",
+        "lastLatencyMs": 15003,
+        "cooldownUntil": 1796275766057,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
-        "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "attempts": 2,
+        "successes": 1,
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-03T05:29:07.172Z",
+        "lastFinishedAt": "2026-12-03T05:29:22.173Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1796275792173,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-03T05:29:22.173Z",
+        "lastFinishedAt": "2026-12-03T05:29:37.173Z",
+        "lastLatencyMs": 15000,
+        "cooldownUntil": 1796275807173,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -361,23 +340,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 103,
-      "coldCount": 592,
+      "dueCount": 106,
+      "coldCount": 591,
       "lowValueCount": 570,
       "laneCounts": {
-        "cold-sample": 592,
+        "cold-sample": 591,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
-        "food-evidence": 11,
+        "food-evidence": 12,
         "low-value": 570
       },
       "statusCounts": {
         "qualified": 20,
-        "retry": 197,
+        "retry": 199,
         "needs-website": 824,
-        "cold": 592,
-        "candidate": 509
+        "cold": 591,
+        "candidate": 508
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -418,7 +397,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 2
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
