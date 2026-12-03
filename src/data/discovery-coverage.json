@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T08:18:35.289Z",
+  "generatedAt": "2026-12-03T13:23:28.515Z",
   "run": {
-    "startedAt": "2026-12-03T08:18:33.927Z",
+    "startedAt": "2026-12-03T13:22:54.885Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 107,
-      "retry": 199,
+      "retry": 200,
       "cold": 591,
       "lowValue": 570,
       "qualified": 20,
@@ -24,7 +24,18 @@
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "kearny-mesa",
+        "name": "Kearny Mesa",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|277840140",
-        "name": "Snooze",
+        "key": "san-diego|osm|node|12105363487",
+        "name": "Song Hak Korean BBQ",
         "category": "restaurant",
-        "website": "https://www.snoozeeatery.com/restaurant/california/la-jolla",
+        "website": "https://songhakbbq.com/locations/4",
         "attempts": 1,
-        "status": "retry",
-        "probeLane": "low-value",
+        "status": "cold",
+        "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Song Hak Korean BBQ (low-value)",
+          "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-06T08:18:34.669Z",
-        "checkedAt": "2026-12-03T08:18:34.172Z"
+        "nextCheckAt": "2027-01-17T13:23:27.068Z",
+        "checkedAt": "2026-12-03T13:23:26.056Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|relation|7930857",
-        "name": "Fuddruckers",
+        "key": "san-diego|osm|node|6691788575",
+        "name": "Himalayan Tandoori & Curry House",
         "category": "restaurant",
-        "website": "https://fuddruckers.com/",
+        "website": "https://www.himalayantandoorisd.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Fuddruckers (cold-sample)",
+          "detail": "Checked 1 page on Himalayan Tandoori & Curry House (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-03T08:18:35.243Z",
-        "checkedAt": "2026-12-03T08:18:34.215Z"
+        "nextCheckAt": "2027-03-03T13:23:28.469Z",
+        "checkedAt": "2026-12-03T13:23:26.058Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,7 +127,7 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "university-city-utc": 1,
+      "convoy": 1,
       "downtown-chula-vista": 1
     },
     "probeGroupCounts": {
@@ -250,65 +261,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-03T08:18:35.245Z",
-    "durationMs": 1318,
+    "finishedAt": "2026-12-03T13:23:28.470Z",
+    "durationMs": 33585,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 106,
       "retry": 200,
-      "cold": 591,
-      "lowValue": 570,
+      "cold": 592,
+      "lowValue": 569,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 591,
+        "cold-sample": 592,
         "food-evidence": 12,
-        "low-value": 570
+        "low-value": 569
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-03T13:22:54.973Z",
+        "lastFinishedAt": "2026-12-03T13:23:09.976Z",
+        "lastLatencyMs": 15003,
+        "cooldownUntil": 1796304219976,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-03T13:23:09.976Z",
+        "lastFinishedAt": "2026-12-03T13:23:10.881Z",
+        "lastLatencyMs": 905,
+        "cooldownUntil": 1796304220881,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-03T13:23:10.881Z",
+        "lastFinishedAt": "2026-12-03T13:23:25.882Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1796304235882,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -319,22 +330,22 @@
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
       "dueCount": 106,
-      "coldCount": 591,
-      "lowValueCount": 570,
+      "coldCount": 592,
+      "lowValueCount": 569,
       "laneCounts": {
-        "cold-sample": 591,
+        "cold-sample": 592,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 570
+        "low-value": 569
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 200,
         "needs-website": 824,
-        "cold": 591,
-        "candidate": 507
+        "cold": 592,
+        "candidate": 506
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -375,7 +386,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
