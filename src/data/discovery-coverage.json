@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-03T16:26:58.763Z",
+  "generatedAt": "2026-12-04T06:16:53.247Z",
   "run": {
-    "startedAt": "2026-12-03T16:26:51.841Z",
+    "startedAt": "2026-12-04T06:16:32.937Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 107,
+      "due": 110,
       "retry": 200,
-      "cold": 592,
-      "lowValue": 569,
+      "cold": 593,
+      "lowValue": 568,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 592,
+        "cold-sample": 593,
         "food-evidence": 12,
-        "low-value": 569
+        "low-value": 568
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12074524023",
-        "name": "Spicy City",
+        "key": "san-diego|osm|node|12142984443",
+        "name": "Au Revoir French Bistro",
         "category": "restaurant",
-        "website": "https://www.spicycitysd.com/",
+        "website": "http://www.aurevoirbistrohillcrest.net/",
         "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Spicy City (low-value)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 404",
+          "statusCode": 404
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-17T16:26:53.032Z",
-        "checkedAt": "2026-12-03T16:26:52.050Z"
+        "nextCheckAt": "2026-12-11T06:16:51.538Z",
+        "checkedAt": "2026-12-04T06:16:50.704Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|13841747274",
-        "name": "Anjappar",
+        "key": "san-diego|osm|node|13628853073",
+        "name": "Addis",
         "category": "restaurant",
-        "website": "https://www.anjapparsd.com/",
+        "website": "https://www.addis-sd.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Anjappar (cold-sample)",
+          "detail": "Checked 1 page on Addis (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-03T16:26:58.720Z",
-        "checkedAt": "2026-12-03T16:26:52.088Z"
+        "nextCheckAt": "2027-03-04T06:16:53.197Z",
+        "checkedAt": "2026-12-04T06:16:50.706Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,22 +127,22 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "convoy": 1,
-      "mira-mesa": 1
+      "hillcrest": 1,
+      "north-park": 1
     },
     "probeGroupCounts": {
-      "north-central": 2
+      "uptown-midcity": 2
     },
     "coverageEquity": {
       "san-diego": {
         "measured": 188,
         "passing": 0,
         "metroPassRate": 0,
-        "zeroEventAreas": 165,
-        "zeroEventRate": 0.878,
+        "zeroEventAreas": 171,
+        "zeroEventRate": 0.91,
         "groupPassRateSpread": 0,
         "groupGapSpread": 12.3,
-        "equityScore": 21.8,
+        "equityScore": 21.4,
         "groups": {
           "south-bay": {
             "group": "south-bay",
@@ -170,12 +181,12 @@
             "group": "uptown-midcity",
             "areas": 18,
             "passing": 0,
-            "zeroEventAreas": 10,
+            "zeroEventAreas": 16,
             "passRate": 0,
-            "averageGapScore": 98.83333333333333,
-            "averageEvents": 0.6666666666666666,
-            "averageVenues": 0.5555555555555556,
-            "deficitScore": 95.14722222222223
+            "averageGapScore": 99.27777777777777,
+            "averageEvents": 0.3333333333333333,
+            "averageVenues": 0.2222222222222222,
+            "deficitScore": 98.6361111111111
           },
           "central-west": {
             "group": "central-west",
@@ -184,7 +195,7 @@
             "zeroEventAreas": 15,
             "passRate": 0,
             "averageGapScore": 87.73684210526316,
-            "averageEvents": 16.105263157894736,
+            "averageEvents": 14.421052631578947,
             "averageVenues": 2.0526315789473686,
             "deficitScore": 93.60263157894737
           },
@@ -249,13 +260,13 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-03T16:26:58.722Z",
-    "durationMs": 6881,
+    "finishedAt": "2026-12-04T06:16:53.199Z",
+    "durationMs": 20262,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 106,
-      "retry": 200,
+      "due": 109,
+      "retry": 201,
       "cold": 593,
       "lowValue": 568,
       "qualified": 20,
@@ -272,42 +283,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-04T06:16:33.017Z",
+        "lastFinishedAt": "2026-12-04T06:16:48.022Z",
+        "lastLatencyMs": 15005,
+        "cooldownUntil": 1796365038022,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-04T06:16:48.022Z",
+        "lastFinishedAt": "2026-12-04T06:16:48.999Z",
+        "lastLatencyMs": 977,
+        "cooldownUntil": 1796365038999,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-04T06:16:48.999Z",
+        "lastFinishedAt": "2026-12-04T06:16:50.505Z",
+        "lastLatencyMs": 1506,
+        "cooldownUntil": 1796365040505,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -317,7 +328,7 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 106,
+      "dueCount": 109,
       "coldCount": 593,
       "lowValueCount": 568,
       "laneCounts": {
@@ -330,10 +341,10 @@
       },
       "statusCounts": {
         "qualified": 20,
-        "retry": 200,
+        "retry": 201,
         "needs-website": 824,
         "cold": 593,
-        "candidate": 505
+        "candidate": 504
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -374,7 +385,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
