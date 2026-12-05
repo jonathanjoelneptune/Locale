@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-05T00:50:21.481Z",
+  "generatedAt": "2026-12-05T04:38:54.421Z",
   "run": {
-    "startedAt": "2026-12-05T00:50:18.389Z",
+    "startedAt": "2026-12-05T04:38:51.979Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 112,
+      "due": 117,
       "retry": 202,
-      "cold": 598,
-      "lowValue": 563,
+      "cold": 599,
+      "lowValue": 562,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 598,
+        "cold-sample": 599,
         "food-evidence": 12,
-        "low-value": 563
+        "low-value": 562
       }
     },
     "seededFromRegistry": 0,
@@ -58,41 +58,79 @@
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12525087610",
-        "name": "Communion",
-        "category": "restaurant",
-        "website": "https://www.dinecommunionsd.com/",
-        "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "key": "san-diego|osm|node|9215079082",
+        "name": "Coin-Op Game Room",
+        "category": "bar",
+        "website": "https://coinopgaslamp.com/",
+        "attempts": 13,
+        "status": "retry",
+        "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on Communion (low-value)",
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-19T00:50:20.371Z",
-        "checkedAt": "2026-12-05T00:50:18.542Z"
+        "nextCheckAt": "2026-12-12T04:38:53.099Z",
+        "checkedAt": "2026-12-05T04:38:52.287Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|2337709434",
-        "name": "Del Mar Pizza",
+        "key": "san-diego|osm|node|1257250125",
+        "name": "Egg Holic",
         "category": "restaurant",
-        "website": "https://delmarpizza.com/",
+        "website": "https://eggholic.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Del Mar Pizza (cold-sample)",
+          "detail": "Checked 1 page on Egg Holic (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-05T00:50:21.453Z",
-        "checkedAt": "2026-12-05T00:50:18.571Z"
+        "nextCheckAt": "2027-03-05T04:38:53.762Z",
+        "checkedAt": "2026-12-05T04:38:53.100Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|28824905",
+        "name": "Reuben H. Fleet Science Center",
+        "category": "museum",
+        "website": "https://www.rhfleet.org/",
+        "attempts": 13,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-12T04:38:54.020Z",
+        "checkedAt": "2026-12-05T04:38:53.763Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|766290709",
+        "name": "Crazee Burger",
+        "category": "restaurant",
+        "website": "https://crazeeburger.com/",
+        "attempts": 1,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 5 pages on Crazee Burger (low-value)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-19T04:38:54.371Z",
+        "checkedAt": "2026-12-05T04:38:52.334Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -104,6 +142,7 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
+      "event-likely": 2,
       "low-value": 1,
       "cold-sample": 1
     },
@@ -116,12 +155,15 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "hillcrest": 1,
-      "del-mar": 1
+      "cortez-hill": 1,
+      "north-park": 1,
+      "mira-mesa": 1,
+      "balboa-park": 1
     },
     "probeGroupCounts": {
+      "central-core": 2,
       "uptown-midcity": 1,
-      "north-county-coast": 1
+      "north-central": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -131,7 +173,7 @@
         "zeroEventAreas": 171,
         "zeroEventRate": 0.91,
         "groupPassRateSpread": 0,
-        "groupGapSpread": 12.3,
+        "groupGapSpread": 11.8,
         "equityScore": 21.4,
         "groups": {
           "south-bay": {
@@ -184,10 +226,10 @@
             "passing": 0,
             "zeroEventAreas": 15,
             "passRate": 0,
-            "averageGapScore": 87.73684210526316,
-            "averageEvents": 14.210526315789474,
+            "averageGapScore": 88.21052631578948,
+            "averageEvents": 14,
             "averageVenues": 2.0526315789473686,
-            "deficitScore": 93.60263157894737
+            "deficitScore": 93.76842105263158
           },
           "central-core": {
             "group": "central-core",
@@ -247,27 +289,27 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 4,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-12-05T00:50:21.455Z",
-    "durationMs": 3066,
+    "failed": 4,
+    "finishedAt": "2026-12-05T04:38:54.373Z",
+    "durationMs": 2394,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 111,
+      "due": 114,
       "retry": 202,
-      "cold": 599,
-      "lowValue": 562,
+      "cold": 600,
+      "lowValue": 561,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 599,
+        "cold-sample": 600,
         "food-evidence": 12,
-        "low-value": 562
+        "low-value": 561
       }
     },
     "overpassEndpoints": [
@@ -318,23 +360,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 111,
-      "coldCount": 599,
-      "lowValueCount": 562,
+      "dueCount": 114,
+      "coldCount": 600,
+      "lowValueCount": 561,
       "laneCounts": {
-        "cold-sample": 599,
+        "cold-sample": 600,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 562
+        "low-value": 561
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 202,
         "needs-website": 824,
-        "cold": 599,
-        "candidate": 497
+        "cold": 600,
+        "candidate": 496
       },
       "categoryCounts": {
         "nightclub": 8,
