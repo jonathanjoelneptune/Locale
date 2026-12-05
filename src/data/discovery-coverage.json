@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-05T04:38:54.421Z",
+  "generatedAt": "2026-12-05T08:28:52.654Z",
   "run": {
-    "startedAt": "2026-12-05T04:38:51.979Z",
+    "startedAt": "2026-12-05T08:28:23.997Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 117,
+      "due": 118,
       "retry": 202,
-      "cold": 599,
-      "lowValue": 562,
+      "cold": 600,
+      "lowValue": 561,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 599,
+        "cold-sample": 600,
         "food-evidence": 12,
-        "low-value": 562
+        "low-value": 561
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "el-cajon",
+        "name": "El Cajon",
+        "group": "east-county",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,83 +65,83 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|9215079082",
-        "name": "Coin-Op Game Room",
+        "key": "san-diego|osm|node|596378228",
+        "name": "Villains Brewing Company",
         "category": "bar",
-        "website": "https://coinopgaslamp.com/",
-        "attempts": 13,
+        "website": "https://www.villainsbrewingcompany.com/",
+        "attempts": 5,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
+          "detail": "HTTP 403",
+          "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-12T04:38:53.099Z",
-        "checkedAt": "2026-12-05T04:38:52.287Z"
+        "nextCheckAt": "2027-01-04T08:28:40.897Z",
+        "checkedAt": "2026-12-05T08:28:40.681Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|1257250125",
-        "name": "Egg Holic",
+        "key": "san-diego|osm|way|930403090",
+        "name": "Yanni's Bar and Grill",
         "category": "restaurant",
-        "website": "https://eggholic.com/",
+        "website": "https://www.yannisbarandgrill.com/",
+        "attempts": 5,
+        "status": "retry",
+        "probeLane": "food-evidence",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-04T08:28:40.918Z",
+        "checkedAt": "2026-12-05T08:28:40.683Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|6670516966",
+        "name": "bluepokē",
+        "category": "restaurant",
+        "website": "https://bluepoke.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Egg Holic (cold-sample)",
+          "detail": "Checked 1 page on bluepokē (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-05T04:38:53.762Z",
-        "checkedAt": "2026-12-05T04:38:53.100Z"
+        "nextCheckAt": "2027-03-05T08:28:41.598Z",
+        "checkedAt": "2026-12-05T08:28:40.918Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|28824905",
-        "name": "Reuben H. Fleet Science Center",
-        "category": "museum",
-        "website": "https://www.rhfleet.org/",
-        "attempts": 13,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-12T04:38:54.020Z",
-        "checkedAt": "2026-12-05T04:38:53.763Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|766290709",
-        "name": "Crazee Burger",
+        "key": "san-diego|osm|node|596827779",
+        "name": "DaoFu",
         "category": "restaurant",
-        "website": "https://crazeeburger.com/",
+        "website": "https://daofu.has.restaurant/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 5 pages on Crazee Burger (low-value)",
+          "detail": "Checked 1 page on DaoFu (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-19T04:38:54.371Z",
-        "checkedAt": "2026-12-05T04:38:52.334Z"
+        "nextCheckAt": "2027-01-19T08:28:52.599Z",
+        "checkedAt": "2026-12-05T08:28:40.897Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -142,7 +153,8 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 2,
+      "event-likely": 1,
+      "food-evidence": 1,
       "low-value": 1,
       "cold-sample": 1
     },
@@ -155,15 +167,15 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "cortez-hill": 1,
+      "sherman-heights": 1,
+      "rancho-penasquitos": 1,
       "north-park": 1,
-      "mira-mesa": 1,
-      "balboa-park": 1
+      "chula-vista": 1
     },
     "probeGroupCounts": {
-      "central-core": 2,
-      "uptown-midcity": 1,
-      "north-central": 1
+      "south-bay": 2,
+      "north-inland": 1,
+      "uptown-midcity": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -292,65 +304,65 @@
     "probed": 4,
     "promoted": 0,
     "failed": 4,
-    "finishedAt": "2026-12-05T04:38:54.373Z",
-    "durationMs": 2394,
+    "finishedAt": "2026-12-05T08:28:52.601Z",
+    "durationMs": 28604,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 114,
+      "due": 115,
       "retry": 202,
-      "cold": 600,
-      "lowValue": 561,
+      "cold": 601,
+      "lowValue": 560,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 600,
+        "cold-sample": 601,
         "food-evidence": 12,
-        "low-value": 561
+        "low-value": 560
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-05T08:28:24.084Z",
+        "lastFinishedAt": "2026-12-05T08:28:24.697Z",
+        "lastLatencyMs": 613,
+        "cooldownUntil": 1796459334697,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-05T08:28:24.697Z",
+        "lastFinishedAt": "2026-12-05T08:28:25.448Z",
+        "lastLatencyMs": 751,
+        "cooldownUntil": 1796459335448,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-05T08:28:25.448Z",
+        "lastFinishedAt": "2026-12-05T08:28:40.450Z",
+        "lastLatencyMs": 15002,
+        "cooldownUntil": 1796459350450,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -360,23 +372,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 114,
-      "coldCount": 600,
-      "lowValueCount": 561,
+      "dueCount": 115,
+      "coldCount": 601,
+      "lowValueCount": 560,
       "laneCounts": {
-        "cold-sample": 600,
+        "cold-sample": 601,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 561
+        "low-value": 560
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 202,
         "needs-website": 824,
-        "cold": 600,
-        "candidate": 496
+        "cold": 601,
+        "candidate": 495
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -417,7 +429,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
