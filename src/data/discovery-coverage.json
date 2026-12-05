@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-05T08:56:12.752Z",
+  "generatedAt": "2026-12-05T14:39:03.228Z",
   "run": {
-    "startedAt": "2026-12-05T08:56:11.194Z",
+    "startedAt": "2026-12-05T14:38:56.731Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 115,
+      "due": 125,
       "retry": 202,
-      "cold": 601,
-      "lowValue": 560,
+      "cold": 602,
+      "lowValue": 559,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 601,
+        "cold-sample": 602,
         "food-evidence": 12,
-        "low-value": 560
+        "low-value": 559
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "kearny-mesa",
+        "name": "Kearny Mesa",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,159 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31844323",
-        "name": "Deckman’s North at 3131",
+        "key": "san-diego|osm|node|5430484523",
+        "name": "Coin-Op Game Room",
+        "category": "bar",
+        "website": "https://coinopsd.com/",
+        "attempts": 13,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-12T14:38:59.873Z",
+        "checkedAt": "2026-12-05T14:38:59.555Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|1353404055",
+        "name": "Fleming's Prime Steakhouse and Wine Bar",
         "category": "restaurant",
-        "website": "https://www.the3131.com/",
+        "website": "https://www.flemingssteakhouse.com/locations/ca/la-jolla/",
+        "attempts": 5,
+        "status": "retry",
+        "probeLane": "food-evidence",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-04T14:38:59.876Z",
+        "checkedAt": "2026-12-05T14:38:59.556Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|14081094381",
+        "name": "Mexican Bar",
+        "category": "restaurant",
+        "website": "https://themexicanbar.com/",
+        "attempts": 5,
+        "status": "retry",
+        "probeLane": "food-evidence",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-04T14:39:00.056Z",
+        "checkedAt": "2026-12-05T14:38:59.874Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|365317542",
+        "name": "Numbers",
+        "category": "nightclub",
+        "website": "https://www.numberssd.com/",
+        "attempts": 13,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-12T14:39:00.257Z",
+        "checkedAt": "2026-12-05T14:39:00.056Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|9775941351",
+        "name": "Crab Pub",
+        "category": "restaurant",
+        "website": "https://www.crabpub.com/",
+        "attempts": 5,
+        "status": "retry",
+        "probeLane": "food-evidence",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-04T14:39:00.562Z",
+        "checkedAt": "2026-12-05T14:39:00.257Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|1448557328",
+        "name": "Gossip Grill",
+        "category": "observed-venue",
+        "website": "http://www.thegossipgrill.com/",
+        "attempts": 13,
+        "status": "retry",
+        "probeLane": "exploratory",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-12T14:39:00.643Z",
+        "checkedAt": "2026-12-05T14:39:00.562Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|12709030319",
+        "name": "Donna Jean",
+        "category": "restaurant",
+        "website": "https://donnajeanrestaurant.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Deckman’s North at 3131 (low-value)",
+          "detail": "Checked 1 page on Donna Jean (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-19T08:56:12.242Z",
-        "checkedAt": "2026-12-05T08:56:11.401Z"
+        "nextCheckAt": "2027-01-19T14:39:01.374Z",
+        "checkedAt": "2026-12-05T14:39:00.643Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|5870511587",
-        "name": "Italianissimo Trattoria",
+        "key": "san-diego|osm|node|12050380369",
+        "name": "Denny's",
         "category": "restaurant",
-        "website": "https://italianissimotrat.com/",
+        "website": "https://www.dennys.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Italianissimo Trattoria (cold-sample)",
+          "detail": "Checked 1 page on Denny's (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-05T08:56:12.711Z",
-        "checkedAt": "2026-12-05T08:56:11.437Z"
+        "nextCheckAt": "2027-03-05T14:39:03.136Z",
+        "checkedAt": "2026-12-05T14:38:59.877Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -104,8 +229,11 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "low-value": 1,
-      "cold-sample": 1
+      "event-likely": 2,
+      "food-evidence": 3,
+      "cold-sample": 1,
+      "exploratory": 1,
+      "low-value": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -116,11 +244,17 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "north-park": 1,
-      "downtown-chula-vista": 1
+      "north-park": 2,
+      "university-city-utc": 1,
+      "poway": 1,
+      "chula-vista": 1,
+      "hillcrest": 2,
+      "college-area": 1
     },
     "probeGroupCounts": {
-      "uptown-midcity": 1,
+      "uptown-midcity": 5,
+      "north-central": 1,
+      "north-inland": 1,
       "south-bay": 1
     },
     "coverageEquity": {
@@ -247,68 +381,68 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 8,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-12-05T08:56:12.712Z",
-    "durationMs": 1518,
+    "failed": 8,
+    "finishedAt": "2026-12-05T14:39:03.138Z",
+    "durationMs": 6407,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 114,
+      "due": 118,
       "retry": 202,
-      "cold": 602,
-      "lowValue": 559,
+      "cold": 603,
+      "lowValue": 558,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 602,
+        "cold-sample": 603,
         "food-evidence": 12,
-        "low-value": 559
+        "low-value": 558
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-05T14:38:56.786Z",
+        "lastFinishedAt": "2026-12-05T14:38:57.519Z",
+        "lastLatencyMs": 733,
+        "cooldownUntil": 1796481567519,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-05T14:38:57.519Z",
+        "lastFinishedAt": "2026-12-05T14:38:58.390Z",
+        "lastLatencyMs": 871,
+        "cooldownUntil": 1796481568390,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-05T14:38:58.390Z",
+        "lastFinishedAt": "2026-12-05T14:38:59.370Z",
+        "lastLatencyMs": 980,
+        "cooldownUntil": 1796481569370,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,23 +452,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 114,
-      "coldCount": 602,
-      "lowValueCount": 559,
+      "dueCount": 118,
+      "coldCount": 603,
+      "lowValueCount": 558,
       "laneCounts": {
-        "cold-sample": 602,
+        "cold-sample": 603,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 559
+        "low-value": 558
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 202,
         "needs-website": 824,
-        "cold": 602,
-        "candidate": 494
+        "cold": 603,
+        "candidate": 493
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -375,7 +509,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
