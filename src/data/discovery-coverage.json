@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-06T20:52:48.537Z",
+  "generatedAt": "2026-12-06T22:54:14.866Z",
   "run": {
-    "startedAt": "2026-12-06T20:52:35.991Z",
+    "startedAt": "2026-12-06T22:53:40.869Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 130,
+      "due": 131,
       "retry": 203,
-      "cold": 610,
-      "lowValue": 551,
+      "cold": 611,
+      "lowValue": 550,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 610,
+        "cold-sample": 611,
         "food-evidence": 12,
-        "low-value": 551
+        "low-value": 550
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,64 +65,64 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|6816547310",
-        "name": "Hatsuzakura",
-        "category": "restaurant",
-        "website": "https://www.hatsuzakurasd.com/",
-        "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "key": "san-diego|osm|way|31801720",
+        "name": "Bivouac Ciderworks",
+        "category": "bar",
+        "website": "https://www.bivouaccider.com/",
+        "attempts": 9,
+        "status": "retry",
+        "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Hatsuzakura (low-value)",
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-20T20:52:38.468Z",
-        "checkedAt": "2026-12-06T20:52:36.352Z"
+        "nextCheckAt": "2026-12-13T22:54:12.267Z",
+        "checkedAt": "2026-12-06T22:54:11.818Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12050562370",
-        "name": "Mike's Giant New York Pizza",
+        "key": "san-diego|osm|node|596417058",
+        "name": "Hayes Burger",
         "category": "restaurant",
-        "website": "https://www.mikesgiantnewyorkpizza.com/",
+        "website": "https://hayesburger.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "low-value",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-09T22:54:12.501Z",
+        "checkedAt": "2026-12-06T22:54:12.267Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|12815913089",
+        "name": "Peter Piper Pizza",
+        "category": "restaurant",
+        "website": "https://locations.peterpiperpizza.com/ca/nationalcity/3007-highland-blvd",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Mike's Giant New York Pizza (cold-sample)",
+          "detail": "Checked 1 page on Peter Piper Pizza (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-06T20:52:43.106Z",
-        "checkedAt": "2026-12-06T20:52:38.468Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|8793152104",
-        "name": "Central Library Art Gallery",
-        "category": "gallery",
-        "website": "https://www.sandiego.gov/public-library/visualarts",
-        "attempts": 7,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on Central Library Art Gallery (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-05T20:52:48.492Z",
-        "checkedAt": "2026-12-06T20:52:36.286Z"
+        "nextCheckAt": "2027-03-06T22:54:14.817Z",
+        "checkedAt": "2026-12-06T22:54:11.819Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -124,8 +135,8 @@
     "coldMigrated": 0,
     "probeLaneCounts": {
       "event-likely": 1,
-      "low-value": 1,
-      "cold-sample": 1
+      "cold-sample": 1,
+      "low-value": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -136,13 +147,13 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "sherman-heights": 1,
-      "university-heights": 1,
-      "chula-vista": 1
+      "north-park": 1,
+      "chula-vista": 1,
+      "normal-heights": 1
     },
     "probeGroupCounts": {
-      "south-bay": 2,
-      "uptown-midcity": 1
+      "uptown-midcity": 2,
+      "south-bay": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -271,13 +282,13 @@
     "probed": 3,
     "promoted": 0,
     "failed": 3,
-    "finishedAt": "2026-12-06T20:52:48.493Z",
-    "durationMs": 12502,
+    "finishedAt": "2026-12-06T22:54:14.821Z",
+    "durationMs": 33952,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 128,
-      "retry": 203,
+      "due": 129,
+      "retry": 204,
       "cold": 611,
       "lowValue": 550,
       "qualified": 20,
@@ -294,42 +305,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-06T22:53:40.930Z",
+        "lastFinishedAt": "2026-12-06T22:53:55.932Z",
+        "lastLatencyMs": 15002,
+        "cooldownUntil": 1796597665932,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-06T22:53:55.932Z",
+        "lastFinishedAt": "2026-12-06T22:53:56.662Z",
+        "lastLatencyMs": 730,
+        "cooldownUntil": 1796597666662,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-06T22:53:56.662Z",
+        "lastFinishedAt": "2026-12-06T22:54:11.663Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1796597681663,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -339,7 +350,7 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 128,
+      "dueCount": 129,
       "coldCount": 611,
       "lowValueCount": 550,
       "laneCounts": {
@@ -352,10 +363,10 @@
       },
       "statusCounts": {
         "qualified": 20,
-        "retry": 203,
+        "retry": 204,
         "needs-website": 824,
         "cold": 611,
-        "candidate": 484
+        "candidate": 483
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -396,7 +407,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
