@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T04:09:09.486Z",
+  "generatedAt": "2026-12-07T08:02:41.784Z",
   "run": {
-    "startedAt": "2026-12-07T04:09:07.968Z",
+    "startedAt": "2026-12-07T08:02:21.147Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 128,
-      "retry": 204,
+      "retry": 205,
       "cold": 612,
       "lowValue": 549,
       "qualified": 20,
@@ -24,7 +24,18 @@
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|10000491125",
-        "name": "Ichiban",
+        "key": "san-diego|osm|node|1720123396",
+        "name": "India Palace",
         "category": "restaurant",
-        "website": "https://ichibansushisandiego.com/",
+        "website": "https://www.indiapalacehc.com/",
         "attempts": 1,
-        "status": "retry",
-        "probeLane": "low-value",
+        "status": "cold",
+        "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
-          "reason": "website-fetch-failed",
-          "detail": "fetch failed",
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on India Palace (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-08T04:09:09.283Z",
-        "checkedAt": "2026-12-07T04:09:08.352Z"
+        "nextCheckAt": "2027-01-21T08:02:41.025Z",
+        "checkedAt": "2026-12-07T08:02:39.463Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|761882345",
-        "name": "Del Cerro Pizza & Beer",
+        "key": "san-diego|osm|node|13898080273",
+        "name": "Salt + Lime",
         "category": "restaurant",
-        "website": "https://delcerropizzas.com/",
+        "website": "https://saltandlimesd.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Del Cerro Pizza & Beer (cold-sample)",
+          "detail": "Checked 3 pages on Salt + Lime (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-07T04:09:09.450Z",
-        "checkedAt": "2026-12-07T04:09:08.464Z"
+        "nextCheckAt": "2027-03-07T08:02:41.733Z",
+        "checkedAt": "2026-12-07T08:02:39.465Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -117,10 +128,11 @@
     },
     "probeAreaCounts": {
       "hillcrest": 1,
-      "college-area": 1
+      "del-mar": 1
     },
     "probeGroupCounts": {
-      "uptown-midcity": 2
+      "uptown-midcity": 1,
+      "north-county-coast": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -249,65 +261,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-07T04:09:09.452Z",
-    "durationMs": 1484,
+    "finishedAt": "2026-12-07T08:02:41.748Z",
+    "durationMs": 20601,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 127,
       "retry": 205,
-      "cold": 612,
-      "lowValue": 549,
+      "cold": 613,
+      "lowValue": 548,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 612,
+        "cold-sample": 613,
         "food-evidence": 12,
-        "low-value": 549
+        "low-value": 548
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-07T08:02:21.317Z",
+        "lastFinishedAt": "2026-12-07T08:02:36.321Z",
+        "lastLatencyMs": 15004,
+        "cooldownUntil": 1796630586321,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-07T08:02:36.321Z",
+        "lastFinishedAt": "2026-12-07T08:02:37.652Z",
+        "lastLatencyMs": 1331,
+        "cooldownUntil": 1796630587652,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-07T08:02:37.652Z",
+        "lastFinishedAt": "2026-12-07T08:02:39.311Z",
+        "lastLatencyMs": 1659,
+        "cooldownUntil": 1796630589311,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,22 +330,22 @@
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
       "dueCount": 127,
-      "coldCount": 612,
-      "lowValueCount": 549,
+      "coldCount": 613,
+      "lowValueCount": 548,
       "laneCounts": {
-        "cold-sample": 612,
+        "cold-sample": 613,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 549
+        "low-value": 548
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 205,
         "needs-website": 824,
-        "cold": 612,
-        "candidate": 481
+        "cold": 613,
+        "candidate": 480
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -374,7 +386,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
