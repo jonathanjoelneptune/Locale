@@ -1,41 +1,30 @@
 {
-  "generatedAt": "2026-12-07T16:03:29.089Z",
+  "generatedAt": "2026-12-07T21:52:22.372Z",
   "run": {
-    "startedAt": "2026-12-07T16:03:22.018Z",
+    "startedAt": "2026-12-07T21:52:14.074Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 128,
-      "retry": 205,
-      "cold": 615,
-      "lowValue": 546,
+      "due": 134,
+      "retry": 204,
+      "cold": 616,
+      "lowValue": 545,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 615,
+        "cold-sample": 616,
         "food-evidence": 12,
-        "low-value": 546
+        "low-value": 545
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "convoy",
-        "name": "Convoy District",
-        "group": "north-central",
-        "gapScore": 100,
-        "equityPriority": 206,
-        "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
-      }
-    ],
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -65,14 +54,14 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|528160926",
-        "name": "National City Aquatic Center",
-        "category": "sports-centre",
-        "website": "https://www.nationalcityca.gov/city-government/community-services/national-city-aquatic-center",
+        "key": "san-diego|osm|way|744775716",
+        "name": "AMC Fashion Valley 18",
+        "category": "cinema",
+        "website": "https://www.amctheatres.com/movie-theatres/san-diego/amc-fashion-valley-18",
         "attempts": 5,
         "status": "retry",
         "probeLane": "event-likely",
@@ -83,18 +72,18 @@
           "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-06T16:03:26.002Z",
-        "checkedAt": "2026-12-07T16:03:25.114Z"
+        "nextCheckAt": "2027-01-06T21:52:14.692Z",
+        "checkedAt": "2026-12-07T21:52:14.305Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|1559414652",
-        "name": "Trade Restaurant & Lounge",
-        "category": "restaurant",
-        "website": "https://www.hotelrepublicsd.com/dining/trade-restaurant-lounge",
-        "attempts": 3,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "key": "san-diego|osm|way|108402077",
+        "name": "National City Public Library",
+        "category": "library",
+        "website": "https://www.nationalcityca.gov/government/library/",
+        "attempts": 5,
+        "status": "retry",
+        "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
@@ -102,27 +91,46 @@
           "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-06T16:03:26.686Z",
-        "checkedAt": "2026-12-07T16:03:25.116Z"
+        "nextCheckAt": "2027-01-06T21:52:15.118Z",
+        "checkedAt": "2026-12-07T21:52:14.340Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31844100",
-        "name": "Einstein Bros. Bagels",
+        "key": "san-diego|osm|node|13687410422",
+        "name": "Punjabi Tandoor",
         "category": "restaurant",
-        "website": "https://locations.einsteinbros.com/us/ca/san-diego/6302-del-cerro-blvd",
+        "website": "https://www.punjabitandoor.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Einstein Bros. Bagels (cold-sample)",
+          "detail": "Checked 1 page on Punjabi Tandoor (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-07T16:03:29.042Z",
-        "checkedAt": "2026-12-07T16:03:26.002Z"
+        "nextCheckAt": "2027-03-07T21:52:16.184Z",
+        "checkedAt": "2026-12-07T21:52:15.118Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|6050320537",
+        "name": "Karina's Ceviches & More",
+        "category": "restaurant",
+        "website": "https://www.karinasseafood.com/",
+        "attempts": 1,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Karina's Ceviches & More (low-value)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-21T21:52:22.332Z",
+        "checkedAt": "2026-12-07T21:52:14.692Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -134,7 +142,7 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 1,
+      "event-likely": 2,
       "low-value": 1,
       "cold-sample": 1
     },
@@ -147,14 +155,16 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
+      "fashion-valley": 1,
       "chula-vista": 1,
-      "little-italy": 1,
-      "college-area": 1
+      "hillcrest": 1,
+      "mira-mesa": 1
     },
     "probeGroupCounts": {
+      "central-west": 1,
       "south-bay": 1,
-      "central-core": 1,
-      "uptown-midcity": 1
+      "uptown-midcity": 1,
+      "north-central": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -280,68 +290,68 @@
         "groups": {}
       }
     },
-    "probed": 3,
+    "probed": 4,
     "promoted": 0,
-    "failed": 3,
-    "finishedAt": "2026-12-07T16:03:29.044Z",
-    "durationMs": 7026,
+    "failed": 4,
+    "finishedAt": "2026-12-07T21:52:22.334Z",
+    "durationMs": 8260,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 126,
+      "due": 131,
       "retry": 204,
-      "cold": 616,
-      "lowValue": 545,
+      "cold": 617,
+      "lowValue": 544,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 616,
+        "cold-sample": 617,
         "food-evidence": 12,
-        "low-value": 545
+        "low-value": 544
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://overpass-api.de/api/interpreter returned 502",
-        "lastStartedAt": "2026-12-07T16:03:22.090Z",
-        "lastFinishedAt": "2026-12-07T16:03:22.840Z",
-        "lastLatencyMs": 750,
-        "cooldownUntil": 1796659432840,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-        "lastStartedAt": "2026-12-07T16:03:22.840Z",
-        "lastFinishedAt": "2026-12-07T16:03:23.759Z",
-        "lastLatencyMs": 919,
-        "cooldownUntil": 1796659433759,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
-        "lastStartedAt": "2026-12-07T16:03:23.759Z",
-        "lastFinishedAt": "2026-12-07T16:03:24.927Z",
-        "lastLatencyMs": 1168,
-        "cooldownUntil": 1796659434927,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -351,23 +361,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 126,
-      "coldCount": 616,
-      "lowValueCount": 545,
+      "dueCount": 131,
+      "coldCount": 617,
+      "lowValueCount": 544,
       "laneCounts": {
-        "cold-sample": 616,
+        "cold-sample": 617,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 545
+        "low-value": 544
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 204,
         "needs-website": 824,
-        "cold": 616,
-        "candidate": 478
+        "cold": 617,
+        "candidate": 477
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -408,7 +418,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 1
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
