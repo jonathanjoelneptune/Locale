@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-07T21:52:22.372Z",
+  "generatedAt": "2026-12-08T02:10:58.432Z",
   "run": {
-    "startedAt": "2026-12-07T21:52:14.074Z",
+    "startedAt": "2026-12-08T02:10:33.266Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 134,
+      "due": 137,
       "retry": 204,
-      "cold": 616,
-      "lowValue": 545,
+      "cold": 617,
+      "lowValue": 544,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 616,
+        "cold-sample": 617,
         "food-evidence": 12,
-        "low-value": 545
+        "low-value": 544
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,14 +65,14 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|744775716",
-        "name": "AMC Fashion Valley 18",
-        "category": "cinema",
-        "website": "https://www.amctheatres.com/movie-theatres/san-diego/amc-fashion-valley-18",
+        "key": "san-diego|osm|node|9215079092",
+        "name": "Tropical Savor Bar & Grill",
+        "category": "bar",
+        "website": "https://www.tropicalsavorbarandgrill.com/",
         "attempts": 5,
         "status": "retry",
         "probeLane": "event-likely",
@@ -72,65 +83,65 @@
           "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-06T21:52:14.692Z",
-        "checkedAt": "2026-12-07T21:52:14.305Z"
+        "nextCheckAt": "2027-01-07T02:10:50.796Z",
+        "checkedAt": "2026-12-08T02:10:50.394Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|108402077",
-        "name": "National City Public Library",
-        "category": "library",
-        "website": "https://www.nationalcityca.gov/government/library/",
-        "attempts": 5,
+        "key": "san-diego|osm|node|9215079098",
+        "name": "Henry's Pub",
+        "category": "pub",
+        "website": "https://www.henryspub.com/",
+        "attempts": 6,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
+          "reason": "no-supported-calendar",
+          "detail": "Checked 3 pages on Henry's Pub (event-likely)",
+          "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-06T21:52:15.118Z",
-        "checkedAt": "2026-12-07T21:52:14.340Z"
+        "nextCheckAt": "2027-01-07T02:10:53.870Z",
+        "checkedAt": "2026-12-08T02:10:50.797Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|13687410422",
-        "name": "Punjabi Tandoor",
+        "key": "san-diego|osm|node|9215079088",
+        "name": "VYBZ Kitchen & Lounge",
         "category": "restaurant",
-        "website": "https://www.punjabitandoor.com/",
+        "website": "https://www.vybzsd.com/",
+        "attempts": 3,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-07T02:10:54.156Z",
+        "checkedAt": "2026-12-08T02:10:53.870Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|13973688613",
+        "name": "Rasraj",
+        "category": "restaurant",
+        "website": "https://rasraj.com/san-diego/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Punjabi Tandoor (cold-sample)",
+          "detail": "Checked 1 page on Rasraj (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-07T21:52:16.184Z",
-        "checkedAt": "2026-12-07T21:52:15.118Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|6050320537",
-        "name": "Karina's Ceviches & More",
-        "category": "restaurant",
-        "website": "https://www.karinasseafood.com/",
-        "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Karina's Ceviches & More (low-value)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-21T21:52:22.332Z",
-        "checkedAt": "2026-12-07T21:52:14.692Z"
+        "nextCheckAt": "2027-03-08T02:10:58.385Z",
+        "checkedAt": "2026-12-08T02:10:50.396Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -143,8 +154,8 @@
     "coldMigrated": 0,
     "probeLaneCounts": {
       "event-likely": 2,
-      "low-value": 1,
-      "cold-sample": 1
+      "cold-sample": 1,
+      "low-value": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -155,15 +166,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "fashion-valley": 1,
-      "chula-vista": 1,
-      "hillcrest": 1,
-      "mira-mesa": 1
+      "little-italy": 2,
+      "mira-mesa": 1,
+      "columbia-district": 1
     },
     "probeGroupCounts": {
-      "central-west": 1,
-      "south-bay": 1,
-      "uptown-midcity": 1,
+      "central-core": 3,
       "north-central": 1
     },
     "coverageEquity": {
@@ -293,65 +301,65 @@
     "probed": 4,
     "promoted": 0,
     "failed": 4,
-    "finishedAt": "2026-12-07T21:52:22.334Z",
-    "durationMs": 8260,
+    "finishedAt": "2026-12-08T02:10:58.387Z",
+    "durationMs": 25121,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 131,
-      "retry": 204,
-      "cold": 617,
-      "lowValue": 544,
+      "due": 134,
+      "retry": 203,
+      "cold": 618,
+      "lowValue": 543,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 617,
+        "cold-sample": 618,
         "food-evidence": 12,
-        "low-value": 544
+        "low-value": 543
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-08T02:10:33.342Z",
+        "lastFinishedAt": "2026-12-08T02:10:34.101Z",
+        "lastLatencyMs": 759,
+        "cooldownUntil": 1796695864101,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-08T02:10:34.101Z",
+        "lastFinishedAt": "2026-12-08T02:10:35.165Z",
+        "lastLatencyMs": 1064,
+        "cooldownUntil": 1796695865165,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-08T02:10:35.165Z",
+        "lastFinishedAt": "2026-12-08T02:10:50.167Z",
+        "lastLatencyMs": 15002,
+        "cooldownUntil": 1796695880167,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -361,22 +369,22 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 131,
-      "coldCount": 617,
-      "lowValueCount": 544,
+      "dueCount": 134,
+      "coldCount": 618,
+      "lowValueCount": 543,
       "laneCounts": {
-        "cold-sample": 617,
+        "cold-sample": 618,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 544
+        "low-value": 543
       },
       "statusCounts": {
         "qualified": 20,
-        "retry": 204,
+        "retry": 203,
         "needs-website": 824,
-        "cold": 617,
+        "cold": 618,
         "candidate": 477
       },
       "categoryCounts": {
@@ -418,7 +426,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
