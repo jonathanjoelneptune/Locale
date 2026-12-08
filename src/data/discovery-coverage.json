@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T13:21:07.348Z",
+  "generatedAt": "2026-12-08T15:48:28.050Z",
   "run": {
-    "startedAt": "2026-12-08T13:20:48.169Z",
+    "startedAt": "2026-12-08T15:48:23.886Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 137,
-      "retry": 203,
+      "due": 134,
+      "retry": 204,
       "cold": 621,
       "lowValue": 540,
       "qualified": 20,
@@ -24,18 +24,7 @@
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "convoy",
-        "name": "Convoy District",
-        "group": "north-central",
-        "gapScore": 100,
-        "equityPriority": 206,
-        "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
-      }
-    ],
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -65,83 +54,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31802394",
-        "name": "Leila",
+        "key": "san-diego|osm|node|534062433",
+        "name": "Loving Hut",
         "category": "restaurant",
-        "website": "https://leilanorthpark.com/",
+        "website": "https://lovinghut.us/sandiego",
         "attempts": 1,
-        "status": "retry",
-        "probeLane": "low-value",
+        "status": "cold",
+        "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 429",
-          "statusCode": 429
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Loving Hut (low-value)",
+          "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-10T13:21:05.411Z",
-        "checkedAt": "2026-12-08T13:21:05.307Z"
+        "nextCheckAt": "2027-01-22T15:48:26.597Z",
+        "checkedAt": "2026-12-08T15:48:24.143Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|611726954",
-        "name": "Marriott Hall",
-        "category": "conference-centre",
-        "website": "https://www.marriott.com/hotels/event-planning/business-meeting/sandt-marriott-marquis-san-diego-marina/",
-        "attempts": 5,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-07T13:21:05.666Z",
-        "checkedAt": "2026-12-08T13:21:05.306Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|11748134769",
-        "name": "Topside Terrace Kitchen & Bar",
+        "key": "san-diego|osm|node|13726574103",
+        "name": "Seaside Buffet",
         "category": "restaurant",
-        "website": "https://www.hotelrepublicsd.com/dining/topside-terrace-kitchen-bar",
-        "attempts": 5,
-        "status": "retry",
-        "probeLane": "food-evidence",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-07T13:21:06.558Z",
-        "checkedAt": "2026-12-08T13:21:05.666Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|7015901633",
-        "name": "Broken Yolk Cafe",
-        "category": "restaurant",
-        "website": "https://www.thebrokenyolkcafe.com/location/broken-yolk-cafe-plaza-bonita/",
+        "website": "https://www.seasidebuffet.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Broken Yolk Cafe (cold-sample)",
+          "detail": "Checked 1 page on Seaside Buffet (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-08T13:21:07.303Z",
-        "checkedAt": "2026-12-08T13:21:05.411Z"
+        "nextCheckAt": "2027-03-08T15:48:27.995Z",
+        "checkedAt": "2026-12-08T15:48:24.189Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -153,10 +104,8 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 1,
       "low-value": 1,
-      "cold-sample": 1,
-      "food-evidence": 1
+      "cold-sample": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -167,15 +116,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "columbia-district": 1,
-      "north-park": 1,
-      "chula-vista": 1,
-      "little-italy": 1
+      "hillcrest": 1,
+      "mira-mesa": 1
     },
     "probeGroupCounts": {
-      "central-core": 2,
       "uptown-midcity": 1,
-      "south-bay": 1
+      "north-central": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -301,68 +247,68 @@
         "groups": {}
       }
     },
-    "probed": 4,
+    "probed": 2,
     "promoted": 0,
-    "failed": 4,
-    "finishedAt": "2026-12-08T13:21:07.318Z",
-    "durationMs": 19149,
+    "failed": 2,
+    "finishedAt": "2026-12-08T15:48:27.997Z",
+    "durationMs": 4111,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 134,
+      "due": 133,
       "retry": 204,
-      "cold": 621,
-      "lowValue": 540,
+      "cold": 622,
+      "lowValue": 539,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 621,
+        "cold-sample": 622,
         "food-evidence": 12,
-        "low-value": 540
+        "low-value": 539
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://overpass-api.de/api/interpreter returned 502",
-        "lastStartedAt": "2026-12-08T13:20:48.359Z",
-        "lastFinishedAt": "2026-12-08T13:20:49.276Z",
-        "lastLatencyMs": 917,
-        "cooldownUntil": 1796736079276,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-        "lastStartedAt": "2026-12-08T13:20:49.276Z",
-        "lastFinishedAt": "2026-12-08T13:20:50.184Z",
-        "lastLatencyMs": 908,
-        "cooldownUntil": 1796736080184,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-12-08T13:20:50.184Z",
-        "lastFinishedAt": "2026-12-08T13:21:05.186Z",
-        "lastLatencyMs": 15002,
-        "cooldownUntil": 1796736095186,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -372,23 +318,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 134,
-      "coldCount": 621,
-      "lowValueCount": 540,
+      "dueCount": 133,
+      "coldCount": 622,
+      "lowValueCount": 539,
       "laneCounts": {
-        "cold-sample": 621,
+        "cold-sample": 622,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 540
+        "low-value": 539
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 204,
         "needs-website": 824,
-        "cold": 621,
-        "candidate": 473
+        "cold": 622,
+        "candidate": 472
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -429,7 +375,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 1
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
