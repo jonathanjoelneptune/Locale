@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-09T11:34:12.220Z",
+  "generatedAt": "2026-12-09T14:40:30.553Z",
   "run": {
-    "startedAt": "2026-12-09T11:34:09.140Z",
+    "startedAt": "2026-12-09T14:40:10.093Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 131,
+      "due": 130,
       "retry": 205,
-      "cold": 628,
-      "lowValue": 533,
+      "cold": 629,
+      "lowValue": 532,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 628,
+        "cold-sample": 629,
         "food-evidence": 12,
-        "low-value": 533
+        "low-value": 532
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "el-cajon",
+        "name": "El Cajon",
+        "group": "east-county",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TypeError fetch failed | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|5031667123",
-        "name": "Parma Cucina Italiana",
+        "key": "san-diego|osm|node|12054081093",
+        "name": "Phở Fifth Avenue",
         "category": "restaurant",
-        "website": "https://www.parmaitaliankitchen.com/",
+        "website": "https://sdpho.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Parma Cucina Italiana (low-value)",
+          "detail": "Checked 1 page on Phở Fifth Avenue (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-23T11:34:11.017Z",
-        "checkedAt": "2026-12-09T11:34:09.419Z"
+        "nextCheckAt": "2027-01-23T14:40:28.360Z",
+        "checkedAt": "2026-12-09T14:40:27.704Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|14174557702",
-        "name": "KnB Bistro",
+        "key": "san-diego|osm|node|12969262343",
+        "name": "Kusina",
         "category": "restaurant",
-        "website": "https://knbbistro.com/",
+        "website": "https://kusinasd.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on KnB Bistro (cold-sample)",
+          "detail": "Checked 5 pages on Kusina (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-09T11:34:12.168Z",
-        "checkedAt": "2026-12-09T11:34:09.465Z"
+        "nextCheckAt": "2027-03-09T14:40:30.515Z",
+        "checkedAt": "2026-12-09T14:40:27.705Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -117,10 +128,11 @@
     },
     "probeAreaCounts": {
       "hillcrest": 1,
-      "college-area": 1
+      "miramar": 1
     },
     "probeGroupCounts": {
-      "uptown-midcity": 2
+      "uptown-midcity": 1,
+      "north-central": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -249,65 +261,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-09T11:34:12.171Z",
-    "durationMs": 3031,
+    "finishedAt": "2026-12-09T14:40:30.518Z",
+    "durationMs": 20425,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 130,
+      "due": 129,
       "retry": 205,
-      "cold": 629,
-      "lowValue": 532,
+      "cold": 630,
+      "lowValue": 531,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 629,
+        "cold-sample": 630,
         "food-evidence": 12,
-        "low-value": 532
+        "low-value": 531
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "fetch failed",
+        "lastStartedAt": "2026-12-09T14:40:10.311Z",
+        "lastFinishedAt": "2026-12-09T14:40:10.787Z",
+        "lastLatencyMs": 476,
+        "cooldownUntil": 1796827240787,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-09T14:40:10.787Z",
+        "lastFinishedAt": "2026-12-09T14:40:12.577Z",
+        "lastLatencyMs": 1790,
+        "cooldownUntil": 1796827242577,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-09T14:40:12.577Z",
+        "lastFinishedAt": "2026-12-09T14:40:27.577Z",
+        "lastLatencyMs": 15000,
+        "cooldownUntil": 1796827257577,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -317,23 +329,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 130,
-      "coldCount": 629,
-      "lowValueCount": 532,
+      "dueCount": 129,
+      "coldCount": 630,
+      "lowValueCount": 531,
       "laneCounts": {
-        "cold-sample": 629,
+        "cold-sample": 630,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 532
+        "low-value": 531
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 205,
         "needs-website": 824,
-        "cold": 629,
-        "candidate": 464
+        "cold": 630,
+        "candidate": 463
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -374,7 +386,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
