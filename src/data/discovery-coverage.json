@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-11T11:44:34.975Z",
+  "generatedAt": "2026-12-11T20:50:40.565Z",
   "run": {
-    "startedAt": "2026-12-11T11:44:33.716Z",
+    "startedAt": "2026-12-11T20:50:20.800Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 139,
+      "due": 142,
       "retry": 205,
-      "cold": 639,
-      "lowValue": 522,
+      "cold": 640,
+      "lowValue": 521,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 639,
+        "cold-sample": 640,
         "food-evidence": 12,
-        "low-value": 522
+        "low-value": 521
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,64 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|7633442509",
-        "name": "Sisters Pizza",
+        "key": "san-diego|osm|node|5102231222",
+        "name": "Snooze",
         "category": "restaurant",
-        "website": "https://www.sisterspizzasd.com/",
+        "website": "https://www.snoozeeatery.com/",
         "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Sisters Pizza (low-value)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-25T11:44:34.380Z",
-        "checkedAt": "2026-12-11T11:44:33.993Z"
+        "nextCheckAt": "2026-12-14T20:50:37.884Z",
+        "checkedAt": "2026-12-11T20:50:37.702Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|1381288530",
-        "name": "Giardino",
+        "key": "san-diego|osm|node|2651673866",
+        "name": "Ace New York Giant Pizza Bar & Lounge",
         "category": "restaurant",
-        "website": "https://www.giardinosd.com/",
+        "website": "https://acenypizza.com/",
+        "attempts": 14,
+        "status": "retry",
+        "probeLane": "food-evidence",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-18T20:50:37.988Z",
+        "checkedAt": "2026-12-11T20:50:37.884Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|11168312137",
+        "name": "Godfather's Diner",
+        "category": "restaurant",
+        "website": "https://m.facebook.com/The.Godfathe.Diner",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on Giardino (cold-sample)",
+          "detail": "Checked 1 page on Godfather's Diner (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-11T11:44:34.926Z",
-        "checkedAt": "2026-12-11T11:44:34.040Z"
+        "nextCheckAt": "2027-03-11T20:50:40.528Z",
+        "checkedAt": "2026-12-11T20:50:37.703Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -105,7 +135,8 @@
     "coldMigrated": 0,
     "probeLaneCounts": {
       "low-value": 1,
-      "cold-sample": 1
+      "cold-sample": 1,
+      "food-evidence": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -117,11 +148,12 @@
     },
     "probeAreaCounts": {
       "hillcrest": 1,
-      "la-mesa": 1
+      "la-mesa": 1,
+      "bostonia": 1
     },
     "probeGroupCounts": {
       "uptown-midcity": 1,
-      "east-county": 1
+      "east-county": 2
     },
     "coverageEquity": {
       "san-diego": {
@@ -247,16 +279,16 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 3,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-12-11T11:44:34.929Z",
-    "durationMs": 1213,
+    "failed": 3,
+    "finishedAt": "2026-12-11T20:50:40.530Z",
+    "durationMs": 19730,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 138,
-      "retry": 205,
+      "due": 140,
+      "retry": 206,
       "cold": 640,
       "lowValue": 521,
       "qualified": 20,
@@ -273,42 +305,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-11T20:50:20.846Z",
+        "lastFinishedAt": "2026-12-11T20:50:35.849Z",
+        "lastLatencyMs": 15003,
+        "cooldownUntil": 1797022265849,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-11T20:50:35.849Z",
+        "lastFinishedAt": "2026-12-11T20:50:36.607Z",
+        "lastLatencyMs": 758,
+        "cooldownUntil": 1797022266607,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-11T20:50:36.607Z",
+        "lastFinishedAt": "2026-12-11T20:50:37.582Z",
+        "lastLatencyMs": 975,
+        "cooldownUntil": 1797022267582,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,7 +350,7 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 138,
+      "dueCount": 140,
       "coldCount": 640,
       "lowValueCount": 521,
       "laneCounts": {
@@ -331,10 +363,10 @@
       },
       "statusCounts": {
         "qualified": 20,
-        "retry": 205,
+        "retry": 206,
         "needs-website": 824,
         "cold": 640,
-        "candidate": 453
+        "candidate": 452
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -375,7 +407,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
