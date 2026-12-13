@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-13T06:20:38.549Z",
+  "generatedAt": "2026-12-13T09:33:17.062Z",
   "run": {
-    "startedAt": "2026-12-13T06:20:37.058Z",
+    "startedAt": "2026-12-13T09:32:58.751Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 148,
+      "due": 150,
       "retry": 209,
-      "cold": 644,
-      "lowValue": 517,
+      "cold": 645,
+      "lowValue": 516,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 644,
+        "cold-sample": 645,
         "food-evidence": 12,
-        "low-value": 517
+        "low-value": 516
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|1834875875",
-        "name": "Sushi Deli",
+        "key": "san-diego|osm|node|13120261301",
+        "name": "Kinchana",
         "category": "restaurant",
-        "website": "https://www.sushideliusa.com/",
-        "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Sushi Deli (low-value)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-27T06:20:38.365Z",
-        "checkedAt": "2026-12-13T06:20:37.258Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|13057380601",
-        "name": "Cali Mex Cocina",
-        "category": "restaurant",
-        "website": "https://calimexcocinaca.com/",
+        "website": "https://kinchana.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Cali Mex Cocina (cold-sample)",
+          "detail": "Checked 1 page on Kinchana (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-13T06:20:38.507Z",
-        "checkedAt": "2026-12-13T06:20:37.291Z"
+        "nextCheckAt": "2027-03-13T09:33:16.692Z",
+        "checkedAt": "2026-12-13T09:33:16.182Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|31816843",
+        "name": "Sushi Deli 3",
+        "category": "restaurant",
+        "website": "https://www.sushideliusa.com/sushi-deli-3",
+        "attempts": 1,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Sushi Deli 3 (low-value)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-27T09:33:17.014Z",
+        "checkedAt": "2026-12-13T09:33:16.180Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,12 +127,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "hillcrest": 1,
-      "lemon-grove": 1
+      "convoy": 1,
+      "city-heights": 1
     },
     "probeGroupCounts": {
-      "uptown-midcity": 1,
-      "east-county": 1
+      "north-central": 1,
+      "uptown-midcity": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -131,7 +142,7 @@
         "zeroEventAreas": 172,
         "zeroEventRate": 0.915,
         "groupPassRateSpread": 0,
-        "groupGapSpread": 9.5,
+        "groupGapSpread": 9,
         "equityScore": 21.3,
         "groups": {
           "south-bay": {
@@ -184,10 +195,10 @@
             "passing": 0,
             "zeroEventAreas": 15,
             "passRate": 0,
-            "averageGapScore": 90.47368421052632,
-            "averageEvents": 4.157894736842105,
+            "averageGapScore": 91,
+            "averageEvents": 3.9473684210526314,
             "averageVenues": 1.631578947368421,
-            "deficitScore": 94.56052631578947
+            "deficitScore": 94.74473684210525
           },
           "central-core": {
             "group": "central-core",
@@ -250,65 +261,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-13T06:20:38.509Z",
-    "durationMs": 1451,
+    "finishedAt": "2026-12-13T09:33:17.016Z",
+    "durationMs": 18265,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 147,
+      "due": 149,
       "retry": 209,
-      "cold": 645,
-      "lowValue": 516,
+      "cold": 646,
+      "lowValue": 515,
       "qualified": 20,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 719,
         "event-evidence": 243,
         "event-likely": 116,
-        "cold-sample": 645,
+        "cold-sample": 646,
         "food-evidence": 12,
-        "low-value": 516
+        "low-value": 515
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-13T09:32:58.817Z",
+        "lastFinishedAt": "2026-12-13T09:32:59.801Z",
+        "lastLatencyMs": 984,
+        "cooldownUntil": 1797154409801,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-13T09:32:59.801Z",
+        "lastFinishedAt": "2026-12-13T09:33:01.034Z",
+        "lastLatencyMs": 1233,
+        "cooldownUntil": 1797154411033,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-13T09:33:01.034Z",
+        "lastFinishedAt": "2026-12-13T09:33:16.034Z",
+        "lastLatencyMs": 15000,
+        "cooldownUntil": 1797154426034,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,23 +329,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 147,
-      "coldCount": 645,
-      "lowValueCount": 516,
+      "dueCount": 149,
+      "coldCount": 646,
+      "lowValueCount": 515,
       "laneCounts": {
-        "cold-sample": 645,
+        "cold-sample": 646,
         "event-evidence": 207,
         "event-likely": 116,
         "exploratory": 646,
         "food-evidence": 12,
-        "low-value": 516
+        "low-value": 515
       },
       "statusCounts": {
         "qualified": 20,
         "retry": 209,
         "needs-website": 824,
-        "cold": 645,
-        "candidate": 444
+        "cold": 646,
+        "candidate": 443
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -375,7 +386,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
