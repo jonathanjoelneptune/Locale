@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T21:57:33.513Z",
+  "generatedAt": "2026-12-14T01:17:53.973Z",
   "run": {
-    "startedAt": "2026-12-13T21:57:31.072Z",
+    "startedAt": "2026-12-14T01:17:18.863Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 155,
-      "retry": 209,
+      "retry": 210,
       "cold": 647,
       "lowValue": 514,
       "qualified": 20,
@@ -24,7 +24,18 @@
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,64 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12596938342",
-        "name": "Swami's Cafe",
-        "category": "restaurant",
-        "website": "https://www.swamiscafe.com/",
-        "attempts": 1,
+        "key": "san-diego|osm|way|31801720",
+        "name": "Bivouac Ciderworks",
+        "category": "bar",
+        "website": "https://www.bivouaccider.com/",
+        "attempts": 10,
         "status": "retry",
-        "probeLane": "low-value",
+        "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
+          "reason": "no-supported-calendar",
+          "detail": "Checked 3 pages on Bivouac Ciderworks (event-likely)",
+          "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-16T21:57:31.811Z",
-        "checkedAt": "2026-12-13T21:57:31.432Z"
+        "nextCheckAt": "2027-01-13T01:17:51.081Z",
+        "checkedAt": "2026-12-14T01:17:50.197Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12634592101",
-        "name": "Zest Wine Bistro",
+        "key": "san-diego|osm|node|12125576387",
+        "name": "Szechuan Chef Chinese Cuisine",
         "category": "restaurant",
-        "website": "https://www.zestwinebistro.com/",
-        "attempts": 2,
+        "website": "https://www.szechuanchefca.com/",
+        "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on Zest Wine Bistro (cold-sample)",
+          "detail": "Checked 1 page on Szechuan Chef Chinese Cuisine (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-13T21:57:33.436Z",
-        "checkedAt": "2026-12-13T21:57:31.474Z"
+        "nextCheckAt": "2027-01-28T01:17:51.340Z",
+        "checkedAt": "2026-12-14T01:17:50.199Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|14080833560",
+        "name": "Madurai Kitchen",
+        "category": "restaurant",
+        "website": "https://maduraikitchenveg.com/",
+        "attempts": 2,
+        "status": "retry",
+        "probeLane": "low-value",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 503",
+          "statusCode": 503
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-16T01:17:53.855Z",
+        "checkedAt": "2026-12-14T01:17:51.082Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -104,6 +134,7 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
+      "event-likely": 1,
       "low-value": 1,
       "cold-sample": 1
     },
@@ -116,10 +147,13 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "la-mesa": 2
+      "north-park": 1,
+      "convoy": 1,
+      "miramar": 1
     },
     "probeGroupCounts": {
-      "east-county": 2
+      "uptown-midcity": 1,
+      "north-central": 2
     },
     "coverageEquity": {
       "san-diego": {
@@ -245,16 +279,16 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 3,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-12-13T21:57:33.453Z",
-    "durationMs": 2381,
+    "failed": 3,
+    "finishedAt": "2026-12-14T01:17:53.928Z",
+    "durationMs": 35065,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 154,
-      "retry": 210,
+      "due": 153,
+      "retry": 211,
       "cold": 647,
       "lowValue": 514,
       "qualified": 20,
@@ -271,42 +305,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-14T01:17:19.155Z",
+        "lastFinishedAt": "2026-12-14T01:17:34.158Z",
+        "lastLatencyMs": 15003,
+        "cooldownUntil": 1797211084158,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-14T01:17:34.158Z",
+        "lastFinishedAt": "2026-12-14T01:17:35.050Z",
+        "lastLatencyMs": 892,
+        "cooldownUntil": 1797211085050,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-14T01:17:35.050Z",
+        "lastFinishedAt": "2026-12-14T01:17:50.049Z",
+        "lastLatencyMs": 14999,
+        "cooldownUntil": 1797211100049,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -316,7 +350,7 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 20,
       "needsWebsiteCount": 824,
-      "dueCount": 154,
+      "dueCount": 153,
       "coldCount": 647,
       "lowValueCount": 514,
       "laneCounts": {
@@ -329,10 +363,10 @@
       },
       "statusCounts": {
         "qualified": 20,
-        "retry": 210,
+        "retry": 211,
         "needs-website": 824,
         "cold": 647,
-        "candidate": 441
+        "candidate": 440
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -373,7 +407,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
