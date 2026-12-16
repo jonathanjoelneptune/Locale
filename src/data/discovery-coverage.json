@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-16T14:12:46.845Z",
+  "generatedAt": "2026-12-16T17:30:41.390Z",
   "run": {
-    "startedAt": "2026-12-16T14:12:34.105Z",
+    "startedAt": "2026-12-16T17:30:13.292Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 167,
+      "due": 169,
       "retry": 211,
-      "cold": 655,
-      "lowValue": 506,
+      "cold": 656,
+      "lowValue": 505,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 655,
+        "cold-sample": 656,
         "food-evidence": 12,
-        "low-value": 506
+        "low-value": 505
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,64 +65,83 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31818790",
-        "name": "The Cottage",
+        "key": "san-diego|osm|way|544065366",
+        "name": "Sushi Lounge",
         "category": "restaurant",
-        "website": "https://cottagelajolla.com/",
+        "website": "https://www.sushiloungesd.com/",
+        "attempts": 5,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-15T17:30:30.211Z",
+        "checkedAt": "2026-12-16T17:30:29.805Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|3804832757",
+        "name": "analog bar",
+        "category": "bar",
+        "website": "http://www.analogbar.com/",
+        "attempts": 6,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-15T17:30:30.379Z",
+        "checkedAt": "2026-12-16T17:30:29.803Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|7723071344",
+        "name": "The Fire Spot",
+        "category": "restaurant",
+        "website": "https://thefirespotgo.twupro.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on The Cottage (low-value)",
+          "detail": "Checked 1 page on The Fire Spot (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-30T14:12:35.782Z",
-        "checkedAt": "2026-12-16T14:12:34.447Z"
+        "nextCheckAt": "2027-01-30T17:30:32.655Z",
+        "checkedAt": "2026-12-16T17:30:30.379Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31816699",
-        "name": "Applebee's",
-        "category": "restaurant",
-        "website": "https://restaurants.applebees.com/en-us/ca/san-diego/9480-east-mira-mesa-blvd.-79042",
-        "attempts": 2,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on Applebee's (cold-sample)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-03-16T14:12:37.747Z",
-        "checkedAt": "2026-12-16T14:12:35.782Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|way|377357193",
-        "name": "San Diego Central Library",
+        "key": "san-diego|osm|way|31840107",
+        "name": "City Heights-Weingart Branch San Diego City Library",
         "category": "library",
-        "website": "https://www.sandiego.gov/public-library/central-library",
+        "website": "https://www.sandiego.gov/public-library/locations/city-heights-weingart-library-and-performance-annex",
         "attempts": 6,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on San Diego Central Library (event-likely)",
+          "detail": "Checked 5 pages on City Heights-Weingart Branch San Diego City Library (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-15T14:12:46.801Z",
-        "checkedAt": "2026-12-16T14:12:34.406Z"
+        "nextCheckAt": "2027-01-15T17:30:41.346Z",
+        "checkedAt": "2026-12-16T17:30:30.212Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -123,9 +153,9 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 1,
-      "low-value": 1,
-      "cold-sample": 1
+      "event-likely": 2,
+      "cold-sample": 1,
+      "low-value": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -136,13 +166,16 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "sherman-heights": 1,
-      "la-jolla": 1,
-      "mira-mesa": 1
+      "columbia-district": 1,
+      "poway": 1,
+      "city-heights": 1,
+      "convoy": 1
     },
     "probeGroupCounts": {
-      "south-bay": 1,
-      "north-central": 2
+      "central-core": 1,
+      "north-inland": 1,
+      "uptown-midcity": 1,
+      "north-central": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -268,68 +301,68 @@
         "groups": {}
       }
     },
-    "probed": 3,
+    "probed": 4,
     "promoted": 0,
-    "failed": 3,
-    "finishedAt": "2026-12-16T14:12:46.804Z",
-    "durationMs": 12699,
+    "failed": 4,
+    "finishedAt": "2026-12-16T17:30:41.348Z",
+    "durationMs": 28056,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 165,
+      "due": 166,
       "retry": 211,
-      "cold": 656,
-      "lowValue": 505,
+      "cold": 657,
+      "lowValue": 504,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 656,
+        "cold-sample": 657,
         "food-evidence": 12,
-        "low-value": 505
+        "low-value": 504
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-16T17:30:13.349Z",
+        "lastFinishedAt": "2026-12-16T17:30:14.163Z",
+        "lastLatencyMs": 814,
+        "cooldownUntil": 1797442244163,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-16T17:30:14.163Z",
+        "lastFinishedAt": "2026-12-16T17:30:14.625Z",
+        "lastLatencyMs": 462,
+        "cooldownUntil": 1797442244625,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-16T17:30:14.625Z",
+        "lastFinishedAt": "2026-12-16T17:30:29.627Z",
+        "lastLatencyMs": 15002,
+        "cooldownUntil": 1797442259627,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -339,23 +372,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 23,
       "needsWebsiteCount": 824,
-      "dueCount": 165,
-      "coldCount": 656,
-      "lowValueCount": 505,
+      "dueCount": 166,
+      "coldCount": 657,
+      "lowValueCount": 504,
       "laneCounts": {
-        "cold-sample": 656,
+        "cold-sample": 657,
         "event-evidence": 206,
         "event-likely": 116,
         "exploratory": 647,
         "food-evidence": 12,
-        "low-value": 505
+        "low-value": 504
       },
       "statusCounts": {
         "qualified": 23,
         "retry": 211,
         "needs-website": 824,
-        "cold": 656,
-        "candidate": 428
+        "cold": 657,
+        "candidate": 427
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -396,7 +429,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
