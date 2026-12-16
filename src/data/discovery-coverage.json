@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-16T21:25:18.055Z",
+  "generatedAt": "2026-12-16T23:31:30.477Z",
   "run": {
-    "startedAt": "2026-12-16T21:24:45.799Z",
+    "startedAt": "2026-12-16T23:31:09.859Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 169,
+      "due": 166,
       "retry": 211,
-      "cold": 657,
-      "lowValue": 504,
+      "cold": 658,
+      "lowValue": 503,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 657,
+        "cold-sample": 658,
         "food-evidence": 12,
-        "low-value": 504
+        "low-value": 503
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "el-cajon",
+        "name": "El Cajon",
+        "group": "east-county",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,102 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|498782115",
-        "name": "The Whiskey House",
-        "category": "observed-venue",
-        "website": "https://www.thewhiskeyhousesd.com/",
-        "attempts": 11,
-        "status": "retry",
-        "probeLane": "exploratory",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-23T21:24:46.854Z",
-        "checkedAt": "2026-12-16T21:24:46.365Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|6549507497",
-        "name": "Border X Brewing",
-        "category": "bar",
-        "website": "https://borderxbrewing.com/",
-        "attempts": 10,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 520",
-          "statusCode": 520
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-23T21:24:47.441Z",
-        "checkedAt": "2026-12-16T21:24:46.215Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|368171005",
-        "name": "Oak Park Branch San Diego Public Library",
-        "category": "library",
-        "website": "https://www.sandiego.gov/public-library/locations/oak-park-library",
-        "attempts": 6,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 5 pages on Oak Park Branch San Diego Public Library (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-15T21:24:53.151Z",
-        "checkedAt": "2026-12-16T21:24:46.854Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|13706823875",
-        "name": "Bale French Sandwiches",
+        "key": "san-diego|osm|node|12105443707",
+        "name": "The Great Greek Mediterranean Grill",
         "category": "restaurant",
-        "website": "https://balefrenchsandwiches.twupro.com/",
+        "website": "https://www.thegreatgreekgrill.com/san-diego-ca",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "low-value",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-19T23:31:27.482Z",
+        "checkedAt": "2026-12-16T23:31:27.095Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|14220665329",
+        "name": "Breakfast Republic",
+        "category": "restaurant",
+        "website": "https://breakfastrepublic.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Bale French Sandwiches (cold-sample)",
+          "detail": "Checked 2 pages on Breakfast Republic (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-16T21:24:54.948Z",
-        "checkedAt": "2026-12-16T21:24:53.152Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|13030199962",
-        "name": "The Godfather",
-        "category": "restaurant",
-        "website": "https://www.godfatherrestaurant.com/",
-        "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on The Godfather (low-value)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-30T21:25:17.993Z",
-        "checkedAt": "2026-12-16T21:24:47.441Z"
+        "nextCheckAt": "2027-03-16T23:31:30.445Z",
+        "checkedAt": "2026-12-16T23:31:27.096Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -161,8 +115,6 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 2,
-      "exploratory": 1,
       "low-value": 1,
       "cold-sample": 1
     },
@@ -175,16 +127,10 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "barrio-logan": 1,
-      "columbia-district": 1,
-      "city-heights": 1,
       "convoy": 1,
       "mira-mesa": 1
     },
     "probeGroupCounts": {
-      "south-bay": 1,
-      "central-core": 1,
-      "uptown-midcity": 1,
       "north-central": 2
     },
     "coverageEquity": {
@@ -311,16 +257,16 @@
         "groups": {}
       }
     },
-    "probed": 5,
+    "probed": 2,
     "promoted": 0,
-    "failed": 5,
-    "finishedAt": "2026-12-16T21:25:18.012Z",
-    "durationMs": 32213,
+    "failed": 2,
+    "finishedAt": "2026-12-16T23:31:30.447Z",
+    "durationMs": 20588,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 165,
-      "retry": 211,
+      "retry": 212,
       "cold": 658,
       "lowValue": 503,
       "qualified": 23,
@@ -337,42 +283,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-16T23:31:09.900Z",
+        "lastFinishedAt": "2026-12-16T23:31:24.901Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1797463914901,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-16T23:31:24.901Z",
+        "lastFinishedAt": "2026-12-16T23:31:25.867Z",
+        "lastLatencyMs": 966,
+        "cooldownUntil": 1797463915867,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-16T23:31:25.867Z",
+        "lastFinishedAt": "2026-12-16T23:31:26.960Z",
+        "lastLatencyMs": 1093,
+        "cooldownUntil": 1797463916960,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -395,10 +341,10 @@
       },
       "statusCounts": {
         "qualified": 23,
-        "retry": 211,
+        "retry": 212,
         "needs-website": 824,
         "cold": 658,
-        "candidate": 426
+        "candidate": 425
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -439,7 +385,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
