@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T23:31:30.477Z",
+  "generatedAt": "2026-12-17T02:23:36.101Z",
   "run": {
-    "startedAt": "2026-12-16T23:31:09.859Z",
+    "startedAt": "2026-12-17T02:23:27.592Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 166,
-      "retry": 211,
+      "due": 167,
+      "retry": 212,
       "cold": 658,
       "lowValue": 503,
       "qualified": 23,
@@ -24,18 +24,7 @@
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "el-cajon",
-        "name": "El Cajon",
-        "group": "east-county",
-        "gapScore": 100,
-        "equityPriority": 206,
-        "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
-      }
-    ],
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -65,45 +54,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12105443707",
-        "name": "The Great Greek Mediterranean Grill",
+        "key": "san-diego|osm|node|7141981386",
+        "name": "The Grill at Vine Ripe",
         "category": "restaurant",
-        "website": "https://www.thegreatgreekgrill.com/san-diego-ca",
+        "website": "https://grillatvine.com/",
         "attempts": 1,
-        "status": "retry",
-        "probeLane": "low-value",
+        "status": "cold",
+        "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on The Grill at Vine Ripe (low-value)",
+          "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-19T23:31:27.482Z",
-        "checkedAt": "2026-12-16T23:31:27.095Z"
+        "nextCheckAt": "2027-01-31T02:23:34.547Z",
+        "checkedAt": "2026-12-17T02:23:27.786Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|14220665329",
-        "name": "Breakfast Republic",
+        "key": "san-diego|osm|way|761929457",
+        "name": "Chuck E. Cheese",
         "category": "restaurant",
-        "website": "https://breakfastrepublic.com/",
+        "website": "https://locations.chuckecheese.com/us/ca/sandiego/9840-hibert-st.",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on Breakfast Republic (cold-sample)",
+          "detail": "Checked 7 pages on Chuck E. Cheese (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-16T23:31:30.445Z",
-        "checkedAt": "2026-12-16T23:31:27.096Z"
+        "nextCheckAt": "2027-03-17T02:23:36.067Z",
+        "checkedAt": "2026-12-17T02:23:27.815Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -127,11 +116,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "convoy": 1,
+      "la-mesa": 1,
       "mira-mesa": 1
     },
     "probeGroupCounts": {
-      "north-central": 2
+      "east-county": 1,
+      "north-central": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -260,65 +250,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-16T23:31:30.447Z",
-    "durationMs": 20588,
+    "finishedAt": "2026-12-17T02:23:36.069Z",
+    "durationMs": 8477,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 165,
+      "due": 166,
       "retry": 212,
-      "cold": 658,
-      "lowValue": 503,
+      "cold": 659,
+      "lowValue": 502,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 658,
+        "cold-sample": 659,
         "food-evidence": 12,
-        "low-value": 503
+        "low-value": 502
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-12-16T23:31:09.900Z",
-        "lastFinishedAt": "2026-12-16T23:31:24.901Z",
-        "lastLatencyMs": 15001,
-        "cooldownUntil": 1797463914901,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-        "lastStartedAt": "2026-12-16T23:31:24.901Z",
-        "lastFinishedAt": "2026-12-16T23:31:25.867Z",
-        "lastLatencyMs": 966,
-        "cooldownUntil": 1797463915867,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
-        "lastStartedAt": "2026-12-16T23:31:25.867Z",
-        "lastFinishedAt": "2026-12-16T23:31:26.960Z",
-        "lastLatencyMs": 1093,
-        "cooldownUntil": 1797463916960,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -328,23 +318,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 23,
       "needsWebsiteCount": 824,
-      "dueCount": 165,
-      "coldCount": 658,
-      "lowValueCount": 503,
+      "dueCount": 166,
+      "coldCount": 659,
+      "lowValueCount": 502,
       "laneCounts": {
-        "cold-sample": 658,
+        "cold-sample": 659,
         "event-evidence": 206,
         "event-likely": 116,
         "exploratory": 647,
         "food-evidence": 12,
-        "low-value": 503
+        "low-value": 502
       },
       "statusCounts": {
         "qualified": 23,
         "retry": 212,
         "needs-website": 824,
-        "cold": 658,
-        "candidate": 425
+        "cold": 659,
+        "candidate": 424
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -385,7 +375,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 1
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
