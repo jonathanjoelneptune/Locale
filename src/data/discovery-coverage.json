@@ -1,41 +1,30 @@
 {
-  "generatedAt": "2026-12-17T13:48:07.196Z",
+  "generatedAt": "2026-12-17T15:18:29.054Z",
   "run": {
-    "startedAt": "2026-12-17T13:47:48.411Z",
+    "startedAt": "2026-12-17T15:18:26.582Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 169,
+      "due": 167,
       "retry": 212,
-      "cold": 663,
-      "lowValue": 498,
+      "cold": 664,
+      "lowValue": 497,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 663,
+        "cold-sample": 664,
         "food-evidence": 12,
-        "low-value": 498
+        "low-value": 497
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "el-cajon",
-        "name": "El Cajon",
-        "group": "east-county",
-        "gapScore": 100,
-        "equityPriority": 206,
-        "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
-      }
-    ],
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -65,33 +54,33 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12123558795",
-        "name": "Gen Korean BBQ",
+        "key": "san-diego|osm|node|9440579435",
+        "name": "Gyu-Kaku",
         "category": "restaurant",
-        "website": "https://www.genkoreanbbq.com/",
+        "website": "https://www.gyu-kaku.com/",
         "attempts": 2,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Gen Korean BBQ (cold-sample)",
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-17T13:48:06.162Z",
-        "checkedAt": "2026-12-17T13:48:05.222Z"
+        "nextCheckAt": "2026-12-19T15:18:27.404Z",
+        "checkedAt": "2026-12-17T15:18:27.102Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|5430493621",
+        "key": "san-diego|osm|node|6722520087",
         "name": "The Taco Stand",
         "category": "restaurant",
-        "website": "https://letstaco.com/",
+        "website": "https://www.letstaco.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
@@ -102,27 +91,8 @@
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-31T13:48:07.040Z",
-        "checkedAt": "2026-12-17T13:48:06.162Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|6635562870",
-        "name": "Yard House",
-        "category": "observed-venue",
-        "website": "https://www.yardhouse.com/locations/ca/san-diego/san-diego-mission-valley-mall/8363",
-        "attempts": 6,
-        "status": "retry",
-        "probeLane": "exploratory",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Yard House (exploratory)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-16T13:48:07.139Z",
-        "checkedAt": "2026-12-17T13:48:05.221Z"
+        "nextCheckAt": "2027-01-31T15:18:29.016Z",
+        "checkedAt": "2026-12-17T15:18:26.983Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -134,9 +104,8 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "exploratory": 1,
-      "cold-sample": 1,
-      "low-value": 1
+      "low-value": 1,
+      "cold-sample": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -147,13 +116,11 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "university-heights": 1,
-      "mira-mesa": 1,
-      "north-park": 1
+      "la-jolla": 1,
+      "mira-mesa": 1
     },
     "probeGroupCounts": {
-      "uptown-midcity": 2,
-      "north-central": 1
+      "north-central": 2
     },
     "coverageEquity": {
       "san-diego": {
@@ -279,16 +246,16 @@
         "groups": {}
       }
     },
-    "probed": 3,
+    "probed": 2,
     "promoted": 0,
-    "failed": 3,
-    "finishedAt": "2026-12-17T13:48:07.141Z",
-    "durationMs": 18730,
+    "failed": 2,
+    "finishedAt": "2026-12-17T15:18:29.019Z",
+    "durationMs": 2437,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 167,
-      "retry": 212,
+      "due": 166,
+      "retry": 213,
       "cold": 664,
       "lowValue": 497,
       "qualified": 23,
@@ -305,42 +272,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://overpass-api.de/api/interpreter returned 502",
-        "lastStartedAt": "2026-12-17T13:47:48.542Z",
-        "lastFinishedAt": "2026-12-17T13:47:49.396Z",
-        "lastLatencyMs": 854,
-        "cooldownUntil": 1797515299396,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-        "lastStartedAt": "2026-12-17T13:47:49.396Z",
-        "lastFinishedAt": "2026-12-17T13:47:50.047Z",
-        "lastLatencyMs": 651,
-        "cooldownUntil": 1797515300047,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-12-17T13:47:50.047Z",
-        "lastFinishedAt": "2026-12-17T13:48:05.049Z",
-        "lastLatencyMs": 15002,
-        "cooldownUntil": 1797515315049,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -350,7 +317,7 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 23,
       "needsWebsiteCount": 824,
-      "dueCount": 167,
+      "dueCount": 166,
       "coldCount": 664,
       "lowValueCount": 497,
       "laneCounts": {
@@ -363,10 +330,10 @@
       },
       "statusCounts": {
         "qualified": 23,
-        "retry": 212,
+        "retry": 213,
         "needs-website": 824,
         "cold": 664,
-        "candidate": 419
+        "candidate": 418
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -407,7 +374,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 1
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
