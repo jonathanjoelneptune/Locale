@@ -1,41 +1,30 @@
 {
-  "generatedAt": "2026-12-18T02:39:59.929Z",
+  "generatedAt": "2026-12-18T05:47:30.558Z",
   "run": {
-    "startedAt": "2026-12-18T02:39:07.184Z",
+    "startedAt": "2026-12-18T05:47:29.120Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 168,
       "retry": 214,
-      "cold": 670,
-      "lowValue": 491,
+      "cold": 671,
+      "lowValue": 490,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 670,
+        "cold-sample": 671,
         "food-evidence": 12,
-        "low-value": 491
+        "low-value": 490
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "el-cajon",
-        "name": "El Cajon",
-        "group": "east-county",
-        "gapScore": 100,
-        "equityPriority": 206,
-        "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TypeError fetch failed | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
-      }
-    ],
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -65,45 +54,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|13645902604",
-        "name": "Uncle Joey's Pizza & Grill",
+        "key": "san-diego|osm|node|5430467022",
+        "name": "Underbelly North Park",
         "category": "restaurant",
-        "website": "https://www.unclejoeyspizzagrill.com/",
+        "website": "https://godblessunderbelly.com/",
         "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Uncle Joey's Pizza & Grill (low-value)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 429",
+          "statusCode": 429
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-01T02:39:26.316Z",
-        "checkedAt": "2026-12-18T02:39:24.090Z"
+        "nextCheckAt": "2026-12-20T05:47:29.642Z",
+        "checkedAt": "2026-12-18T05:47:29.444Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|7714449339",
-        "name": "Meet Fresh",
+        "key": "san-diego|osm|node|12239240674",
+        "name": "Mom Kitchen",
         "category": "restaurant",
-        "website": "https://www.meetfresh.us/",
+        "website": "https://www.usmomkitchen.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on Meet Fresh (cold-sample)",
+          "detail": "Checked 1 page on Mom Kitchen (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-18T02:39:59.884Z",
-        "checkedAt": "2026-12-18T02:39:24.092Z"
+        "nextCheckAt": "2027-03-18T05:47:30.515Z",
+        "checkedAt": "2026-12-18T05:47:29.510Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -127,11 +116,11 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "la-mesa": 1,
+      "north-park": 1,
       "mira-mesa": 1
     },
     "probeGroupCounts": {
-      "east-county": 1,
+      "uptown-midcity": 1,
       "north-central": 1
     },
     "coverageEquity": {
@@ -142,7 +131,7 @@
         "zeroEventAreas": 172,
         "zeroEventRate": 0.915,
         "groupPassRateSpread": 0,
-        "groupGapSpread": 3.3,
+        "groupGapSpread": 2.5,
         "equityScore": 21.3,
         "groups": {
           "south-bay": {
@@ -195,10 +184,10 @@
             "passing": 0,
             "zeroEventAreas": 15,
             "passRate": 0,
-            "averageGapScore": 96.6842105263158,
-            "averageEvents": 1.0526315789473684,
-            "averageVenues": 0.8421052631578947,
-            "deficitScore": 96.73421052631579
+            "averageGapScore": 97.6842105263158,
+            "averageEvents": 0.21052631578947367,
+            "averageVenues": 0.21052631578947367,
+            "deficitScore": 97.08421052631579
           },
           "central-core": {
             "group": "central-core",
@@ -261,13 +250,13 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-18T02:39:59.888Z",
-    "durationMs": 52704,
+    "finishedAt": "2026-12-18T05:47:30.517Z",
+    "durationMs": 1397,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 167,
-      "retry": 214,
+      "retry": 215,
       "cold": 671,
       "lowValue": 490,
       "qualified": 23,
@@ -284,42 +273,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "fetch failed",
-        "lastStartedAt": "2026-12-18T02:39:07.483Z",
-        "lastFinishedAt": "2026-12-18T02:39:07.951Z",
-        "lastLatencyMs": 468,
-        "cooldownUntil": 1797561577951,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-        "lastStartedAt": "2026-12-18T02:39:07.951Z",
-        "lastFinishedAt": "2026-12-18T02:39:08.941Z",
-        "lastLatencyMs": 990,
-        "cooldownUntil": 1797561578941,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-12-18T02:39:08.941Z",
-        "lastFinishedAt": "2026-12-18T02:39:23.942Z",
-        "lastLatencyMs": 15001,
-        "cooldownUntil": 1797561593942,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -342,10 +331,10 @@
       },
       "statusCounts": {
         "qualified": 23,
-        "retry": 214,
+        "retry": 215,
         "needs-website": 824,
         "cold": 671,
-        "candidate": 410
+        "candidate": 409
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -386,7 +375,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 1
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
