@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T21:50:23.267Z",
+  "generatedAt": "2026-12-18T23:44:56.478Z",
   "run": {
-    "startedAt": "2026-12-18T21:50:18.715Z",
+    "startedAt": "2026-12-18T23:44:31.904Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 168,
-      "retry": 218,
+      "due": 167,
+      "retry": 219,
       "cold": 674,
       "lowValue": 487,
       "qualified": 23,
@@ -24,18 +24,7 @@
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "convoy",
-        "name": "Convoy District",
-        "group": "north-central",
-        "gapScore": 100,
-        "equityPriority": 206,
-        "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
-      }
-    ],
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -65,64 +54,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|2651673866",
-        "name": "Ace New York Giant Pizza Bar & Lounge",
+        "key": "san-diego|osm|node|12125749032",
+        "name": "Yokohama Yakitori Koubou",
         "category": "restaurant",
-        "website": "https://acenypizza.com/",
-        "attempts": 15,
-        "status": "retry",
-        "probeLane": "food-evidence",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-25T21:50:22.355Z",
-        "checkedAt": "2026-12-18T21:50:22.259Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|9316839892",
-        "name": "Pho & Wings",
-        "category": "restaurant",
-        "website": "https://www.phoandwings.com/",
-        "attempts": 2,
-        "status": "retry",
-        "probeLane": "low-value",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 404",
-          "statusCode": 404
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-17T21:50:22.738Z",
-        "checkedAt": "2026-12-18T21:50:22.356Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|12105294356",
-        "name": "Yin Tang Spicy Hot Pot",
-        "category": "restaurant",
-        "website": "https://www.yintangsandiego.com/",
+        "website": "https://yokohamayakitorikoubou.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Yin Tang Spicy Hot Pot (low-value)",
+          "detail": "Checked 1 page on Yokohama Yakitori Koubou (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-01T21:50:23.201Z",
-        "checkedAt": "2026-12-18T21:50:22.257Z"
+        "nextCheckAt": "2027-02-01T23:44:35.575Z",
+        "checkedAt": "2026-12-18T23:44:32.420Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|11168785338",
+        "name": "Wild Thyme Bar & Grill",
+        "category": "restaurant",
+        "website": "https://wildthymesd.com/",
+        "attempts": 4,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Wild Thyme Bar & Grill (cold-sample)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-17T23:44:56.328Z",
+        "checkedAt": "2026-12-18T23:44:32.284Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -134,9 +104,8 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "low-value": 1,
-      "food-evidence": 1,
-      "cold-sample": 1
+      "cold-sample": 1,
+      "low-value": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -147,13 +116,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "convoy": 1,
-      "bostonia": 1,
-      "scripps-ranch": 1
+      "city-heights": 1,
+      "convoy": 1
     },
     "probeGroupCounts": {
-      "north-central": 2,
-      "east-county": 1
+      "uptown-midcity": 1,
+      "north-central": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -279,68 +247,68 @@
         "groups": {}
       }
     },
-    "probed": 3,
+    "probed": 2,
     "promoted": 0,
-    "failed": 3,
-    "finishedAt": "2026-12-18T21:50:23.209Z",
-    "durationMs": 4494,
+    "failed": 2,
+    "finishedAt": "2026-12-18T23:44:56.344Z",
+    "durationMs": 24440,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 166,
       "retry": 219,
-      "cold": 674,
-      "lowValue": 487,
+      "cold": 675,
+      "lowValue": 486,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 674,
+        "cold-sample": 675,
         "food-evidence": 12,
-        "low-value": 487
+        "low-value": 486
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://overpass-api.de/api/interpreter returned 502",
-        "lastStartedAt": "2026-12-18T21:50:18.788Z",
-        "lastFinishedAt": "2026-12-18T21:50:19.844Z",
-        "lastLatencyMs": 1056,
-        "cooldownUntil": 1797630649844,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-        "lastStartedAt": "2026-12-18T21:50:19.844Z",
-        "lastFinishedAt": "2026-12-18T21:50:20.904Z",
-        "lastLatencyMs": 1060,
-        "cooldownUntil": 1797630650904,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
-        "lastStartedAt": "2026-12-18T21:50:20.904Z",
-        "lastFinishedAt": "2026-12-18T21:50:22.040Z",
-        "lastLatencyMs": 1136,
-        "cooldownUntil": 1797630652040,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -351,22 +319,22 @@
       "qualifiedCount": 23,
       "needsWebsiteCount": 824,
       "dueCount": 166,
-      "coldCount": 674,
-      "lowValueCount": 487,
+      "coldCount": 675,
+      "lowValueCount": 486,
       "laneCounts": {
-        "cold-sample": 674,
+        "cold-sample": 675,
         "event-evidence": 206,
         "event-likely": 116,
         "exploratory": 647,
         "food-evidence": 12,
-        "low-value": 487
+        "low-value": 486
       },
       "statusCounts": {
         "qualified": 23,
         "retry": 219,
         "needs-website": 824,
-        "cold": 674,
-        "candidate": 402
+        "cold": 675,
+        "candidate": 401
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -407,7 +375,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 1
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
