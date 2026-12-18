@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-18T13:51:10.449Z",
+  "generatedAt": "2026-12-18T15:42:06.968Z",
   "run": {
-    "startedAt": "2026-12-18T13:51:08.929Z",
+    "startedAt": "2026-12-18T15:41:49.313Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 168,
+      "due": 169,
       "retry": 217,
-      "cold": 672,
-      "lowValue": 489,
+      "cold": 673,
+      "lowValue": 488,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 672,
+        "cold-sample": 673,
         "food-evidence": 12,
-        "low-value": 489
+        "low-value": 488
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "el-cajon",
+        "name": "El Cajon",
+        "group": "east-county",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TypeError fetch failed | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,64 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|11751911469",
-        "name": "Gaetano's Italian Restaurant",
-        "category": "restaurant",
-        "website": "https://www.gaetanositalianrestaurant.com/",
-        "attempts": 2,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "key": "san-diego|osm|node|12838470251",
+        "name": "Raised by Wolves",
+        "category": "bar",
+        "website": "https://raisedxwolves.com/",
+        "attempts": 8,
+        "status": "retry",
+        "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Gaetano's Italian Restaurant (cold-sample)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 429",
+          "statusCode": 429
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-18T13:51:10.047Z",
-        "checkedAt": "2026-12-18T13:51:09.350Z"
+        "nextCheckAt": "2027-01-01T15:42:06.223Z",
+        "checkedAt": "2026-12-18T15:42:06.181Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|6050320538",
-        "name": "Wine Vault & Bistro",
+        "key": "san-diego|osm|node|9316839897",
+        "name": "O Sushi & Grill",
         "category": "restaurant",
-        "website": "https://www.winevaultbistro.com/",
+        "website": "https://osushiandgrill.com/",
+        "attempts": 2,
+        "status": "retry",
+        "probeLane": "low-value",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-01T15:42:06.687Z",
+        "checkedAt": "2026-12-18T15:42:06.223Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|12116078841",
+        "name": "Woomiok",
+        "category": "restaurant",
+        "website": "https://woomiok.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on Wine Vault & Bistro (low-value)",
+          "detail": "Checked 1 page on Woomiok (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-01T13:51:10.393Z",
-        "checkedAt": "2026-12-18T13:51:09.159Z"
+        "nextCheckAt": "2027-02-01T15:42:06.925Z",
+        "checkedAt": "2026-12-18T15:42:06.183Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -104,6 +134,7 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
+      "event-likely": 1,
       "low-value": 1,
       "cold-sample": 1
     },
@@ -116,12 +147,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "hillcrest": 1,
-      "spring-valley": 1
+      "university-city-utc": 1,
+      "convoy": 1,
+      "scripps-ranch": 1
     },
     "probeGroupCounts": {
-      "uptown-midcity": 1,
-      "east-county": 1
+      "north-central": 3
     },
     "coverageEquity": {
       "san-diego": {
@@ -247,16 +278,16 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 3,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-12-18T13:51:10.395Z",
-    "durationMs": 1466,
+    "failed": 3,
+    "finishedAt": "2026-12-18T15:42:06.928Z",
+    "durationMs": 17615,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 167,
-      "retry": 217,
+      "retry": 218,
       "cold": 673,
       "lowValue": 488,
       "qualified": 23,
@@ -273,42 +304,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "fetch failed",
+        "lastStartedAt": "2026-12-18T15:41:49.611Z",
+        "lastFinishedAt": "2026-12-18T15:41:49.923Z",
+        "lastLatencyMs": 312,
+        "cooldownUntil": 1797608539922,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-18T15:41:49.923Z",
+        "lastFinishedAt": "2026-12-18T15:41:51.032Z",
+        "lastLatencyMs": 1109,
+        "cooldownUntil": 1797608541032,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-18T15:41:51.032Z",
+        "lastFinishedAt": "2026-12-18T15:42:06.033Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1797608556033,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -331,10 +362,10 @@
       },
       "statusCounts": {
         "qualified": 23,
-        "retry": 217,
+        "retry": 218,
         "needs-website": 824,
         "cold": 673,
-        "candidate": 405
+        "candidate": 404
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -375,7 +406,7 @@
         "tracked": 15,
         "completed": 8,
         "failed": 7,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
