@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T14:29:06.514Z",
+  "generatedAt": "2026-12-19T17:32:37.984Z",
   "run": {
-    "startedAt": "2026-12-19T14:29:03.685Z",
+    "startedAt": "2026-12-19T17:32:31.156Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 163,
-      "retry": 222,
+      "due": 166,
+      "retry": 223,
       "cold": 679,
       "lowValue": 482,
       "qualified": 23,
@@ -58,41 +58,98 @@
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|565567627",
-        "name": "Casa de Freds",
-        "category": "restaurant",
-        "website": "https://fredsoldtown.com/",
-        "attempts": 1,
+        "key": "san-diego|osm|node|5430484523",
+        "name": "Coin-Op Game Room",
+        "category": "bar",
+        "website": "https://coinopsd.com/",
+        "attempts": 15,
         "status": "retry",
-        "probeLane": "low-value",
+        "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
+          "detail": "fetch failed",
+          "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-22T14:29:04.319Z",
-        "checkedAt": "2026-12-19T14:29:03.843Z"
+        "nextCheckAt": "2026-12-26T17:32:31.980Z",
+        "checkedAt": "2026-12-19T17:32:31.325Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|1513058309",
-        "name": "Tahini",
+        "key": "san-diego|osm|way|31840700",
+        "name": "The Cheesecake Factory",
         "category": "restaurant",
-        "website": "https://tahinistreetfood.com/",
+        "website": "https://locations.thecheesecakefactory.com/ca/san-diego-28.html",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Tahini (cold-sample)",
+          "detail": "Checked 1 page on The Cheesecake Factory (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-19T14:29:06.477Z",
-        "checkedAt": "2026-12-19T14:29:03.869Z"
+        "nextCheckAt": "2027-03-19T17:32:32.397Z",
+        "checkedAt": "2026-12-19T17:32:31.981Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|365317542",
+        "name": "Numbers",
+        "category": "nightclub",
+        "website": "https://www.numberssd.com/",
+        "attempts": 15,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-26T17:32:32.921Z",
+        "checkedAt": "2026-12-19T17:32:32.397Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|1448557328",
+        "name": "Gossip Grill",
+        "category": "observed-venue",
+        "website": "http://www.thegossipgrill.com/",
+        "attempts": 15,
+        "status": "retry",
+        "probeLane": "exploratory",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-26T17:32:33.046Z",
+        "checkedAt": "2026-12-19T17:32:32.921Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|522274417",
+        "name": "Casa de Reyes",
+        "category": "restaurant",
+        "website": "https://casadereyesrestaurant.com/",
+        "attempts": 1,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 5 pages on Casa de Reyes (low-value)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-02-02T17:32:37.951Z",
+        "checkedAt": "2026-12-19T17:32:31.355Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -104,8 +161,10 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
+      "event-likely": 2,
       "low-value": 1,
-      "cold-sample": 1
+      "cold-sample": 1,
+      "exploratory": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -116,11 +175,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
+      "mission-valley": 3,
       "old-town": 1,
       "fashion-valley": 1
     },
     "probeGroupCounts": {
-      "central-west": 2
+      "central-west": 5
     },
     "coverageEquity": {
       "san-diego": {
@@ -246,27 +306,27 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 5,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-12-19T14:29:06.479Z",
-    "durationMs": 2794,
+    "failed": 5,
+    "finishedAt": "2026-12-19T17:32:37.953Z",
+    "durationMs": 6797,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
       "due": 162,
       "retry": 223,
-      "cold": 679,
-      "lowValue": 482,
+      "cold": 680,
+      "lowValue": 481,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 679,
+        "cold-sample": 680,
         "food-evidence": 12,
-        "low-value": 482
+        "low-value": 481
       }
     },
     "overpassEndpoints": [
@@ -318,22 +378,22 @@
       "qualifiedCount": 23,
       "needsWebsiteCount": 824,
       "dueCount": 162,
-      "coldCount": 679,
-      "lowValueCount": 482,
+      "coldCount": 680,
+      "lowValueCount": 481,
       "laneCounts": {
-        "cold-sample": 679,
+        "cold-sample": 680,
         "event-evidence": 206,
         "event-likely": 116,
         "exploratory": 647,
         "food-evidence": 12,
-        "low-value": 482
+        "low-value": 481
       },
       "statusCounts": {
         "qualified": 23,
         "retry": 223,
         "needs-website": 824,
-        "cold": 679,
-        "candidate": 393
+        "cold": 680,
+        "candidate": 392
       },
       "categoryCounts": {
         "nightclub": 8,
