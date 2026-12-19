@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-19T18:45:28.380Z",
+  "generatedAt": "2026-12-19T20:28:51.794Z",
   "run": {
-    "startedAt": "2026-12-19T18:44:49.301Z",
+    "startedAt": "2026-12-19T20:28:28.945Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 162,
+      "due": 161,
       "retry": 223,
-      "cold": 680,
-      "lowValue": 481,
+      "cold": 681,
+      "lowValue": 480,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 680,
+        "cold-sample": 681,
         "food-evidence": 12,
-        "low-value": 481
+        "low-value": 480
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "barrio-logan",
+        "name": "Barrio Logan",
+        "group": "south-bay",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TypeError fetch failed | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|4726986093",
-        "name": "Casa Guadalajara",
+        "key": "san-diego|osm|node|12193747868",
+        "name": "CAVA",
         "category": "restaurant",
-        "website": "https://www.casaguadalajara.com/",
+        "website": "https://cava.com/",
         "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on Casa Guadalajara (low-value)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-02T18:44:52.678Z",
-        "checkedAt": "2026-12-19T18:44:49.639Z"
+        "nextCheckAt": "2026-12-22T20:28:45.912Z",
+        "checkedAt": "2026-12-19T20:28:45.842Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|8680715942",
-        "name": "Lady Carolyn’s Pub",
+        "key": "san-diego|osm|node|4360930290",
+        "name": "Village Pizzeria",
         "category": "restaurant",
-        "website": "https://www.theoldglobe.org/",
-        "attempts": 3,
+        "website": "http://villagepizzeriacoronado.com/",
+        "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on Lady Carolyn’s Pub (cold-sample)",
+          "detail": "Checked 1 page on Village Pizzeria (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-18T18:45:28.309Z",
-        "checkedAt": "2026-12-19T18:44:49.756Z"
+        "nextCheckAt": "2027-03-19T20:28:51.751Z",
+        "checkedAt": "2026-12-19T20:28:45.844Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,12 +127,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "old-town": 1,
-      "balboa-park": 1
+      "mission-valley": 1,
+      "coronado": 1
     },
     "probeGroupCounts": {
       "central-west": 1,
-      "central-core": 1
+      "south-bay": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -250,13 +261,13 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-19T18:45:28.327Z",
-    "durationMs": 39026,
+    "finishedAt": "2026-12-19T20:28:51.754Z",
+    "durationMs": 22809,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 161,
-      "retry": 223,
+      "due": 160,
+      "retry": 224,
       "cold": 681,
       "lowValue": 480,
       "qualified": 23,
@@ -273,42 +284,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "fetch failed",
+        "lastStartedAt": "2026-12-19T20:28:29.194Z",
+        "lastFinishedAt": "2026-12-19T20:28:29.723Z",
+        "lastLatencyMs": 529,
+        "cooldownUntil": 1797712139723,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-19T20:28:29.723Z",
+        "lastFinishedAt": "2026-12-19T20:28:30.697Z",
+        "lastLatencyMs": 974,
+        "cooldownUntil": 1797712140697,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-19T20:28:30.697Z",
+        "lastFinishedAt": "2026-12-19T20:28:45.699Z",
+        "lastLatencyMs": 15002,
+        "cooldownUntil": 1797712155699,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,7 +329,7 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 23,
       "needsWebsiteCount": 824,
-      "dueCount": 161,
+      "dueCount": 160,
       "coldCount": 681,
       "lowValueCount": 480,
       "laneCounts": {
@@ -331,10 +342,10 @@
       },
       "statusCounts": {
         "qualified": 23,
-        "retry": 223,
+        "retry": 224,
         "needs-website": 824,
         "cold": 681,
-        "candidate": 391
+        "candidate": 390
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -375,7 +386,7 @@
         "tracked": 16,
         "completed": 8,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
