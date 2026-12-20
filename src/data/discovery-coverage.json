@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-20T02:15:34.166Z",
+  "generatedAt": "2026-12-20T05:40:43.442Z",
   "run": {
-    "startedAt": "2026-12-20T02:15:25.642Z",
+    "startedAt": "2026-12-20T05:40:32.156Z",
     "queueBefore": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 160,
+      "due": 162,
       "retry": 224,
-      "cold": 684,
-      "lowValue": 477,
+      "cold": 685,
+      "lowValue": 476,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 684,
+        "cold-sample": 685,
         "food-evidence": 12,
-        "low-value": 477
+        "low-value": 476
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "convoy",
+        "name": "Convoy District",
+        "group": "north-central",
+        "gapScore": 100,
+        "equityPriority": 206,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,64 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|6835625650",
-        "name": "Chuck E. Cheese",
+        "key": "san-diego|osm|way|377357190",
+        "name": "Tivoli Bar and Grill",
+        "category": "bar",
+        "website": "https://tivoli-bar-and-grill.restaurants-world.net/",
+        "attempts": 15,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-27T05:40:35.277Z",
+        "checkedAt": "2026-12-20T05:40:34.947Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|37946026",
+        "name": "Corvette Diner",
         "category": "restaurant",
-        "website": "https://locations.chuckecheese.com/us/ca/sandiego/3146-sports-arena-blvd.",
+        "website": "https://libertystation.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on Chuck E. Cheese (low-value)",
+          "detail": "Checked 7 pages on Corvette Diner (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-03T02:15:33.906Z",
-        "checkedAt": "2026-12-20T02:15:25.900Z"
+        "nextCheckAt": "2027-02-03T05:40:39.826Z",
+        "checkedAt": "2026-12-20T05:40:35.277Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|3046966112",
-        "name": "The Kebab Shop",
+        "key": "san-diego|osm|node|12728241091",
+        "name": "Italgo Pasta Bar",
         "category": "restaurant",
-        "website": "https://www.thekebabshop.com/",
-        "attempts": 2,
+        "website": "https://italgopastabar.com/",
+        "attempts": 4,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on The Kebab Shop (cold-sample)",
+          "detail": "Checked 1 page on Italgo Pasta Bar (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-20T02:15:34.123Z",
-        "checkedAt": "2026-12-20T02:15:25.941Z"
+        "nextCheckAt": "2027-01-19T05:40:43.385Z",
+        "checkedAt": "2026-12-20T05:40:34.949Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -104,8 +134,9 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "low-value": 1,
-      "cold-sample": 1
+      "event-likely": 1,
+      "cold-sample": 1,
+      "low-value": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -116,12 +147,14 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "old-town": 1,
-      "mira-mesa": 1
+      "columbia-district": 1,
+      "chula-vista": 1,
+      "liberty-station": 1
     },
     "probeGroupCounts": {
-      "central-west": 1,
-      "north-central": 1
+      "central-core": 1,
+      "south-bay": 1,
+      "central-west": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -247,68 +280,68 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 3,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-12-20T02:15:34.126Z",
-    "durationMs": 8484,
+    "failed": 3,
+    "finishedAt": "2026-12-20T05:40:43.387Z",
+    "durationMs": 11231,
     "queueAfter": {
       "total": 2251,
       "withWebsite": 1318,
-      "due": 159,
+      "due": 160,
       "retry": 224,
-      "cold": 685,
-      "lowValue": 476,
+      "cold": 686,
+      "lowValue": 475,
       "qualified": 23,
       "needsWebsite": 933,
       "lanes": {
         "exploratory": 720,
         "event-evidence": 242,
         "event-likely": 116,
-        "cold-sample": 685,
+        "cold-sample": 686,
         "food-evidence": 12,
-        "low-value": 476
+        "low-value": 475
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-20T05:40:32.225Z",
+        "lastFinishedAt": "2026-12-20T05:40:32.767Z",
+        "lastLatencyMs": 542,
+        "cooldownUntil": 1797745262767,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-20T05:40:32.767Z",
+        "lastFinishedAt": "2026-12-20T05:40:33.674Z",
+        "lastLatencyMs": 907,
+        "cooldownUntil": 1797745263674,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-20T05:40:33.674Z",
+        "lastFinishedAt": "2026-12-20T05:40:34.746Z",
+        "lastLatencyMs": 1072,
+        "cooldownUntil": 1797745264746,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,23 +351,23 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 23,
       "needsWebsiteCount": 824,
-      "dueCount": 159,
-      "coldCount": 685,
-      "lowValueCount": 476,
+      "dueCount": 160,
+      "coldCount": 686,
+      "lowValueCount": 475,
       "laneCounts": {
-        "cold-sample": 685,
+        "cold-sample": 686,
         "event-evidence": 206,
         "event-likely": 116,
         "exploratory": 647,
         "food-evidence": 12,
-        "low-value": 476
+        "low-value": 475
       },
       "statusCounts": {
         "qualified": 23,
         "retry": 224,
         "needs-website": 824,
-        "cold": 685,
-        "candidate": 386
+        "cold": 686,
+        "candidate": 385
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -375,7 +408,7 @@
         "tracked": 16,
         "completed": 8,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
