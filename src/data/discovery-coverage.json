@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-21T06:21:45.715Z",
+  "generatedAt": "2026-12-21T08:43:22.712Z",
   "run": {
-    "startedAt": "2026-12-21T06:21:43.005Z",
+    "startedAt": "2026-12-21T08:43:18.573Z",
     "queueBefore": {
       "total": 2314,
       "withWebsite": 1318,
-      "due": 165,
-      "retry": 226,
-      "cold": 693,
-      "lowValue": 468,
+      "due": 164,
+      "retry": 225,
+      "cold": 694,
+      "lowValue": 467,
       "qualified": 23,
       "needsWebsite": 996,
       "lanes": {
         "exploratory": 767,
         "event-evidence": 258,
         "event-likely": 116,
-        "cold-sample": 693,
+        "cold-sample": 694,
         "food-evidence": 12,
-        "low-value": 468
+        "low-value": 467
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "national-city",
+        "name": "National City",
+        "group": "south-bay",
+        "gapScore": 100,
+        "equityPriority": 202.7,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TypeError fetch failed | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,64 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|9215079087",
-        "name": "Casablanca Lounge",
-        "category": "bar",
-        "website": "https://casablancasd.net/",
-        "attempts": 7,
+        "key": "san-diego|osm|way|685093934",
+        "name": "BunZ",
+        "category": "restaurant",
+        "website": "https://bunzsd.com/",
+        "attempts": 2,
         "status": "retry",
-        "probeLane": "event-likely",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
+          "detail": "HTTP 404",
+          "statusCode": 404
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-28T06:21:43.701Z",
-        "checkedAt": "2026-12-21T06:21:43.464Z"
+        "nextCheckAt": "2027-01-20T08:43:20.853Z",
+        "checkedAt": "2026-12-21T08:43:20.738Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|218923462",
-        "name": "Jalisco Cafe",
+        "key": "san-diego|osm|way|147001254",
+        "name": "The Tin Fish",
         "category": "restaurant",
-        "website": "http://www.jaliscocafe.com/",
-        "attempts": 3,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-20T06:21:44.270Z",
-        "checkedAt": "2026-12-21T06:21:43.701Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|9074779446",
-        "name": "TJ Oyster Bar",
-        "category": "restaurant",
-        "website": "https://www.tjoyster.com/",
-        "attempts": 4,
+        "website": "https://www.thetinfishrestaurants.com/",
+        "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on TJ Oyster Bar (cold-sample)",
+          "detail": "Checked 1 page on The Tin Fish (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-20T06:21:45.653Z",
-        "checkedAt": "2026-12-21T06:21:43.349Z"
+        "nextCheckAt": "2027-03-21T08:43:22.665Z",
+        "checkedAt": "2026-12-21T08:43:20.737Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -124,7 +116,6 @@
     "coldMigrated": 0,
     "probeLaneCounts": {
       "cold-sample": 1,
-      "event-likely": 1,
       "low-value": 1
     },
     "probeLaneTargets": {
@@ -136,13 +127,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "bonita": 1,
-      "little-italy": 1,
-      "imperial-beach": 1
+      "imperial-beach": 1,
+      "fashion-valley": 1
     },
     "probeGroupCounts": {
-      "south-bay": 2,
-      "central-core": 1
+      "south-bay": 1,
+      "central-west": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -268,11 +258,11 @@
         "groups": {}
       }
     },
-    "probed": 3,
+    "probed": 2,
     "promoted": 0,
-    "failed": 3,
-    "finishedAt": "2026-12-21T06:21:45.667Z",
-    "durationMs": 2662,
+    "failed": 2,
+    "finishedAt": "2026-12-21T08:43:22.668Z",
+    "durationMs": 4095,
     "queueAfter": {
       "total": 2314,
       "withWebsite": 1318,
@@ -294,42 +284,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "fetch failed",
+        "lastStartedAt": "2026-12-21T08:43:18.732Z",
+        "lastFinishedAt": "2026-12-21T08:43:19.007Z",
+        "lastLatencyMs": 275,
+        "cooldownUntil": 1797842629006,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-21T08:43:19.007Z",
+        "lastFinishedAt": "2026-12-21T08:43:19.639Z",
+        "lastLatencyMs": 632,
+        "cooldownUntil": 1797842629639,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-21T08:43:19.639Z",
+        "lastFinishedAt": "2026-12-21T08:43:20.571Z",
+        "lastLatencyMs": 932,
+        "cooldownUntil": 1797842630571,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -396,7 +386,7 @@
         "tracked": 17,
         "completed": 9,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
