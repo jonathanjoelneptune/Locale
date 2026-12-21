@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T08:43:22.712Z",
+  "generatedAt": "2026-12-21T16:16:32.282Z",
   "run": {
-    "startedAt": "2026-12-21T08:43:18.573Z",
+    "startedAt": "2026-12-21T16:16:08.934Z",
     "queueBefore": {
       "total": 2314,
       "withWebsite": 1318,
-      "due": 164,
+      "due": 170,
       "retry": 225,
       "cold": 694,
       "lowValue": 467,
@@ -33,7 +33,7 @@
         "gapScore": 100,
         "equityPriority": 202.7,
         "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TypeError fetch failed | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
       }
     ],
     "discoveryMode": "bootstrap",
@@ -69,41 +69,60 @@
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|685093934",
-        "name": "BunZ",
+        "key": "san-diego|osm|way|232399561",
+        "name": "Marechiaro's Italian Restaurant",
         "category": "restaurant",
-        "website": "https://bunzsd.com/",
-        "attempts": 2,
-        "status": "retry",
-        "probeLane": "low-value",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 404",
-          "statusCode": 404
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-20T08:43:20.853Z",
-        "checkedAt": "2026-12-21T08:43:20.738Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|way|147001254",
-        "name": "The Tin Fish",
-        "category": "restaurant",
-        "website": "https://www.thetinfishrestaurants.com/",
+        "website": "https://www.marechiarositalian.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on The Tin Fish (cold-sample)",
+          "detail": "Checked 2 pages on Marechiaro's Italian Restaurant (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-21T08:43:22.665Z",
-        "checkedAt": "2026-12-21T08:43:20.737Z"
+        "nextCheckAt": "2027-03-21T16:16:16.681Z",
+        "checkedAt": "2026-12-21T16:16:11.749Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|365317883",
+        "name": "The Office",
+        "category": "bar",
+        "website": "http://theofficebarsd.com/",
+        "attempts": 7,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 4 pages on The Office (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-20T16:16:17.897Z",
+        "checkedAt": "2026-12-21T16:16:16.681Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|5026707146",
+        "name": "Caribbean Taste",
+        "category": "restaurant",
+        "website": "https://caribbeantaste.top/",
+        "attempts": 3,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-20T16:16:32.237Z",
+        "checkedAt": "2026-12-21T16:16:11.750Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,7 +135,8 @@
     "coldMigrated": 0,
     "probeLaneCounts": {
       "cold-sample": 1,
-      "low-value": 1
+      "low-value": 1,
+      "event-likely": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -127,12 +147,14 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "imperial-beach": 1,
-      "fashion-valley": 1
+      "blossom-valley": 1,
+      "encanto": 1,
+      "city-heights": 1
     },
     "probeGroupCounts": {
+      "east-county": 1,
       "south-bay": 1,
-      "central-west": 1
+      "uptown-midcity": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -174,7 +196,7 @@
             "zeroEventAreas": 28,
             "passRate": 0,
             "averageGapScore": 92.35,
-            "averageEvents": 3.325,
+            "averageEvents": 3.3,
             "averageVenues": 0.875,
             "deficitScore": 94.32249999999999
           },
@@ -240,8 +262,8 @@
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
             "averageGapScore": 27.818181818181817,
-            "averageEvents": 126.18181818181819,
-            "averageVenues": 23.454545454545453,
+            "averageEvents": 125.0909090909091,
+            "averageVenues": 22.818181818181817,
             "deficitScore": 54.736363636363635
           }
         }
@@ -258,27 +280,27 @@
         "groups": {}
       }
     },
-    "probed": 2,
+    "probed": 3,
     "promoted": 0,
-    "failed": 2,
-    "finishedAt": "2026-12-21T08:43:22.668Z",
-    "durationMs": 4095,
+    "failed": 3,
+    "finishedAt": "2026-12-21T16:16:32.240Z",
+    "durationMs": 23306,
     "queueAfter": {
       "total": 2314,
       "withWebsite": 1318,
-      "due": 163,
-      "retry": 225,
-      "cold": 694,
-      "lowValue": 467,
+      "due": 168,
+      "retry": 224,
+      "cold": 695,
+      "lowValue": 466,
       "qualified": 23,
       "needsWebsite": 996,
       "lanes": {
         "exploratory": 767,
         "event-evidence": 258,
         "event-likely": 116,
-        "cold-sample": 694,
+        "cold-sample": 695,
         "food-evidence": 12,
-        "low-value": 467
+        "low-value": 466
       }
     },
     "overpassEndpoints": [
@@ -288,11 +310,11 @@
         "successes": 0,
         "failures": 1,
         "lastStatus": "failed",
-        "lastError": "fetch failed",
-        "lastStartedAt": "2026-12-21T08:43:18.732Z",
-        "lastFinishedAt": "2026-12-21T08:43:19.007Z",
-        "lastLatencyMs": 275,
-        "cooldownUntil": 1797842629006,
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-21T16:16:08.988Z",
+        "lastFinishedAt": "2026-12-21T16:16:09.476Z",
+        "lastLatencyMs": 488,
+        "cooldownUntil": 1797869799476,
         "consecutiveFailures": 1
       },
       {
@@ -302,10 +324,10 @@
         "failures": 1,
         "lastStatus": "failed",
         "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-        "lastStartedAt": "2026-12-21T08:43:19.007Z",
-        "lastFinishedAt": "2026-12-21T08:43:19.639Z",
-        "lastLatencyMs": 632,
-        "cooldownUntil": 1797842629639,
+        "lastStartedAt": "2026-12-21T16:16:09.476Z",
+        "lastFinishedAt": "2026-12-21T16:16:10.248Z",
+        "lastLatencyMs": 772,
+        "cooldownUntil": 1797869800248,
         "consecutiveFailures": 1
       },
       {
@@ -315,10 +337,10 @@
         "failures": 1,
         "lastStatus": "failed",
         "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
-        "lastStartedAt": "2026-12-21T08:43:19.639Z",
-        "lastFinishedAt": "2026-12-21T08:43:20.571Z",
-        "lastLatencyMs": 932,
-        "cooldownUntil": 1797842630571,
+        "lastStartedAt": "2026-12-21T16:16:10.248Z",
+        "lastFinishedAt": "2026-12-21T16:16:11.516Z",
+        "lastLatencyMs": 1268,
+        "cooldownUntil": 1797869801516,
         "consecutiveFailures": 1
       }
     ]
@@ -329,22 +351,22 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 23,
       "needsWebsiteCount": 878,
-      "dueCount": 163,
-      "coldCount": 694,
-      "lowValueCount": 467,
+      "dueCount": 168,
+      "coldCount": 695,
+      "lowValueCount": 466,
       "laneCounts": {
-        "cold-sample": 694,
+        "cold-sample": 695,
         "event-evidence": 219,
         "event-likely": 116,
         "exploratory": 688,
         "food-evidence": 12,
-        "low-value": 467
+        "low-value": 466
       },
       "statusCounts": {
         "qualified": 23,
-        "retry": 225,
+        "retry": 224,
         "needs-website": 878,
-        "cold": 694,
+        "cold": 695,
         "candidate": 376
       },
       "categoryCounts": {
