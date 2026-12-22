@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-22T01:00:16.381Z",
+  "generatedAt": "2026-12-22T01:01:29.332Z",
   "lastRun": {
-    "startedAt": "2026-12-21T18:49:46.540Z",
+    "startedAt": "2026-12-22T01:00:57.021Z",
     "queueBefore": {
       "total": 2314,
       "withWebsite": 1318,
       "due": 169,
-      "retry": 224,
-      "cold": 695,
-      "lowValue": 466,
+      "retry": 223,
+      "cold": 696,
+      "lowValue": 465,
       "qualified": 23,
       "needsWebsite": 996,
       "lanes": {
         "exploratory": 767,
         "event-evidence": 258,
         "event-likely": 116,
-        "cold-sample": 695,
+        "cold-sample": 696,
         "food-evidence": 12,
-        "low-value": 466
+        "low-value": 465
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "poway",
+        "name": "Poway",
+        "group": "north-inland",
+        "gapScore": 100,
+        "equityPriority": 202.96,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,17 +65,17 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12729954310",
-        "name": "Fresheria",
+        "key": "san-diego|osm|node|596417058",
+        "name": "Hayes Burger",
         "category": "restaurant",
-        "website": "https://www.lafresheria.com/",
-        "attempts": 3,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "website": "https://hayesburger.com/",
+        "attempts": 2,
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
@@ -72,27 +83,27 @@
           "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-20T18:49:47.302Z",
-        "checkedAt": "2026-12-21T18:49:46.852Z"
+        "nextCheckAt": "2027-01-05T01:01:01.914Z",
+        "checkedAt": "2026-12-22T01:01:01.664Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|596936140",
-        "name": "Murrieta's",
+        "key": "san-diego|osm|node|12756705465",
+        "name": "Santana's",
         "category": "restaurant",
-        "website": "https://murrietasbonita.com/",
+        "website": "https://santanasmexfood.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 5 pages on Murrieta's (cold-sample)",
+          "detail": "Checked 1 page on Santana's (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-21T18:49:49.257Z",
-        "checkedAt": "2026-12-21T18:49:46.819Z"
+        "nextCheckAt": "2027-03-22T01:01:12.118Z",
+        "checkedAt": "2026-12-22T01:01:01.662Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,21 +127,23 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "bonita": 2
+      "lemon-grove": 1,
+      "cherokee-point": 1
     },
     "probeGroupCounts": {
-      "south-bay": 2
+      "east-county": 1,
+      "uptown-midcity": 1
     },
     "coverageEquity": {
       "san-diego": {
         "measured": 188,
         "passing": 2,
         "metroPassRate": 0.011,
-        "zeroEventAreas": 95,
-        "zeroEventRate": 0.505,
+        "zeroEventAreas": 96,
+        "zeroEventRate": 0.511,
         "groupPassRateSpread": 0.182,
-        "groupGapSpread": 67.6,
-        "equityScore": 24.5,
+        "groupGapSpread": 67.7,
+        "equityScore": 24.4,
         "groups": {
           "central-west": {
             "group": "central-west",
@@ -139,7 +152,7 @@
             "zeroEventAreas": 4,
             "passRate": 0,
             "averageGapScore": 66.63157894736842,
-            "averageEvents": 32.473684210526315,
+            "averageEvents": 30.63157894736842,
             "averageVenues": 7.2631578947368425,
             "deficitScore": 80.42631578947369
           },
@@ -150,7 +163,7 @@
             "zeroEventAreas": 22,
             "passRate": 0,
             "averageGapScore": 94.75862068965517,
-            "averageEvents": 1.5862068965517242,
+            "averageEvents": 1.2413793103448276,
             "averageVenues": 0.3793103448275862,
             "deficitScore": 95.75172413793105
           },
@@ -161,7 +174,7 @@
             "zeroEventAreas": 28,
             "passRate": 0,
             "averageGapScore": 92.35,
-            "averageEvents": 3.3,
+            "averageEvents": 3.275,
             "averageVenues": 0.875,
             "deficitScore": 94.32249999999999
           },
@@ -172,7 +185,7 @@
             "zeroEventAreas": 8,
             "passRate": 0,
             "averageGapScore": 78.53846153846153,
-            "averageEvents": 6.769230769230769,
+            "averageEvents": 6.6923076923076925,
             "averageVenues": 1.4615384615384615,
             "deficitScore": 85.56538461538462
           },
@@ -180,12 +193,12 @@
             "group": "north-inland",
             "areas": 11,
             "passing": 0,
-            "zeroEventAreas": 9,
+            "zeroEventAreas": 10,
             "passRate": 0,
-            "averageGapScore": 95.45454545454545,
-            "averageEvents": 0.6363636363636364,
-            "averageVenues": 0.36363636363636365,
-            "deficitScore": 96.5909090909091
+            "averageGapScore": 95.54545454545455,
+            "averageEvents": 0.45454545454545453,
+            "averageVenues": 0.2727272727272727,
+            "deficitScore": 97.53181818181818
           },
           "north-county-coast": {
             "group": "north-county-coast",
@@ -194,7 +207,7 @@
             "zeroEventAreas": 3,
             "passRate": 0,
             "averageGapScore": 74.75,
-            "averageEvents": 12.083333333333334,
+            "averageEvents": 12.166666666666666,
             "averageVenues": 3.0833333333333335,
             "deficitScore": 83.6625
           },
@@ -205,7 +218,7 @@
             "zeroEventAreas": 6,
             "passRate": 0,
             "averageGapScore": 70.38888888888889,
-            "averageEvents": 45.22222222222222,
+            "averageEvents": 41.111111111111114,
             "averageVenues": 6,
             "deficitScore": 82.96944444444443
           },
@@ -227,7 +240,7 @@
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
             "averageGapScore": 27.818181818181817,
-            "averageEvents": 125.0909090909091,
+            "averageEvents": 120.81818181818181,
             "averageVenues": 22.818181818181817,
             "deficitScore": 54.736363636363635
           }
@@ -248,8 +261,8 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-21T18:49:49.259Z",
-    "durationMs": 2719,
+    "finishedAt": "2026-12-22T01:01:12.132Z",
+    "durationMs": 15111,
     "queueAfter": {
       "total": 2314,
       "withWebsite": 1318,
@@ -271,46 +284,301 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-22T01:00:57.548Z",
+        "lastFinishedAt": "2026-12-22T01:00:58.602Z",
+        "lastLatencyMs": 1054,
+        "cooldownUntil": 1797901288602,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-22T01:00:58.602Z",
+        "lastFinishedAt": "2026-12-22T01:00:59.740Z",
+        "lastLatencyMs": 1138,
+        "cooldownUntil": 1797901289740,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-22T01:00:59.740Z",
+        "lastFinishedAt": "2026-12-22T01:01:01.437Z",
+        "lastLatencyMs": 1697,
+        "cooldownUntil": 1797901291437,
+        "consecutiveFailures": 1
       }
     ]
   },
   "runHistory": [
+    {
+      "startedAt": "2026-12-22T01:00:57.021Z",
+      "finishedAt": "2026-12-22T01:01:12.132Z",
+      "durationMs": 15111,
+      "discoveryMode": "bootstrap",
+      "probed": 2,
+      "promoted": 0,
+      "failed": 2,
+      "overpassRun": true,
+      "overpassEndpoints": [
+        {
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "attempts": 1,
+          "successes": 0,
+          "failures": 1,
+          "lastStatus": "failed",
+          "lastError": "https://overpass-api.de/api/interpreter returned 502",
+          "lastStartedAt": "2026-12-22T01:00:57.548Z",
+          "lastFinishedAt": "2026-12-22T01:00:58.602Z",
+          "lastLatencyMs": 1054,
+          "cooldownUntil": 1797901288602,
+          "consecutiveFailures": 1
+        },
+        {
+          "endpoint": "https://overpass.private.coffee/api/interpreter",
+          "attempts": 1,
+          "successes": 0,
+          "failures": 1,
+          "lastStatus": "failed",
+          "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+          "lastStartedAt": "2026-12-22T01:00:58.602Z",
+          "lastFinishedAt": "2026-12-22T01:00:59.740Z",
+          "lastLatencyMs": 1138,
+          "cooldownUntil": 1797901289740,
+          "consecutiveFailures": 1
+        },
+        {
+          "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "attempts": 1,
+          "successes": 0,
+          "failures": 1,
+          "lastStatus": "failed",
+          "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+          "lastStartedAt": "2026-12-22T01:00:59.740Z",
+          "lastFinishedAt": "2026-12-22T01:01:01.437Z",
+          "lastLatencyMs": 1697,
+          "cooldownUntil": 1797901291437,
+          "consecutiveFailures": 1
+        }
+      ],
+      "seededFromRegistry": 0,
+      "seededFromRegionalSweep": 0,
+      "seededFromAreaSweep": 0,
+      "focusAreas": [
+        {
+          "regionId": "san-diego",
+          "id": "poway",
+          "name": "Poway",
+          "group": "north-inland",
+          "gapScore": 100,
+          "equityPriority": 202.96,
+          "status": "failed",
+          "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+        }
+      ],
+      "discoveryCells": [],
+      "queueBefore": {
+        "total": 2314,
+        "withWebsite": 1318,
+        "due": 169,
+        "retry": 223,
+        "cold": 696,
+        "lowValue": 465,
+        "qualified": 23,
+        "needsWebsite": 996,
+        "lanes": {
+          "exploratory": 767,
+          "event-evidence": 258,
+          "event-likely": 116,
+          "cold-sample": 696,
+          "food-evidence": 12,
+          "low-value": 465
+        }
+      },
+      "queueAfter": {
+        "total": 2314,
+        "withWebsite": 1318,
+        "due": 168,
+        "retry": 223,
+        "cold": 696,
+        "lowValue": 465,
+        "qualified": 23,
+        "needsWebsite": 996,
+        "lanes": {
+          "exploratory": 767,
+          "event-evidence": 258,
+          "event-likely": 116,
+          "cold-sample": 696,
+          "food-evidence": 12,
+          "low-value": 465
+        }
+      },
+      "coldMigrated": 0,
+      "probeLaneCounts": {
+        "cold-sample": 1,
+        "low-value": 1
+      },
+      "probeLaneTargets": {
+        "event-likely": 27,
+        "event-evidence": 9,
+        "food-evidence": 4,
+        "exploratory": 6,
+        "low-value": 1,
+        "cold-sample": 1
+      },
+      "probeAreaCounts": {
+        "lemon-grove": 1,
+        "cherokee-point": 1
+      },
+      "probeGroupCounts": {
+        "east-county": 1,
+        "uptown-midcity": 1
+      },
+      "coverageEquity": {
+        "san-diego": {
+          "measured": 188,
+          "passing": 2,
+          "metroPassRate": 0.011,
+          "zeroEventAreas": 96,
+          "zeroEventRate": 0.511,
+          "groupPassRateSpread": 0.182,
+          "groupGapSpread": 67.7,
+          "equityScore": 24.4,
+          "groups": {
+            "central-west": {
+              "group": "central-west",
+              "areas": 19,
+              "passing": 0,
+              "zeroEventAreas": 4,
+              "passRate": 0,
+              "averageGapScore": 66.63157894736842,
+              "averageEvents": 30.63157894736842,
+              "averageVenues": 7.2631578947368425,
+              "deficitScore": 80.42631578947369
+            },
+            "south-bay": {
+              "group": "south-bay",
+              "areas": 29,
+              "passing": 0,
+              "zeroEventAreas": 22,
+              "passRate": 0,
+              "averageGapScore": 94.75862068965517,
+              "averageEvents": 1.2413793103448276,
+              "averageVenues": 0.3793103448275862,
+              "deficitScore": 95.75172413793105
+            },
+            "east-county": {
+              "group": "east-county",
+              "areas": 40,
+              "passing": 0,
+              "zeroEventAreas": 28,
+              "passRate": 0,
+              "averageGapScore": 92.35,
+              "averageEvents": 3.275,
+              "averageVenues": 0.875,
+              "deficitScore": 94.32249999999999
+            },
+            "north-central": {
+              "group": "north-central",
+              "areas": 26,
+              "passing": 0,
+              "zeroEventAreas": 8,
+              "passRate": 0,
+              "averageGapScore": 78.53846153846153,
+              "averageEvents": 6.6923076923076925,
+              "averageVenues": 1.4615384615384615,
+              "deficitScore": 85.56538461538462
+            },
+            "north-inland": {
+              "group": "north-inland",
+              "areas": 11,
+              "passing": 0,
+              "zeroEventAreas": 10,
+              "passRate": 0,
+              "averageGapScore": 95.54545454545455,
+              "averageEvents": 0.45454545454545453,
+              "averageVenues": 0.2727272727272727,
+              "deficitScore": 97.53181818181818
+            },
+            "north-county-coast": {
+              "group": "north-county-coast",
+              "areas": 12,
+              "passing": 0,
+              "zeroEventAreas": 3,
+              "passRate": 0,
+              "averageGapScore": 74.75,
+              "averageEvents": 12.166666666666666,
+              "averageVenues": 3.0833333333333335,
+              "deficitScore": 83.6625
+            },
+            "uptown-midcity": {
+              "group": "uptown-midcity",
+              "areas": 18,
+              "passing": 0,
+              "zeroEventAreas": 6,
+              "passRate": 0,
+              "averageGapScore": 70.38888888888889,
+              "averageEvents": 41.111111111111114,
+              "averageVenues": 6,
+              "deficitScore": 82.96944444444443
+            },
+            "north-county-inland": {
+              "group": "north-county-inland",
+              "areas": 22,
+              "passing": 0,
+              "zeroEventAreas": 15,
+              "passRate": 0,
+              "averageGapScore": 91.77272727272727,
+              "averageEvents": 3.6363636363636362,
+              "averageVenues": 0.9545454545454546,
+              "deficitScore": 93.93863636363636
+            },
+            "central-core": {
+              "group": "central-core",
+              "areas": 11,
+              "passing": 2,
+              "zeroEventAreas": 0,
+              "passRate": 0.18181818181818182,
+              "averageGapScore": 27.818181818181817,
+              "averageEvents": 120.81818181818181,
+              "averageVenues": 22.818181818181817,
+              "deficitScore": 54.736363636363635
+            }
+          }
+        },
+        "chicago": {
+          "measured": 0,
+          "passing": 0,
+          "metroPassRate": 0,
+          "zeroEventAreas": 0,
+          "zeroEventRate": 0,
+          "groupPassRateSpread": 0,
+          "groupGapSpread": 0,
+          "equityScore": 35,
+          "groups": {}
+        }
+      },
+      "sourceDuplicatesAliased": 0,
+      "sourceReferencesRemapped": 0,
+      "sourceRevalidationsQueued": 0,
+      "sourceRevalidationsMissingCandidate": 0,
+      "sourceRevalidated": 0,
+      "sourceInvalidated": 0,
+      "sourceReplaced": 0
+    },
     {
       "startedAt": "2026-12-21T18:49:46.540Z",
       "finishedAt": "2026-12-21T18:49:49.259Z",
@@ -18041,266 +18309,9 @@
       "sourceRevalidated": 0,
       "sourceInvalidated": 0,
       "sourceReplaced": 0
-    },
-    {
-      "startedAt": "2026-12-14T01:17:18.863Z",
-      "finishedAt": "2026-12-14T01:17:53.928Z",
-      "durationMs": 35065,
-      "discoveryMode": "bootstrap",
-      "probed": 3,
-      "promoted": 0,
-      "failed": 3,
-      "overpassRun": true,
-      "overpassEndpoints": [
-        {
-          "endpoint": "https://overpass-api.de/api/interpreter",
-          "attempts": 1,
-          "successes": 0,
-          "failures": 1,
-          "lastStatus": "failed",
-          "lastError": "The operation was aborted due to timeout",
-          "lastStartedAt": "2026-12-14T01:17:19.155Z",
-          "lastFinishedAt": "2026-12-14T01:17:34.158Z",
-          "lastLatencyMs": 15003,
-          "cooldownUntil": 1797211084158,
-          "consecutiveFailures": 1
-        },
-        {
-          "endpoint": "https://overpass.private.coffee/api/interpreter",
-          "attempts": 1,
-          "successes": 0,
-          "failures": 1,
-          "lastStatus": "failed",
-          "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-          "lastStartedAt": "2026-12-14T01:17:34.158Z",
-          "lastFinishedAt": "2026-12-14T01:17:35.050Z",
-          "lastLatencyMs": 892,
-          "cooldownUntil": 1797211085050,
-          "consecutiveFailures": 1
-        },
-        {
-          "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-          "attempts": 1,
-          "successes": 0,
-          "failures": 1,
-          "lastStatus": "failed",
-          "lastError": "The operation was aborted due to timeout",
-          "lastStartedAt": "2026-12-14T01:17:35.050Z",
-          "lastFinishedAt": "2026-12-14T01:17:50.049Z",
-          "lastLatencyMs": 14999,
-          "cooldownUntil": 1797211100049,
-          "consecutiveFailures": 1
-        }
-      ],
-      "seededFromRegistry": 0,
-      "seededFromRegionalSweep": 0,
-      "seededFromAreaSweep": 0,
-      "focusAreas": [
-        {
-          "regionId": "san-diego",
-          "id": "convoy",
-          "name": "Convoy District",
-          "group": "north-central",
-          "gapScore": 100,
-          "equityPriority": 206,
-          "status": "failed",
-          "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
-        }
-      ],
-      "discoveryCells": [],
-      "queueBefore": {
-        "total": 2251,
-        "withWebsite": 1318,
-        "due": 155,
-        "retry": 210,
-        "cold": 647,
-        "lowValue": 514,
-        "qualified": 20,
-        "needsWebsite": 933,
-        "lanes": {
-          "exploratory": 719,
-          "event-evidence": 243,
-          "event-likely": 116,
-          "cold-sample": 647,
-          "food-evidence": 12,
-          "low-value": 514
-        }
-      },
-      "queueAfter": {
-        "total": 2251,
-        "withWebsite": 1318,
-        "due": 153,
-        "retry": 211,
-        "cold": 647,
-        "lowValue": 514,
-        "qualified": 20,
-        "needsWebsite": 933,
-        "lanes": {
-          "exploratory": 719,
-          "event-evidence": 243,
-          "event-likely": 116,
-          "cold-sample": 647,
-          "food-evidence": 12,
-          "low-value": 514
-        }
-      },
-      "coldMigrated": 0,
-      "probeLaneCounts": {
-        "event-likely": 1,
-        "low-value": 1,
-        "cold-sample": 1
-      },
-      "probeLaneTargets": {
-        "event-likely": 27,
-        "event-evidence": 9,
-        "food-evidence": 4,
-        "exploratory": 6,
-        "low-value": 1,
-        "cold-sample": 1
-      },
-      "probeAreaCounts": {
-        "north-park": 1,
-        "convoy": 1,
-        "miramar": 1
-      },
-      "probeGroupCounts": {
-        "uptown-midcity": 1,
-        "north-central": 2
-      },
-      "coverageEquity": {
-        "san-diego": {
-          "measured": 188,
-          "passing": 0,
-          "metroPassRate": 0,
-          "zeroEventAreas": 172,
-          "zeroEventRate": 0.915,
-          "groupPassRateSpread": 0,
-          "groupGapSpread": 9,
-          "equityScore": 21.3,
-          "groups": {
-            "south-bay": {
-              "group": "south-bay",
-              "areas": 29,
-              "passing": 0,
-              "zeroEventAreas": 28,
-              "passRate": 0,
-              "averageGapScore": 99.93103448275862,
-              "averageEvents": 0.034482758620689655,
-              "averageVenues": 0.034482758620689655,
-              "deficitScore": 99.63103448275862
-            },
-            "north-central": {
-              "group": "north-central",
-              "areas": 26,
-              "passing": 0,
-              "zeroEventAreas": 26,
-              "passRate": 0,
-              "averageGapScore": 100,
-              "averageEvents": 0,
-              "averageVenues": 0,
-              "deficitScore": 100
-            },
-            "east-county": {
-              "group": "east-county",
-              "areas": 40,
-              "passing": 0,
-              "zeroEventAreas": 40,
-              "passRate": 0,
-              "averageGapScore": 100,
-              "averageEvents": 0,
-              "averageVenues": 0,
-              "deficitScore": 100
-            },
-            "uptown-midcity": {
-              "group": "uptown-midcity",
-              "areas": 18,
-              "passing": 0,
-              "zeroEventAreas": 16,
-              "passRate": 0,
-              "averageGapScore": 99.22222222222223,
-              "averageEvents": 0.2777777777777778,
-              "averageVenues": 0.2777777777777778,
-              "deficitScore": 98.61666666666666
-            },
-            "central-west": {
-              "group": "central-west",
-              "areas": 19,
-              "passing": 0,
-              "zeroEventAreas": 15,
-              "passRate": 0,
-              "averageGapScore": 91,
-              "averageEvents": 3.9473684210526314,
-              "averageVenues": 1.631578947368421,
-              "deficitScore": 94.74473684210525
-            },
-            "central-core": {
-              "group": "central-core",
-              "areas": 11,
-              "passing": 0,
-              "zeroEventAreas": 4,
-              "passRate": 0,
-              "averageGapScore": 97.45454545454545,
-              "averageEvents": 1,
-              "averageVenues": 1,
-              "deficitScore": 92.74545454545455
-            },
-            "north-county-coast": {
-              "group": "north-county-coast",
-              "areas": 12,
-              "passing": 0,
-              "zeroEventAreas": 12,
-              "passRate": 0,
-              "averageGapScore": 100,
-              "averageEvents": 0,
-              "averageVenues": 0,
-              "deficitScore": 100
-            },
-            "north-inland": {
-              "group": "north-inland",
-              "areas": 11,
-              "passing": 0,
-              "zeroEventAreas": 11,
-              "passRate": 0,
-              "averageGapScore": 100,
-              "averageEvents": 0,
-              "averageVenues": 0,
-              "deficitScore": 100
-            },
-            "north-county-inland": {
-              "group": "north-county-inland",
-              "areas": 22,
-              "passing": 0,
-              "zeroEventAreas": 20,
-              "passRate": 0,
-              "averageGapScore": 99.9090909090909,
-              "averageEvents": 0.09090909090909091,
-              "averageVenues": 0.09090909090909091,
-              "deficitScore": 99.05909090909091
-            }
-          }
-        },
-        "chicago": {
-          "measured": 0,
-          "passing": 0,
-          "metroPassRate": 0,
-          "zeroEventAreas": 0,
-          "zeroEventRate": 0,
-          "groupPassRateSpread": 0,
-          "groupGapSpread": 0,
-          "equityScore": 35,
-          "groups": {}
-        }
-      },
-      "sourceDuplicatesAliased": 0,
-      "sourceReferencesRemapped": 0,
-      "sourceRevalidationsQueued": 0,
-      "sourceRevalidationsMissingCandidate": 0,
-      "sourceRevalidated": 0,
-      "sourceInvalidated": 0,
-      "sourceReplaced": 0
     }
   ],
-  "lastOverpassRunAt": "2026-12-21T16:16:11.517Z",
+  "lastOverpassRunAt": "2026-12-22T01:01:01.438Z",
   "regions": {
     "san-diego": {
       "lastSweepAttemptAt": "2026-10-01T23:27:39.421Z",
@@ -18419,10 +18430,10 @@
           "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: TimeoutError The operation was aborted due to timeout | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
         },
         "poway": {
-          "attempts": 13,
-          "lastAttemptAt": "2026-11-19T20:59:34.097Z",
-          "nextAttemptAt": "2026-11-20T09:00:05.472Z",
-          "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: TimeoutError The operation was aborted due to timeout | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+          "attempts": 14,
+          "lastAttemptAt": "2026-12-22T01:00:57.547Z",
+          "nextAttemptAt": "2026-12-22T13:01:01.437Z",
+          "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
         },
         "convoy": {
           "lastAttemptAt": "2026-12-20T05:40:32.224Z",
@@ -18502,6 +18513,44 @@
     }
   },
   "recentProbeResults": [
+    {
+      "regionId": "san-diego",
+      "key": "san-diego|osm|node|596417058",
+      "name": "Hayes Burger",
+      "category": "restaurant",
+      "website": "https://hayesburger.com/",
+      "status": "retry",
+      "probeLane": "low-value",
+      "attempts": 2,
+      "lastCheckedAt": "2026-12-22T01:01:01.664Z",
+      "nextCheckAt": "2027-01-05T01:01:01.914Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "website-fetch-failed",
+        "detail": "HTTP 403",
+        "statusCode": 403
+      }
+    },
+    {
+      "regionId": "san-diego",
+      "key": "san-diego|osm|node|12756705465",
+      "name": "Santana's",
+      "category": "restaurant",
+      "website": "https://santanasmexfood.com/",
+      "status": "cold",
+      "probeLane": "cold-sample",
+      "attempts": 2,
+      "lastCheckedAt": "2026-12-22T01:01:01.662Z",
+      "nextCheckAt": "2027-03-22T01:01:12.118Z",
+      "coldUntil": "2027-03-22T01:01:12.118Z",
+      "sourceId": null,
+      "lastResult": {
+        "reason": "no-supported-calendar",
+        "detail": "Checked 1 page on Santana's (cold-sample)",
+        "statusCode": null
+      }
+    },
     {
       "regionId": "san-diego",
       "key": "san-diego|osm|node|12729954310",
@@ -19601,44 +19650,6 @@
       "lastResult": {
         "reason": "no-supported-calendar",
         "detail": "Checked 3 pages on Barra Barra Saloon (low-value)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "san-diego",
-      "key": "san-diego|osm|node|14183924535",
-      "name": "Blanco",
-      "category": "restaurant",
-      "website": "https://www.blancococinacantina.com/locations/coronado/",
-      "status": "cold",
-      "probeLane": "cold-sample",
-      "attempts": 2,
-      "lastCheckedAt": "2026-12-19T06:52:36.670Z",
-      "nextCheckAt": "2027-03-19T06:52:40.374Z",
-      "coldUntil": "2027-03-19T06:52:40.374Z",
-      "sourceId": null,
-      "lastResult": {
-        "reason": "no-supported-calendar",
-        "detail": "Checked 1 page on Blanco (cold-sample)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "san-diego",
-      "key": "san-diego|osm|node|3023778057",
-      "name": "Antique Thai",
-      "category": "restaurant",
-      "website": "http://www.antiquethaicuisine.com/",
-      "status": "retry",
-      "probeLane": "low-value",
-      "attempts": 1,
-      "lastCheckedAt": "2026-12-19T06:52:36.592Z",
-      "nextCheckAt": "2026-12-20T06:52:36.754Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "website-fetch-failed",
-        "detail": "fetch failed",
         "statusCode": null
       }
     }
