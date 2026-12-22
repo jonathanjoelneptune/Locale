@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-22T21:22:49.897Z",
+  "generatedAt": "2026-12-22T23:34:21.084Z",
   "run": {
-    "startedAt": "2026-12-22T21:22:36.361Z",
+    "startedAt": "2026-12-22T23:34:20.499Z",
     "queueBefore": {
       "total": 2329,
       "withWebsite": 1335,
-      "due": 174,
-      "retry": 228,
-      "cold": 700,
-      "lowValue": 461,
-      "qualified": 24,
+      "due": 167,
+      "retry": 233,
+      "cold": 701,
+      "lowValue": 460,
+      "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
-        "event-evidence": 258,
-        "event-likely": 133,
-        "cold-sample": 700,
+        "event-evidence": 260,
+        "event-likely": 131,
+        "cold-sample": 701,
         "food-evidence": 12,
-        "low-value": 461
+        "low-value": 460
       }
     },
     "seededFromRegistry": 0,
@@ -58,174 +58,41 @@
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31818189",
-        "name": "Rancho Bernardo Branch Library",
-        "category": "library",
-        "website": "https://www.sandiego.gov/public-library/locations/rancho-bernardo-library",
-        "attempts": 1,
+        "key": "san-diego|osm|node|6636236177",
+        "name": "Homestyle Hawaiian",
+        "category": "restaurant",
+        "website": "https://www.homestylehawaiian.com/",
+        "attempts": 2,
         "status": "retry",
-        "probeLane": "event-likely",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 5 pages on Rancho Bernardo Branch Library (event-likely)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-25T21:22:42.168Z",
-        "checkedAt": "2026-12-22T21:22:36.674Z"
+        "nextCheckAt": "2027-01-05T23:34:20.882Z",
+        "checkedAt": "2026-12-22T23:34:20.659Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|8596194563",
-        "name": "Taste of the Himalayas",
+        "key": "san-diego|osm|way|31801136",
+        "name": "Cali Baguette",
         "category": "restaurant",
-        "website": "https://www.tasteofthehimalayassd.com/",
+        "website": "https://www.calibaguette.com/",
         "attempts": 3,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
-          "detail": "HTTP 429",
-          "statusCode": 429
+          "detail": "HTTP 404",
+          "statusCode": 404
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-21T21:22:42.337Z",
-        "checkedAt": "2026-12-22T21:22:42.169Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|5870511618",
-        "name": "3 Punk Ales Brewing Company",
-        "category": "brewery",
-        "website": "https://www.3punkales.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on 3 Punk Ales Brewing Company (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-25T21:22:44.596Z",
-        "checkedAt": "2026-12-22T21:22:42.338Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|way|1268969029",
-        "name": "Pizza Port Brewing Company",
-        "category": "restaurant",
-        "website": "https://www.pizzaport.com/brewpubs/imperial-beach",
-        "attempts": 3,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Pizza Port Brewing Company (cold-sample)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-21T21:22:46.572Z",
-        "checkedAt": "2026-12-22T21:22:44.596Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|368170996",
-        "name": "San Diego County Lincoln Acres Branch Library",
-        "category": "library",
-        "website": "https://www.sdcl.org/locations/22/",
-        "attempts": 1,
-        "status": "qualified",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "kind": "embedded-json",
-          "eventCount": 10,
-          "url": "https://sdcl.bibliocommons.com/v2/events"
-        },
-        "sourceId": "discovered-san-diego-1e7c4a182a2e",
-        "nextCheckAt": null,
-        "checkedAt": "2026-12-22T21:22:36.719Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|5870511623",
-        "name": "Brewjeria Tap Room & Kitchen",
-        "category": "brewery",
-        "website": "https://www.brewjeriacompany.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Brewjeria Tap Room & Kitchen (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-25T21:22:47.916Z",
-        "checkedAt": "2026-12-22T21:22:46.572Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|5870511617",
-        "name": "Factory of Dreams",
-        "category": "events-venue",
-        "website": "https://www.factoryofdreams.com/salon.php?id=3",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Factory of Dreams (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-25T21:22:47.958Z",
-        "checkedAt": "2026-12-22T21:22:47.593Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|13095051301",
-        "name": "My Dream Hall",
-        "category": "events-venue",
-        "website": "https://mydreamhall2018.wixsite.com/website",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on My Dream Hall (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-25T21:22:49.046Z",
-        "checkedAt": "2026-12-22T21:22:47.916Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|5870511648",
-        "name": "Sweet Pete's Martial Arts Academy",
-        "category": "sports-centre",
-        "website": "http://www.sweetpetesmaa.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Sweet Pete's Martial Arts Academy (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-25T21:22:49.840Z",
-        "checkedAt": "2026-12-22T21:22:47.958Z"
+        "nextCheckAt": "2027-01-21T23:34:21.052Z",
+        "checkedAt": "2026-12-22T23:34:20.683Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -237,9 +104,8 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 7,
-      "low-value": 1,
-      "cold-sample": 1
+      "cold-sample": 1,
+      "low-value": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -250,16 +116,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "rancho-bernardo": 1,
-      "national-city": 1,
-      "la-jolla-village": 1,
-      "downtown-chula-vista": 5,
-      "imperial-beach": 1
+      "tierrasanta": 1,
+      "talmadge": 1
     },
     "probeGroupCounts": {
-      "north-inland": 1,
-      "south-bay": 7,
-      "north-central": 1
+      "north-central": 1,
+      "uptown-midcity": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -279,7 +141,7 @@
             "zeroEventAreas": 4,
             "passRate": 0,
             "averageGapScore": 66.89473684210526,
-            "averageEvents": 29.94736842105263,
+            "averageEvents": 29.894736842105264,
             "averageVenues": 6.684210526315789,
             "deficitScore": 80.51842105263158
           },
@@ -311,10 +173,10 @@
             "passing": 0,
             "zeroEventAreas": 8,
             "passRate": 0,
-            "averageGapScore": 78.53846153846153,
+            "averageGapScore": 78.65384615384616,
             "averageEvents": 6.615384615384615,
-            "averageVenues": 1.4615384615384615,
-            "deficitScore": 85.56538461538462
+            "averageVenues": 1.4230769230769231,
+            "deficitScore": 85.60576923076924
           },
           "north-inland": {
             "group": "north-inland",
@@ -345,7 +207,7 @@
             "zeroEventAreas": 6,
             "passRate": 0,
             "averageGapScore": 70.5,
-            "averageEvents": 40.833333333333336,
+            "averageEvents": 41.111111111111114,
             "averageVenues": 5.888888888888889,
             "deficitScore": 83.00833333333333
           },
@@ -367,7 +229,7 @@
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
             "averageGapScore": 28,
-            "averageEvents": 118.0909090909091,
+            "averageEvents": 117.0909090909091,
             "averageVenues": 21.545454545454547,
             "deficitScore": 54.8
           }
@@ -385,11 +247,11 @@
         "groups": {}
       }
     },
-    "probed": 9,
+    "probed": 2,
     "promoted": 0,
-    "failed": 8,
-    "finishedAt": "2026-12-22T21:22:49.842Z",
-    "durationMs": 13481,
+    "failed": 2,
+    "finishedAt": "2026-12-22T23:34:21.053Z",
+    "durationMs": 554,
     "queueAfter": {
       "total": 2329,
       "withWebsite": 1335,
