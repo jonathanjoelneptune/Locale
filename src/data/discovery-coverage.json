@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-22T01:16:42.042Z",
+  "generatedAt": "2026-12-22T07:54:13.168Z",
   "run": {
-    "startedAt": "2026-12-22T01:16:39.431Z",
+    "startedAt": "2026-12-22T07:53:51.892Z",
     "queueBefore": {
       "total": 2314,
       "withWebsite": 1318,
-      "due": 168,
-      "retry": 223,
-      "cold": 696,
-      "lowValue": 465,
+      "due": 169,
+      "retry": 222,
+      "cold": 697,
+      "lowValue": 464,
       "qualified": 23,
       "needsWebsite": 996,
       "lanes": {
         "exploratory": 767,
         "event-evidence": 258,
         "event-likely": 116,
-        "cold-sample": 696,
+        "cold-sample": 697,
         "food-evidence": 12,
-        "low-value": 465
+        "low-value": 464
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "rancho-bernardo",
+        "name": "Rancho Bernardo",
+        "group": "north-inland",
+        "gapScore": 100,
+        "equityPriority": 202.72,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,31 +65,31 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|11287312469",
-        "name": "Lemon Grove Bistro",
+        "key": "san-diego|osm|node|11391510469",
+        "name": "Song Huong Food to Go",
         "category": "restaurant",
-        "website": "https://grovebistro.com/",
-        "attempts": 3,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "website": "http://ordersonghuongfoodtogo.com/",
+        "attempts": 2,
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
-          "detail": "HTTP 401",
-          "statusCode": 401
+          "detail": "fetch failed",
+          "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-21T01:16:40.317Z",
-        "checkedAt": "2026-12-22T01:16:39.708Z"
+        "nextCheckAt": "2026-12-24T07:54:09.644Z",
+        "checkedAt": "2026-12-22T07:54:09.547Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|7280320399",
-        "name": "The Pony Room",
+        "key": "san-diego|osm|node|7280320400",
+        "name": "Veladora",
         "category": "restaurant",
         "website": "https://ranchovalencia.com/rancho-santa-fe-restaurants/",
         "attempts": 2,
@@ -87,12 +98,12 @@
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on The Pony Room (cold-sample)",
+          "detail": "Checked 3 pages on Veladora (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-22T01:16:41.982Z",
-        "checkedAt": "2026-12-22T01:16:39.676Z"
+        "nextCheckAt": "2027-03-22T07:54:13.081Z",
+        "checkedAt": "2026-12-22T07:54:09.545Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -117,11 +128,11 @@
     },
     "probeAreaCounts": {
       "fairbanks-ranch": 1,
-      "lemon-grove": 1
+      "talmadge": 1
     },
     "probeGroupCounts": {
       "north-inland": 1,
-      "east-county": 1
+      "uptown-midcity": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -250,12 +261,12 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-22T01:16:41.984Z",
-    "durationMs": 2553,
+    "finishedAt": "2026-12-22T07:54:13.103Z",
+    "durationMs": 21211,
     "queueAfter": {
       "total": 2314,
       "withWebsite": 1318,
-      "due": 167,
+      "due": 168,
       "retry": 222,
       "cold": 697,
       "lowValue": 464,
@@ -273,42 +284,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-22T07:53:52.090Z",
+        "lastFinishedAt": "2026-12-22T07:53:53.163Z",
+        "lastLatencyMs": 1073,
+        "cooldownUntil": 1797926063163,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-22T07:53:53.163Z",
+        "lastFinishedAt": "2026-12-22T07:53:54.277Z",
+        "lastLatencyMs": 1114,
+        "cooldownUntil": 1797926064277,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-22T07:53:54.277Z",
+        "lastFinishedAt": "2026-12-22T07:54:09.278Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1797926079278,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,7 +329,7 @@
       "withWebsiteCount": 1318,
       "qualifiedCount": 23,
       "needsWebsiteCount": 878,
-      "dueCount": 167,
+      "dueCount": 168,
       "coldCount": 697,
       "lowValueCount": 464,
       "laneCounts": {
@@ -375,7 +386,7 @@
         "tracked": 17,
         "completed": 9,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
