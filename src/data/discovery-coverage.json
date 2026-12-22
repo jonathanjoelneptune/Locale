@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-21T18:49:49.304Z",
+  "generatedAt": "2026-12-22T01:01:12.189Z",
   "run": {
-    "startedAt": "2026-12-21T18:49:46.540Z",
+    "startedAt": "2026-12-22T01:00:57.021Z",
     "queueBefore": {
       "total": 2314,
       "withWebsite": 1318,
       "due": 169,
-      "retry": 224,
-      "cold": 695,
-      "lowValue": 466,
+      "retry": 223,
+      "cold": 696,
+      "lowValue": 465,
       "qualified": 23,
       "needsWebsite": 996,
       "lanes": {
         "exploratory": 767,
         "event-evidence": 258,
         "event-likely": 116,
-        "cold-sample": 695,
+        "cold-sample": 696,
         "food-evidence": 12,
-        "low-value": 466
+        "low-value": 465
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "poway",
+        "name": "Poway",
+        "group": "north-inland",
+        "gapScore": 100,
+        "equityPriority": 202.96,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,17 +65,17 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12729954310",
-        "name": "Fresheria",
+        "key": "san-diego|osm|node|596417058",
+        "name": "Hayes Burger",
         "category": "restaurant",
-        "website": "https://www.lafresheria.com/",
-        "attempts": 3,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "website": "https://hayesburger.com/",
+        "attempts": 2,
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
@@ -72,27 +83,27 @@
           "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-20T18:49:47.302Z",
-        "checkedAt": "2026-12-21T18:49:46.852Z"
+        "nextCheckAt": "2027-01-05T01:01:01.914Z",
+        "checkedAt": "2026-12-22T01:01:01.664Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|596936140",
-        "name": "Murrieta's",
+        "key": "san-diego|osm|node|12756705465",
+        "name": "Santana's",
         "category": "restaurant",
-        "website": "https://murrietasbonita.com/",
+        "website": "https://santanasmexfood.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 5 pages on Murrieta's (cold-sample)",
+          "detail": "Checked 1 page on Santana's (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-21T18:49:49.257Z",
-        "checkedAt": "2026-12-21T18:49:46.819Z"
+        "nextCheckAt": "2027-03-22T01:01:12.118Z",
+        "checkedAt": "2026-12-22T01:01:01.662Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,21 +127,23 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "bonita": 2
+      "lemon-grove": 1,
+      "cherokee-point": 1
     },
     "probeGroupCounts": {
-      "south-bay": 2
+      "east-county": 1,
+      "uptown-midcity": 1
     },
     "coverageEquity": {
       "san-diego": {
         "measured": 188,
         "passing": 2,
         "metroPassRate": 0.011,
-        "zeroEventAreas": 95,
-        "zeroEventRate": 0.505,
+        "zeroEventAreas": 96,
+        "zeroEventRate": 0.511,
         "groupPassRateSpread": 0.182,
-        "groupGapSpread": 67.6,
-        "equityScore": 24.5,
+        "groupGapSpread": 67.7,
+        "equityScore": 24.4,
         "groups": {
           "central-west": {
             "group": "central-west",
@@ -139,7 +152,7 @@
             "zeroEventAreas": 4,
             "passRate": 0,
             "averageGapScore": 66.63157894736842,
-            "averageEvents": 32.473684210526315,
+            "averageEvents": 30.63157894736842,
             "averageVenues": 7.2631578947368425,
             "deficitScore": 80.42631578947369
           },
@@ -150,7 +163,7 @@
             "zeroEventAreas": 22,
             "passRate": 0,
             "averageGapScore": 94.75862068965517,
-            "averageEvents": 1.5862068965517242,
+            "averageEvents": 1.2413793103448276,
             "averageVenues": 0.3793103448275862,
             "deficitScore": 95.75172413793105
           },
@@ -161,7 +174,7 @@
             "zeroEventAreas": 28,
             "passRate": 0,
             "averageGapScore": 92.35,
-            "averageEvents": 3.3,
+            "averageEvents": 3.275,
             "averageVenues": 0.875,
             "deficitScore": 94.32249999999999
           },
@@ -172,7 +185,7 @@
             "zeroEventAreas": 8,
             "passRate": 0,
             "averageGapScore": 78.53846153846153,
-            "averageEvents": 6.769230769230769,
+            "averageEvents": 6.6923076923076925,
             "averageVenues": 1.4615384615384615,
             "deficitScore": 85.56538461538462
           },
@@ -180,12 +193,12 @@
             "group": "north-inland",
             "areas": 11,
             "passing": 0,
-            "zeroEventAreas": 9,
+            "zeroEventAreas": 10,
             "passRate": 0,
-            "averageGapScore": 95.45454545454545,
-            "averageEvents": 0.6363636363636364,
-            "averageVenues": 0.36363636363636365,
-            "deficitScore": 96.5909090909091
+            "averageGapScore": 95.54545454545455,
+            "averageEvents": 0.45454545454545453,
+            "averageVenues": 0.2727272727272727,
+            "deficitScore": 97.53181818181818
           },
           "north-county-coast": {
             "group": "north-county-coast",
@@ -194,7 +207,7 @@
             "zeroEventAreas": 3,
             "passRate": 0,
             "averageGapScore": 74.75,
-            "averageEvents": 12.083333333333334,
+            "averageEvents": 12.166666666666666,
             "averageVenues": 3.0833333333333335,
             "deficitScore": 83.6625
           },
@@ -205,7 +218,7 @@
             "zeroEventAreas": 6,
             "passRate": 0,
             "averageGapScore": 70.38888888888889,
-            "averageEvents": 45.22222222222222,
+            "averageEvents": 41.111111111111114,
             "averageVenues": 6,
             "deficitScore": 82.96944444444443
           },
@@ -227,7 +240,7 @@
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
             "averageGapScore": 27.818181818181817,
-            "averageEvents": 125.0909090909091,
+            "averageEvents": 120.81818181818181,
             "averageVenues": 22.818181818181817,
             "deficitScore": 54.736363636363635
           }
@@ -248,8 +261,8 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-21T18:49:49.259Z",
-    "durationMs": 2719,
+    "finishedAt": "2026-12-22T01:01:12.132Z",
+    "durationMs": 15111,
     "queueAfter": {
       "total": 2314,
       "withWebsite": 1318,
@@ -271,42 +284,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-22T01:00:57.548Z",
+        "lastFinishedAt": "2026-12-22T01:00:58.602Z",
+        "lastLatencyMs": 1054,
+        "cooldownUntil": 1797901288602,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-22T01:00:58.602Z",
+        "lastFinishedAt": "2026-12-22T01:00:59.740Z",
+        "lastLatencyMs": 1138,
+        "cooldownUntil": 1797901289740,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-22T01:00:59.740Z",
+        "lastFinishedAt": "2026-12-22T01:01:01.437Z",
+        "lastLatencyMs": 1697,
+        "cooldownUntil": 1797901291437,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -373,7 +386,7 @@
         "tracked": 17,
         "completed": 9,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
