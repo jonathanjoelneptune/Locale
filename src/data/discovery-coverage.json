@@ -1,30 +1,52 @@
 {
-  "generatedAt": "2026-12-23T09:55:07.519Z",
+  "generatedAt": "2026-12-23T14:23:44.584Z",
   "run": {
-    "startedAt": "2026-12-23T09:55:05.938Z",
+    "startedAt": "2026-12-23T14:23:14.863Z",
     "queueBefore": {
       "total": 2329,
       "withWebsite": 1335,
       "due": 167,
-      "retry": 229,
-      "cold": 705,
-      "lowValue": 456,
+      "retry": 228,
+      "cold": 706,
+      "lowValue": 455,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 705,
+        "cold-sample": 706,
         "food-evidence": 12,
-        "low-value": 456
+        "low-value": 455
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "otay-ranch",
+        "name": "Otay Ranch",
+        "group": "south-bay",
+        "gapScore": 100,
+        "equityPriority": 202.69,
+        "status": "ok",
+        "candidateCount": 0,
+        "newCount": 0
+      },
+      {
+        "regionId": "san-diego",
+        "id": "4s-ranch",
+        "name": "4S Ranch",
+        "group": "north-inland",
+        "gapScore": 100,
+        "equityPriority": 202.29,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +76,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|3299588588",
-        "name": "Shozen BBQ",
+        "key": "san-diego|osm|way|31802579",
+        "name": "Fresheria",
         "category": "restaurant",
-        "website": "https://shozenmanpo.com/",
-        "attempts": 3,
+        "website": "https://www.lafresheria.com/",
+        "attempts": 4,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
+          "detail": "HTTP 403",
+          "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-22T09:55:06.922Z",
-        "checkedAt": "2026-12-23T09:55:06.428Z"
+        "nextCheckAt": "2027-01-22T14:23:43.025Z",
+        "checkedAt": "2026-12-23T14:23:42.715Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12605491401",
-        "name": "​Thanh Tinh Chay",
-        "category": "restaurant",
-        "website": "https://www.thanhtinhchayrestaurant.com/",
-        "attempts": 2,
+        "key": "san-diego|osm|node|10780254749",
+        "name": "Starbucks",
+        "category": "cafe",
+        "website": "https://www.starbucks.com/store-locator/store/68125/winter-gardens-woodside-9760-winter-gardens-lakeside-ca-920403809-us",
+        "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on ​Thanh Tinh Chay (cold-sample)",
+          "detail": "Checked 1 page on Starbucks (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-23T09:55:07.457Z",
-        "checkedAt": "2026-12-23T09:55:06.302Z"
+        "nextCheckAt": "2027-02-06T14:23:44.519Z",
+        "checkedAt": "2026-12-23T14:23:42.717Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,12 +138,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "talmadge": 1,
-      "miramar-ranch-north": 1
+      "national-city": 1,
+      "lakeside": 1
     },
     "probeGroupCounts": {
-      "uptown-midcity": 1,
-      "north-central": 1
+      "south-bay": 1,
+      "east-county": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -229,7 +251,7 @@
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
             "averageGapScore": 28,
-            "averageEvents": 113.63636363636364,
+            "averageEvents": 113.18181818181819,
             "averageVenues": 22.272727272727273,
             "deficitScore": 54.8
           }
@@ -250,65 +272,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-23T09:55:07.472Z",
-    "durationMs": 1534,
+    "finishedAt": "2026-12-23T14:23:44.530Z",
+    "durationMs": 29667,
     "queueAfter": {
       "total": 2329,
       "withWebsite": 1335,
       "due": 166,
       "retry": 228,
-      "cold": 706,
-      "lowValue": 455,
+      "cold": 707,
+      "lowValue": 454,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 706,
+        "cold-sample": 707,
         "food-evidence": 12,
-        "low-value": 455
+        "low-value": 454
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-23T14:23:14.997Z",
+        "lastFinishedAt": "2026-12-23T14:23:15.981Z",
+        "lastLatencyMs": 984,
+        "cooldownUntil": 1798035825981,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
-        "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "attempts": 2,
+        "successes": 1,
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+        "lastStartedAt": "2026-12-23T14:23:27.207Z",
+        "lastFinishedAt": "2026-12-23T14:23:27.536Z",
+        "lastLatencyMs": 329,
+        "cooldownUntil": 1798035837536,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-23T14:23:27.536Z",
+        "lastFinishedAt": "2026-12-23T14:23:42.537Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1798035852537,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -319,22 +341,22 @@
       "qualifiedCount": 25,
       "needsWebsiteCount": 876,
       "dueCount": 166,
-      "coldCount": 706,
-      "lowValueCount": 455,
+      "coldCount": 707,
+      "lowValueCount": 454,
       "laneCounts": {
-        "cold-sample": 706,
+        "cold-sample": 707,
         "event-evidence": 221,
         "event-likely": 131,
         "exploratory": 686,
         "food-evidence": 12,
-        "low-value": 455
+        "low-value": 454
       },
       "statusCounts": {
         "qualified": 25,
         "retry": 228,
         "needs-website": 876,
-        "cold": 706,
-        "candidate": 376
+        "cold": 707,
+        "candidate": 375
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -374,10 +396,10 @@
       },
       "coverageAreaSweeps": {
         "version": 2,
-        "tracked": 18,
-        "completed": 10,
+        "tracked": 19,
+        "completed": 11,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 2
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
