@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-23T18:05:43.956Z",
+  "generatedAt": "2026-12-23T20:33:32.110Z",
   "run": {
-    "startedAt": "2026-12-23T18:05:40.467Z",
+    "startedAt": "2026-12-23T20:32:57.823Z",
     "queueBefore": {
       "total": 2329,
       "withWebsite": 1335,
-      "due": 166,
+      "due": 167,
       "retry": 229,
-      "cold": 707,
-      "lowValue": 454,
+      "cold": 708,
+      "lowValue": 453,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 707,
+        "cold-sample": 708,
         "food-evidence": 12,
-        "low-value": 454
+        "low-value": 453
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "poway",
+        "name": "Poway",
+        "group": "north-inland",
+        "gapScore": 100,
+        "equityPriority": 203.01,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: HTTP 504 | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,33 +65,33 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12122668413",
-        "name": "JoYee's Dumpling House",
+        "key": "san-diego|osm|node|9288998853",
+        "name": "Pacific Pizza",
         "category": "restaurant",
-        "website": "https://www.joyeesdumpling.com/",
-        "attempts": 2,
+        "website": "https://www.pacificpizza.net/",
+        "attempts": 4,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on JoYee's Dumpling House (cold-sample)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-23T18:05:41.201Z",
-        "checkedAt": "2026-12-23T18:05:40.736Z"
+        "nextCheckAt": "2027-01-22T20:33:29.439Z",
+        "checkedAt": "2026-12-23T20:33:29.139Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|6580589333",
+        "key": "san-diego|osm|node|8840534547",
         "name": "Starbucks",
         "category": "cafe",
-        "website": "https://www.starbucks.com/store-locator/store/10773/target-el-cajon-1140-2911-jamacha-rd-el-cajon-ca-920194342-us",
+        "website": "https://www.starbucks.com/store-locator/store/1014650/main-jamacha-225-jamacha-road-el-cajon-ca-920192360-us",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
@@ -91,8 +102,8 @@
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-06T18:05:43.900Z",
-        "checkedAt": "2026-12-23T18:05:40.781Z"
+        "nextCheckAt": "2027-02-06T20:33:31.938Z",
+        "checkedAt": "2026-12-23T20:33:29.141Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,11 +127,11 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "torrey-highlands": 1,
-      "rancho-san-diego": 1
+      "poway": 1,
+      "bostonia": 1
     },
     "probeGroupCounts": {
-      "north-central": 1,
+      "north-inland": 1,
       "east-county": 1
     },
     "coverageEquity": {
@@ -250,65 +261,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-23T18:05:43.902Z",
-    "durationMs": 3435,
+    "finishedAt": "2026-12-23T20:33:31.940Z",
+    "durationMs": 34117,
     "queueAfter": {
       "total": 2329,
       "withWebsite": 1335,
-      "due": 165,
+      "due": 166,
       "retry": 229,
-      "cold": 708,
-      "lowValue": 453,
+      "cold": 709,
+      "lowValue": 452,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 708,
+        "cold-sample": 709,
         "food-evidence": 12,
-        "low-value": 453
+        "low-value": 452
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-23T20:32:57.887Z",
+        "lastFinishedAt": "2026-12-23T20:33:12.890Z",
+        "lastLatencyMs": 15003,
+        "cooldownUntil": 1798058022890,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass.private.coffee/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-23T20:33:12.890Z",
+        "lastFinishedAt": "2026-12-23T20:33:13.974Z",
+        "lastLatencyMs": 1084,
+        "cooldownUntil": 1798058053973,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-23T20:33:13.974Z",
+        "lastFinishedAt": "2026-12-23T20:33:28.974Z",
+        "lastLatencyMs": 15000,
+        "cooldownUntil": 1798058038974,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,23 +329,23 @@
       "withWebsiteCount": 1335,
       "qualifiedCount": 25,
       "needsWebsiteCount": 876,
-      "dueCount": 165,
-      "coldCount": 708,
-      "lowValueCount": 453,
+      "dueCount": 166,
+      "coldCount": 709,
+      "lowValueCount": 452,
       "laneCounts": {
-        "cold-sample": 708,
+        "cold-sample": 709,
         "event-evidence": 221,
         "event-likely": 131,
         "exploratory": 686,
         "food-evidence": 12,
-        "low-value": 453
+        "low-value": 452
       },
       "statusCounts": {
         "qualified": 25,
         "retry": 229,
         "needs-website": 876,
-        "cold": 708,
-        "candidate": 373
+        "cold": 709,
+        "candidate": 372
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -377,7 +388,7 @@
         "tracked": 19,
         "completed": 11,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
