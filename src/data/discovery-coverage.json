@@ -1,52 +1,30 @@
 {
-  "generatedAt": "2026-12-23T14:23:44.584Z",
+  "generatedAt": "2026-12-23T16:28:25.850Z",
   "run": {
-    "startedAt": "2026-12-23T14:23:14.863Z",
+    "startedAt": "2026-12-23T16:28:19.611Z",
     "queueBefore": {
       "total": 2329,
       "withWebsite": 1335,
       "due": 167,
       "retry": 228,
-      "cold": 706,
-      "lowValue": 455,
+      "cold": 707,
+      "lowValue": 454,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 706,
+        "cold-sample": 707,
         "food-evidence": 12,
-        "low-value": 455
+        "low-value": 454
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "otay-ranch",
-        "name": "Otay Ranch",
-        "group": "south-bay",
-        "gapScore": 100,
-        "equityPriority": 202.69,
-        "status": "ok",
-        "candidateCount": 0,
-        "newCount": 0
-      },
-      {
-        "regionId": "san-diego",
-        "id": "4s-ranch",
-        "name": "4S Ranch",
-        "group": "north-inland",
-        "gapScore": 100,
-        "equityPriority": 202.29,
-        "status": "failed",
-        "error": "All Overpass endpoints failed: https://overpass.private.coffee/api/interpreter: SyntaxError Unexpected token '<', \"<?xml vers\"... is not valid JSON | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
-      }
-    ],
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -76,45 +54,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31802579",
-        "name": "Fresheria",
-        "category": "restaurant",
-        "website": "https://www.lafresheria.com/",
-        "attempts": 4,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "key": "san-diego|osm|node|4937432081",
+        "name": "Donny's Cafe",
+        "category": "cafe",
+        "website": "https://donnyscafe.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
+          "detail": "fetch failed",
+          "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-22T14:23:43.025Z",
-        "checkedAt": "2026-12-23T14:23:42.715Z"
+        "nextCheckAt": "2026-12-24T16:28:20.114Z",
+        "checkedAt": "2026-12-23T16:28:20.090Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|10780254749",
-        "name": "Starbucks",
-        "category": "cafe",
-        "website": "https://www.starbucks.com/store-locator/store/68125/winter-gardens-woodside-9760-winter-gardens-lakeside-ca-920403809-us",
-        "attempts": 1,
+        "key": "san-diego|osm|node|11206804937",
+        "name": "Island Spice Jamaican Restaurant",
+        "category": "restaurant",
+        "website": "http://islandspicesandiego.com/",
+        "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Starbucks (low-value)",
+          "detail": "Checked 2 pages on Island Spice Jamaican Restaurant (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-06T14:23:44.519Z",
-        "checkedAt": "2026-12-23T14:23:42.717Z"
+        "nextCheckAt": "2027-03-23T16:28:25.802Z",
+        "checkedAt": "2026-12-23T16:28:19.975Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -138,12 +116,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "national-city": 1,
-      "lakeside": 1
+      "rolando-park": 1,
+      "bonita": 1
     },
     "probeGroupCounts": {
-      "south-bay": 1,
-      "east-county": 1
+      "uptown-midcity": 1,
+      "south-bay": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -272,13 +250,13 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-23T14:23:44.530Z",
-    "durationMs": 29667,
+    "finishedAt": "2026-12-23T16:28:25.805Z",
+    "durationMs": 6194,
     "queueAfter": {
       "total": 2329,
       "withWebsite": 1335,
       "due": 166,
-      "retry": 228,
+      "retry": 229,
       "cold": 707,
       "lowValue": 454,
       "qualified": 25,
@@ -295,42 +273,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://overpass-api.de/api/interpreter returned 502",
-        "lastStartedAt": "2026-12-23T14:23:14.997Z",
-        "lastFinishedAt": "2026-12-23T14:23:15.981Z",
-        "lastLatencyMs": 984,
-        "cooldownUntil": 1798035825981,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 2,
-        "successes": 1,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-        "lastStartedAt": "2026-12-23T14:23:27.207Z",
-        "lastFinishedAt": "2026-12-23T14:23:27.536Z",
-        "lastLatencyMs": 329,
-        "cooldownUntil": 1798035837536,
-        "consecutiveFailures": 1
+        "attempts": 0,
+        "successes": 0,
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-12-23T14:23:27.536Z",
-        "lastFinishedAt": "2026-12-23T14:23:42.537Z",
-        "lastLatencyMs": 15001,
-        "cooldownUntil": 1798035852537,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -353,10 +331,10 @@
       },
       "statusCounts": {
         "qualified": 25,
-        "retry": 228,
+        "retry": 229,
         "needs-website": 876,
         "cold": 707,
-        "candidate": 375
+        "candidate": 374
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -399,7 +377,7 @@
         "tracked": 19,
         "completed": 11,
         "failed": 8,
-        "sweptThisRun": 2
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
