@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T22:54:17.356Z",
+  "generatedAt": "2026-12-24T00:43:07.505Z",
   "run": {
-    "startedAt": "2026-12-23T22:54:16.449Z",
+    "startedAt": "2026-12-24T00:43:05.303Z",
     "queueBefore": {
       "total": 2329,
       "withWebsite": 1335,
-      "due": 166,
+      "due": 167,
       "retry": 229,
       "cold": 710,
       "lowValue": 451,
@@ -58,29 +58,10 @@
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12447408180",
-        "name": "Dive",
+        "key": "san-diego|osm|node|9434301173",
+        "name": "CAVA",
         "category": "restaurant",
-        "website": "https://www.divecoronado.com/",
-        "attempts": 2,
-        "status": "retry",
-        "probeLane": "low-value",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-06T22:54:17.292Z",
-        "checkedAt": "2026-12-23T22:54:16.882Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|5133324768",
-        "name": "Waterfront Grill",
-        "category": "restaurant",
-        "website": "https://www.mywaterfrontgrill.com/",
+        "website": "https://cava.com/locations/carmel-mountain-ranch-ca",
         "attempts": 4,
         "status": "cold",
         "probeLane": "cold-sample",
@@ -91,8 +72,27 @@
           "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-22T22:54:17.297Z",
-        "checkedAt": "2026-12-23T22:54:16.751Z"
+        "nextCheckAt": "2027-01-23T00:43:06.049Z",
+        "checkedAt": "2026-12-24T00:43:05.551Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|508313240",
+        "name": "Starbucks",
+        "category": "cafe",
+        "website": "https://www.starbucks.com/store-locator/store/15584/bonnie-brae-center-5030-bonita-road-a-bonita-ca-919021700-us",
+        "attempts": 1,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Starbucks (low-value)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-02-07T00:43:07.347Z",
+        "checkedAt": "2026-12-24T00:43:05.592Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,11 +116,12 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "national-city": 1,
-      "coronado": 1
+      "carmel-mountain-ranch": 1,
+      "bonita": 1
     },
     "probeGroupCounts": {
-      "south-bay": 2
+      "north-inland": 1,
+      "south-bay": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -184,7 +185,7 @@
             "zeroEventAreas": 10,
             "passRate": 0,
             "averageGapScore": 95.81818181818181,
-            "averageEvents": 0.36363636363636365,
+            "averageEvents": 0.45454545454545453,
             "averageVenues": 0.18181818181818182,
             "deficitScore": 97.62727272727273
           },
@@ -228,7 +229,7 @@
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
             "averageGapScore": 28,
-            "averageEvents": 112,
+            "averageEvents": 111.63636363636364,
             "averageVenues": 21.727272727272727,
             "deficitScore": 54.8
           }
@@ -249,24 +250,24 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-23T22:54:17.314Z",
-    "durationMs": 865,
+    "finishedAt": "2026-12-24T00:43:07.349Z",
+    "durationMs": 2046,
     "queueAfter": {
       "total": 2329,
       "withWebsite": 1335,
-      "due": 165,
+      "due": 166,
       "retry": 229,
-      "cold": 710,
-      "lowValue": 451,
+      "cold": 711,
+      "lowValue": 450,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 710,
+        "cold-sample": 711,
         "food-evidence": 12,
-        "low-value": 451
+        "low-value": 450
       }
     },
     "overpassEndpoints": [
@@ -317,23 +318,23 @@
       "withWebsiteCount": 1335,
       "qualifiedCount": 25,
       "needsWebsiteCount": 876,
-      "dueCount": 165,
-      "coldCount": 710,
-      "lowValueCount": 451,
+      "dueCount": 166,
+      "coldCount": 711,
+      "lowValueCount": 450,
       "laneCounts": {
-        "cold-sample": 710,
+        "cold-sample": 711,
         "event-evidence": 221,
         "event-likely": 131,
         "exploratory": 686,
         "food-evidence": 12,
-        "low-value": 451
+        "low-value": 450
       },
       "statusCounts": {
         "qualified": 25,
         "retry": 229,
         "needs-website": 876,
-        "cold": 710,
-        "candidate": 371
+        "cold": 711,
+        "candidate": 370
       },
       "categoryCounts": {
         "nightclub": 8,
