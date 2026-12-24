@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-24T01:45:58.118Z",
+  "generatedAt": "2026-12-24T03:15:53.276Z",
   "run": {
-    "startedAt": "2026-12-24T01:45:52.836Z",
+    "startedAt": "2026-12-24T03:15:21.894Z",
     "queueBefore": {
       "total": 2329,
       "withWebsite": 1335,
       "due": 166,
       "retry": 229,
-      "cold": 711,
-      "lowValue": 450,
+      "cold": 712,
+      "lowValue": 449,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 711,
+        "cold-sample": 712,
         "food-evidence": 12,
-        "low-value": 450
+        "low-value": 449
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "national-city",
+        "name": "National City",
+        "group": "south-bay",
+        "gapScore": 100,
+        "equityPriority": 202.95,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: TimeoutError The operation was aborted due to timeout | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,14 +65,14 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|597081450",
-        "name": "Albert's Fresh Mexican Food",
+        "key": "san-diego|osm|node|12618842901",
+        "name": "Coop's West Texas BBQ",
         "category": "restaurant",
-        "website": "https://albertsmexicanfood.com/",
+        "website": "https://www.coopsbbq.com/",
         "attempts": 4,
         "status": "cold",
         "probeLane": "cold-sample",
@@ -72,27 +83,27 @@
           "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-23T01:45:53.996Z",
-        "checkedAt": "2026-12-24T01:45:53.173Z"
+        "nextCheckAt": "2027-01-23T03:15:53.139Z",
+        "checkedAt": "2026-12-24T03:15:52.829Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|8840639149",
-        "name": "VaniTea Café",
+        "key": "san-diego|osm|node|2104963010",
+        "name": "Kaffee Meister",
         "category": "cafe",
-        "website": "https://vaniteacafe.com/",
+        "website": "https://www.kaffeemeister.com/",
         "attempts": 1,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on VaniTea Café (low-value)",
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-07T01:45:58.054Z",
-        "checkedAt": "2026-12-24T01:45:53.386Z"
+        "nextCheckAt": "2026-12-25T03:15:53.215Z",
+        "checkedAt": "2026-12-24T03:15:52.831Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,7 +127,8 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "rancho-san-diego": 2
+      "lemon-grove": 1,
+      "eucalyptus-hills": 1
     },
     "probeGroupCounts": {
       "east-county": 2
@@ -139,7 +151,7 @@
             "zeroEventAreas": 4,
             "passRate": 0,
             "averageGapScore": 67,
-            "averageEvents": 28.42105263157895,
+            "averageEvents": 28.31578947368421,
             "averageVenues": 6.421052631578948,
             "deficitScore": 80.55526315789474
           },
@@ -160,10 +172,10 @@
             "passing": 0,
             "zeroEventAreas": 29,
             "passRate": 0,
-            "averageGapScore": 92.45,
-            "averageEvents": 3.25,
-            "averageVenues": 0.85,
-            "deficitScore": 94.6075
+            "averageGapScore": 92.525,
+            "averageEvents": 3.175,
+            "averageVenues": 0.775,
+            "deficitScore": 94.63374999999999
           },
           "north-central": {
             "group": "north-central",
@@ -205,7 +217,7 @@
             "zeroEventAreas": 6,
             "passRate": 0,
             "averageGapScore": 70.5,
-            "averageEvents": 37.111111111111114,
+            "averageEvents": 36.888888888888886,
             "averageVenues": 5.833333333333333,
             "deficitScore": 83.00833333333333
           },
@@ -227,7 +239,7 @@
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
             "averageGapScore": 28,
-            "averageEvents": 111.63636363636364,
+            "averageEvents": 110.72727272727273,
             "averageVenues": 21.727272727272727,
             "deficitScore": 54.8
           }
@@ -248,13 +260,13 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-24T01:45:58.078Z",
-    "durationMs": 5242,
+    "finishedAt": "2026-12-24T03:15:53.217Z",
+    "durationMs": 31323,
     "queueAfter": {
       "total": 2329,
       "withWebsite": 1335,
       "due": 165,
-      "retry": 229,
+      "retry": 230,
       "cold": 712,
       "lowValue": 449,
       "qualified": 25,
@@ -271,42 +283,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-24T03:15:21.972Z",
+        "lastFinishedAt": "2026-12-24T03:15:22.612Z",
+        "lastLatencyMs": 640,
+        "cooldownUntil": 1798082152611,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-24T03:15:22.612Z",
+        "lastFinishedAt": "2026-12-24T03:15:37.612Z",
+        "lastLatencyMs": 15000,
+        "cooldownUntil": 1798082167612,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-24T03:15:37.612Z",
+        "lastFinishedAt": "2026-12-24T03:15:52.612Z",
+        "lastLatencyMs": 15000,
+        "cooldownUntil": 1798082182612,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -329,10 +341,10 @@
       },
       "statusCounts": {
         "qualified": 25,
-        "retry": 229,
+        "retry": 230,
         "needs-website": 876,
         "cold": 712,
-        "candidate": 369
+        "candidate": 368
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -375,7 +387,7 @@
         "tracked": 19,
         "completed": 11,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
