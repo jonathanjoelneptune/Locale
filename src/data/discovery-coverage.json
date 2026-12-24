@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-24T08:40:20.962Z",
+  "generatedAt": "2026-12-24T11:27:49.560Z",
   "run": {
-    "startedAt": "2026-12-24T08:40:19.813Z",
+    "startedAt": "2026-12-24T11:27:28.080Z",
     "queueBefore": {
       "total": 2329,
       "withWebsite": 1335,
       "due": 164,
-      "retry": 230,
-      "cold": 713,
-      "lowValue": 448,
+      "retry": 229,
+      "cold": 714,
+      "lowValue": 447,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 713,
+        "cold-sample": 714,
         "food-evidence": 12,
-        "low-value": 448
+        "low-value": 447
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "national-city",
+        "name": "National City",
+        "group": "south-bay",
+        "gapScore": 100,
+        "equityPriority": 203.14,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: HTTP 502 | https://overpass.private.coffee/api/interpreter: HTTP 504 | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|11391510469",
-        "name": "Song Huong Food to Go",
+        "key": "san-diego|osm|node|12648523573",
+        "name": "Hinata Sushi",
         "category": "restaurant",
-        "website": "http://ordersonghuongfoodtogo.com/",
-        "attempts": 3,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-23T08:40:20.257Z",
-        "checkedAt": "2026-12-24T08:40:20.057Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|way|1005482840",
-        "name": "Gate of Damascus",
-        "category": "restaurant",
-        "website": "https://www.gateofdamascus.com/",
+        "website": "https://hinatasd.com/",
         "attempts": 4,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
-          "detail": "fetch failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-23T11:27:46.101Z",
+        "checkedAt": "2026-12-24T11:27:45.636Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|1166006920",
+        "name": "Starbucks",
+        "category": "cafe",
+        "website": "https://www.starbucks.com/store-locator/store/68157/north-island-nas-building-2002-2002-rogers-rd-san-diego-ca-92135-us",
+        "attempts": 1,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Starbucks (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-23T08:40:20.826Z",
-        "checkedAt": "2026-12-24T08:40:20.158Z"
+        "nextCheckAt": "2027-02-07T11:27:49.497Z",
+        "checkedAt": "2026-12-24T11:27:45.638Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -104,8 +115,8 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "low-value": 1,
-      "cold-sample": 1
+      "cold-sample": 1,
+      "low-value": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -116,23 +127,23 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "talmadge": 1,
-      "bostonia": 1
+      "lemon-grove": 1,
+      "coronado": 1
     },
     "probeGroupCounts": {
-      "uptown-midcity": 1,
-      "east-county": 1
+      "east-county": 1,
+      "south-bay": 1
     },
     "coverageEquity": {
       "san-diego": {
         "measured": 188,
         "passing": 2,
         "metroPassRate": 0.011,
-        "zeroEventAreas": 100,
-        "zeroEventRate": 0.532,
+        "zeroEventAreas": 101,
+        "zeroEventRate": 0.537,
         "groupPassRateSpread": 0.182,
         "groupGapSpread": 67.8,
-        "equityScore": 24.1,
+        "equityScore": 24,
         "groups": {
           "south-bay": {
             "group": "south-bay",
@@ -160,12 +171,12 @@
             "group": "east-county",
             "areas": 40,
             "passing": 0,
-            "zeroEventAreas": 29,
+            "zeroEventAreas": 30,
             "passRate": 0,
-            "averageGapScore": 92.525,
-            "averageEvents": 3.225,
-            "averageVenues": 0.775,
-            "deficitScore": 94.63374999999999
+            "averageGapScore": 92.575,
+            "averageEvents": 3.2,
+            "averageVenues": 0.75,
+            "deficitScore": 94.90125
           },
           "north-central": {
             "group": "north-central",
@@ -250,65 +261,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-24T08:40:20.828Z",
-    "durationMs": 1015,
+    "finishedAt": "2026-12-24T11:27:49.513Z",
+    "durationMs": 21433,
     "queueAfter": {
       "total": 2329,
       "withWebsite": 1335,
       "due": 163,
       "retry": 229,
-      "cold": 714,
-      "lowValue": 447,
+      "cold": 715,
+      "lowValue": 446,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 714,
+        "cold-sample": 715,
         "food-evidence": 12,
-        "low-value": 447
+        "low-value": 446
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass-api.de/api/interpreter returned 502",
+        "lastStartedAt": "2026-12-24T11:27:28.247Z",
+        "lastFinishedAt": "2026-12-24T11:27:29.410Z",
+        "lastLatencyMs": 1163,
+        "cooldownUntil": 1798111679410,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass.private.coffee/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-24T11:27:29.410Z",
+        "lastFinishedAt": "2026-12-24T11:27:30.466Z",
+        "lastLatencyMs": 1056,
+        "cooldownUntil": 1798111710466,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-24T11:27:30.466Z",
+        "lastFinishedAt": "2026-12-24T11:27:45.467Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1798111695467,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -319,22 +330,22 @@
       "qualifiedCount": 25,
       "needsWebsiteCount": 876,
       "dueCount": 163,
-      "coldCount": 714,
-      "lowValueCount": 447,
+      "coldCount": 715,
+      "lowValueCount": 446,
       "laneCounts": {
-        "cold-sample": 714,
+        "cold-sample": 715,
         "event-evidence": 221,
         "event-likely": 131,
         "exploratory": 686,
         "food-evidence": 12,
-        "low-value": 447
+        "low-value": 446
       },
       "statusCounts": {
         "qualified": 25,
         "retry": 229,
         "needs-website": 876,
-        "cold": 714,
-        "candidate": 367
+        "cold": 715,
+        "candidate": 366
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -377,7 +388,7 @@
         "tracked": 19,
         "completed": 11,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
