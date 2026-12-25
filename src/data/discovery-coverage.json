@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-24T23:15:52.290Z",
+  "generatedAt": "2026-12-25T01:41:10.898Z",
   "run": {
-    "startedAt": "2026-12-24T23:15:50.615Z",
+    "startedAt": "2026-12-25T01:40:51.795Z",
     "queueBefore": {
       "total": 2329,
       "withWebsite": 1335,
-      "due": 161,
+      "due": 160,
       "retry": 229,
-      "cold": 718,
-      "lowValue": 443,
+      "cold": 719,
+      "lowValue": 442,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 718,
+        "cold-sample": 719,
         "food-evidence": 12,
-        "low-value": 443
+        "low-value": 442
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "otay-ranch",
+        "name": "Otay Ranch",
+        "group": "south-bay",
+        "gapScore": 100,
+        "equityPriority": 202.9,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: HTTP 504 | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,45 +65,45 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|14024384314",
-        "name": "Panda House",
-        "category": "restaurant",
-        "website": "https://www.pandahousespringvalley.com/",
-        "attempts": 4,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 429",
-          "statusCode": 429
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-23T23:15:51.014Z",
-        "checkedAt": "2026-12-24T23:15:50.796Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|13482513814",
-        "name": "Gem Coffee",
+        "key": "san-diego|osm|node|1337466853",
+        "name": "Lestat's Coffee House",
         "category": "cafe",
-        "website": "https://www.gemcoffeesd.com/",
+        "website": "https://www.lestats.com/",
         "attempts": 1,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 2 pages on Gem Coffee (low-value)",
+          "detail": "Checked 1 page on Lestat's Coffee House (low-value)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-02-07T23:15:52.203Z",
-        "checkedAt": "2026-12-24T23:15:50.827Z"
+        "nextCheckAt": "2027-02-08T01:41:09.524Z",
+        "checkedAt": "2026-12-25T01:41:08.805Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|9366157837",
+        "name": "Pho Olala",
+        "category": "restaurant",
+        "website": "https://phoolala.com/",
+        "attempts": 4,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-24T01:41:10.835Z",
+        "checkedAt": "2026-12-25T01:41:08.804Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -116,8 +127,8 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "la-presa": 1,
-      "talmadge": 1
+      "casa-de-oro": 1,
+      "cherokee-point": 1
     },
     "probeGroupCounts": {
       "east-county": 1,
@@ -250,65 +261,65 @@
     "probed": 2,
     "promoted": 0,
     "failed": 2,
-    "finishedAt": "2026-12-24T23:15:52.205Z",
-    "durationMs": 1590,
+    "finishedAt": "2026-12-25T01:41:10.842Z",
+    "durationMs": 19047,
     "queueAfter": {
       "total": 2329,
       "withWebsite": 1335,
-      "due": 160,
+      "due": 159,
       "retry": 229,
-      "cold": 719,
-      "lowValue": 442,
+      "cold": 720,
+      "lowValue": 441,
       "qualified": 25,
       "needsWebsite": 994,
       "lanes": {
         "exploratory": 765,
         "event-evidence": 260,
         "event-likely": 131,
-        "cold-sample": 719,
+        "cold-sample": 720,
         "food-evidence": 12,
-        "low-value": 442
+        "low-value": 441
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-25T01:40:51.865Z",
+        "lastFinishedAt": "2026-12-25T01:41:06.869Z",
+        "lastLatencyMs": 15004,
+        "cooldownUntil": 1798162896869,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass.private.coffee/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-25T01:41:06.869Z",
+        "lastFinishedAt": "2026-12-25T01:41:07.499Z",
+        "lastLatencyMs": 630,
+        "cooldownUntil": 1798162927499,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-25T01:41:07.499Z",
+        "lastFinishedAt": "2026-12-25T01:41:08.602Z",
+        "lastLatencyMs": 1103,
+        "cooldownUntil": 1798162898602,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -318,23 +329,23 @@
       "withWebsiteCount": 1335,
       "qualifiedCount": 25,
       "needsWebsiteCount": 876,
-      "dueCount": 160,
-      "coldCount": 719,
-      "lowValueCount": 442,
+      "dueCount": 159,
+      "coldCount": 720,
+      "lowValueCount": 441,
       "laneCounts": {
-        "cold-sample": 719,
+        "cold-sample": 720,
         "event-evidence": 221,
         "event-likely": 131,
         "exploratory": 686,
         "food-evidence": 12,
-        "low-value": 442
+        "low-value": 441
       },
       "statusCounts": {
         "qualified": 25,
         "retry": 229,
         "needs-website": 876,
-        "cold": 719,
-        "candidate": 362
+        "cold": 720,
+        "candidate": 361
       },
       "categoryCounts": {
         "nightclub": 8,
@@ -377,7 +388,7 @@
         "tracked": 19,
         "completed": 11,
         "failed": 8,
-        "sweptThisRun": 0
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
