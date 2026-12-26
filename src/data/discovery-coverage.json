@@ -1,64 +1,30 @@
 {
-  "generatedAt": "2026-12-26T19:23:23.450Z",
+  "generatedAt": "2026-12-26T21:46:59.929Z",
   "run": {
-    "startedAt": "2026-12-26T19:21:50.500Z",
+    "startedAt": "2026-12-26T21:46:49.812Z",
     "queueBefore": {
-      "total": 2376,
-      "withWebsite": 1396,
-      "due": 152,
-      "retry": 279,
-      "cold": 734,
-      "lowValue": 426,
+      "total": 2718,
+      "withWebsite": 1743,
+      "due": 490,
+      "retry": 288,
+      "cold": 735,
+      "lowValue": 425,
       "qualified": 38,
-      "needsWebsite": 980,
+      "needsWebsite": 975,
       "lanes": {
-        "exploratory": 759,
-        "event-evidence": 257,
-        "event-likely": 188,
-        "cold-sample": 734,
+        "event-likely": 538,
+        "exploratory": 754,
+        "event-evidence": 254,
+        "cold-sample": 735,
         "food-evidence": 12,
-        "low-value": 426
+        "low-value": 425
       }
     },
     "seededFromRegistry": 0,
-    "seededFromRegionalSweep": 333,
-    "seededFromAreaSweep": 9,
-    "sweptRegionId": "chicago",
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "coronado",
-        "name": "Coronado",
-        "group": "south-bay",
-        "gapScore": 100,
-        "equityPriority": 203.62,
-        "status": "ok",
-        "candidateCount": 62,
-        "newCount": 0
-      },
-      {
-        "regionId": "san-diego",
-        "id": "4s-ranch",
-        "name": "4S Ranch",
-        "group": "north-inland",
-        "gapScore": 100,
-        "equityPriority": 202.29,
-        "status": "ok",
-        "candidateCount": 0,
-        "newCount": 0
-      },
-      {
-        "regionId": "san-diego",
-        "id": "lemon-grove",
-        "name": "Lemon Grove",
-        "group": "east-county",
-        "gapScore": 100,
-        "equityPriority": 201.05,
-        "status": "ok",
-        "candidateCount": 12,
-        "newCount": 9
-      }
-    ],
+    "seededFromRegionalSweep": 0,
+    "seededFromAreaSweep": 0,
+    "sweptRegionId": null,
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -88,55 +54,55 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|365318135",
-        "name": "Majorette",
-        "category": "bar",
-        "website": "https://www.barmajorette.com/",
+        "key": "san-diego|osm|node|12636795301",
+        "name": "Lemon Grove Big Lemon",
+        "category": "attraction",
+        "website": "https://lghistorical.org/historic-lemon-grove/the-big-lemon/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Majorette (event-likely)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 520",
+          "statusCode": 520
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:22:08.428Z",
-        "checkedAt": "2026-12-26T19:22:06.808Z"
+        "nextCheckAt": "2026-12-27T21:46:51.015Z",
+        "checkedAt": "2026-12-26T21:46:50.207Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|2149913857",
-        "name": "Carmel Sushi",
-        "category": "restaurant",
-        "website": "http://www.zipfusion-sd.com/",
-        "attempts": 5,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "key": "san-diego|osm|node|13375530769",
+        "name": "MOXIE Theater -",
+        "category": "theatre",
+        "website": "https://www.moxietheatre.com/",
+        "attempts": 1,
+        "status": "qualified",
+        "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
+          "kind": "embedded-json",
+          "eventCount": 1,
+          "url": "https://www.moxietheatre.com/shows/lumin/"
         },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-25T19:22:08.508Z",
-        "checkedAt": "2026-12-26T19:22:08.428Z"
+        "sourceId": "discovered-san-diego-a8bb47d78113",
+        "nextCheckAt": null,
+        "checkedAt": "2026-12-26T21:46:50.340Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|4937432081",
-        "name": "Donny's Cafe",
+        "key": "san-diego|osm|node|7711486088",
+        "name": "Gong Cha",
         "category": "cafe",
-        "website": "https://donnyscafe.com/",
-        "attempts": 3,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "website": "https://www.gongchausa.com/",
+        "attempts": 2,
+        "status": "retry",
+        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
@@ -144,179 +110,179 @@
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-25T19:22:08.688Z",
-        "checkedAt": "2026-12-26T19:22:08.508Z"
+        "nextCheckAt": "2026-12-28T21:46:51.493Z",
+        "checkedAt": "2026-12-26T21:46:51.049Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|1364419263",
-        "name": "The Neighborhood",
-        "category": "events-venue",
-        "website": "https://www.lemongroveneighborhood.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
+        "key": "san-diego|osm|node|9848766608",
+        "name": "Idego Coffee Roasters",
+        "category": "cafe",
+        "website": "https://www.idegocoffee.com/location/poway",
+        "attempts": 2,
+        "status": "cold",
+        "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on The Neighborhood (event-likely)",
+          "detail": "Checked 1 page on Idego Coffee Roasters (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:22:10.369Z",
-        "checkedAt": "2026-12-26T19:22:06.806Z"
+        "nextCheckAt": "2027-03-26T21:46:52.997Z",
+        "checkedAt": "2026-12-26T21:46:51.015Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|registry|place_garcia-s-chicago_cc27168392",
-        "name": "Garcia's Chicago",
-        "category": "music-venue",
-        "website": "https://garciaschicago.live/",
+        "key": "chicago|osm|node|9850357044",
+        "name": "Art of Imagination",
+        "category": "arts-centre",
+        "website": "https://artofimagination.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on Garcia's Chicago (event-likely)",
+          "detail": "Checked 3 pages on Art of Imagination (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:22:13.922Z",
-        "checkedAt": "2026-12-26T19:22:08.688Z"
+        "nextCheckAt": "2026-12-29T21:46:54.023Z",
+        "checkedAt": "2026-12-26T21:46:51.493Z"
       },
       {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|358845678",
-        "name": "United Domestic Workers of America, UDW/AFSCME Local 3930",
-        "category": "community-centre",
-        "website": "https://www.udw.org/",
+        "regionId": "chicago",
+        "key": "chicago|osm|node|8175731507",
+        "name": "Art West Chicago",
+        "category": "arts-centre",
+        "website": "https://www.artwestchicago.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on United Domestic Workers of America, UDW/AFSCME Local 3930 (event-likely)",
+          "detail": "Checked 3 pages on Art West Chicago (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:22:15.346Z",
-        "checkedAt": "2026-12-26T19:22:13.922Z"
+        "nextCheckAt": "2026-12-29T21:46:54.810Z",
+        "checkedAt": "2026-12-26T21:46:52.997Z"
       },
       {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|11168777437",
-        "name": "The Luau",
+        "regionId": "chicago",
+        "key": "chicago|osm|node|13240052564",
+        "name": "Babe's Sports Bar",
         "category": "bar",
-        "website": "https://www.theluaubar.com/",
+        "website": "https://www.babeschicago.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on The Luau (event-likely)",
+          "detail": "Checked 3 pages on Babe's Sports Bar (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:22:15.911Z",
-        "checkedAt": "2026-12-26T19:22:10.369Z"
+        "nextCheckAt": "2026-12-29T21:46:55.631Z",
+        "checkedAt": "2026-12-26T21:46:54.024Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|node|12194545679",
-        "name": "After Lounge",
+        "key": "chicago|osm|node|3575070913",
+        "name": "Bangers & Lace",
         "category": "bar",
-        "website": "https://www.after-chicago.com/",
+        "website": "https://www.bangersandlace.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on After Lounge (event-likely)",
+          "detail": "Checked 3 pages on Bangers & Lace (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:22:17.044Z",
-        "checkedAt": "2026-12-26T19:22:15.346Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|14138567202",
-        "name": "La Mesa Adult Enrichment Center",
-        "category": "community-centre",
-        "website": "https://cityoflamesa.gov/416/Adult-Services",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on La Mesa Adult Enrichment Center (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:22:20.344Z",
-        "checkedAt": "2026-12-26T19:22:15.911Z"
+        "nextCheckAt": "2026-12-29T21:46:56.790Z",
+        "checkedAt": "2026-12-26T21:46:55.631Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|node|6303075481",
-        "name": "Alley Cat",
+        "key": "chicago|osm|way|1504753584",
+        "name": "Bandit",
         "category": "bar",
-        "website": "https://www.thealleycatchicago.com/",
+        "website": "https://www.banditliquors.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Alley Cat (event-likely)",
+          "detail": "Checked 5 pages on Bandit (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:22:21.982Z",
-        "checkedAt": "2026-12-26T19:22:20.344Z"
+        "nextCheckAt": "2026-12-29T21:46:56.966Z",
+        "checkedAt": "2026-12-26T21:46:54.810Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|node|5791054158",
-        "name": "Alulu Brewery & Pub",
-        "category": "pub",
-        "website": "http://www.alulubrew.com/",
+        "key": "chicago|osm|node|11270637285",
+        "name": "Bar Bambi",
+        "category": "bar",
+        "website": "https://bambichicago.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Alulu Brewery & Pub (event-likely)",
+          "detail": "Checked 3 pages on Bar Bambi (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:22:24.693Z",
-        "checkedAt": "2026-12-26T19:22:21.982Z"
+        "nextCheckAt": "2026-12-29T21:46:57.976Z",
+        "checkedAt": "2026-12-26T21:46:56.790Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|node|5791064344",
-        "name": "All Rise Brewing Company",
-        "category": "pub",
-        "website": "https://www.allrisebrewing.com/",
+        "key": "chicago|osm|node|6154694738",
+        "name": "Bar Louie",
+        "category": "bar",
+        "website": "https://www.barlouie.com/locations/states/illinois/university-village",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on All Rise Brewing Company (event-likely)",
+          "detail": "Checked 3 pages on Bar Louie (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T19:23:23.389Z",
-        "checkedAt": "2026-12-26T19:22:17.044Z"
+        "nextCheckAt": "2026-12-29T21:46:59.751Z",
+        "checkedAt": "2026-12-26T21:46:56.966Z"
+      },
+      {
+        "regionId": "chicago",
+        "key": "chicago|osm|node|5460871124",
+        "name": "Beatnik",
+        "category": "bar",
+        "website": "https://www.beatnikchicago.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 3 pages on Beatnik (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-29T21:46:59.864Z",
+        "checkedAt": "2026-12-26T21:46:57.976Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -342,24 +308,24 @@
     },
     "probeAreaCounts": {
       "lemon-grove": 1,
-      "el-cerrito": 1,
-      "torrey-hills": 1,
-      "bonita": 1,
-      "unmapped:chicago|registry|place_garcia-s-chicago_cc27168392": 1,
-      "la-mesa": 1,
       "rolando": 1,
-      "unmapped:chicago|osm|node|12194545679": 1,
-      "spring-valley": 1,
-      "unmapped:chicago|osm|node|5791064344": 1,
-      "unmapped:chicago|osm|node|6303075481": 1,
-      "unmapped:chicago|osm|node|5791054158": 1
+      "poway": 1,
+      "miramar-ranch-north": 1,
+      "unmapped:chicago|osm|node|9850357044": 1,
+      "unmapped:chicago|osm|node|8175731507": 1,
+      "unmapped:chicago|osm|node|13240052564": 1,
+      "unmapped:chicago|osm|way|1504753584": 1,
+      "unmapped:chicago|osm|node|3575070913": 1,
+      "unmapped:chicago|osm|node|11270637285": 1,
+      "unmapped:chicago|osm|node|6154694738": 1,
+      "unmapped:chicago|osm|node|5460871124": 1
     },
     "probeGroupCounts": {
-      "east-county": 3,
-      "uptown-midcity": 2,
+      "east-county": 1,
+      "uptown-midcity": 1,
+      "north-inland": 1,
       "north-central": 1,
-      "south-bay": 1,
-      "unmapped": 5
+      "unmapped": 8
     },
     "coverageEquity": {
       "san-diego": {
@@ -412,7 +378,7 @@
             "zeroEventAreas": 8,
             "passRate": 0,
             "averageGapScore": 78.6923076923077,
-            "averageEvents": 6.6923076923076925,
+            "averageEvents": 6.730769230769231,
             "averageVenues": 1.3461538461538463,
             "deficitScore": 85.61923076923077
           },
@@ -445,7 +411,7 @@
             "zeroEventAreas": 6,
             "passRate": 0,
             "averageGapScore": 70.83333333333333,
-            "averageEvents": 36.44444444444444,
+            "averageEvents": 36.388888888888886,
             "averageVenues": 5.666666666666667,
             "deficitScore": 83.12499999999999
           },
@@ -467,7 +433,7 @@
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
             "averageGapScore": 27.272727272727273,
-            "averageEvents": 112.18181818181819,
+            "averageEvents": 111.81818181818181,
             "averageVenues": 20.727272727272727,
             "deficitScore": 54.54545454545455
           }
@@ -486,32 +452,23 @@
       }
     },
     "probed": 12,
-    "promoted": 0,
-    "failed": 12,
-    "discoveryCells": [
-      {
-        "id": "core:0:-1",
-        "phase": "core",
-        "status": "ok",
-        "candidateCount": 339,
-        "newCount": 333
-      }
-    ],
-    "finishedAt": "2026-12-26T19:23:23.391Z",
-    "durationMs": 92891,
+    "promoted": 1,
+    "failed": 11,
+    "finishedAt": "2026-12-26T21:46:59.881Z",
+    "durationMs": 10069,
     "queueAfter": {
       "total": 2718,
       "withWebsite": 1743,
-      "due": 488,
-      "retry": 288,
+      "due": 479,
+      "retry": 297,
       "cold": 735,
       "lowValue": 425,
-      "qualified": 38,
+      "qualified": 39,
       "needsWebsite": 975,
       "lanes": {
-        "event-likely": 538,
-        "exploratory": 754,
-        "event-evidence": 254,
+        "event-likely": 532,
+        "event-evidence": 257,
+        "exploratory": 757,
         "cold-sample": 735,
         "food-evidence": 12,
         "low-value": 425
@@ -520,42 +477,42 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 3,
-        "successes": 3,
+        "attempts": 0,
+        "successes": 0,
         "failures": 0,
-        "lastStatus": "ok",
+        "lastStatus": null,
         "lastError": null,
-        "lastStartedAt": "2026-12-26T19:22:05.661Z",
-        "lastFinishedAt": "2026-12-26T19:22:06.471Z",
-        "lastLatencyMs": 810,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
         "cooldownUntil": 0,
         "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
-        "successes": 1,
+        "attempts": 0,
+        "successes": 0,
         "failures": 0,
-        "lastStatus": "ok",
+        "lastStatus": null,
         "lastError": null,
-        "lastStartedAt": "2026-12-26T19:21:51.512Z",
-        "lastFinishedAt": "2026-12-26T19:22:03.399Z",
-        "lastLatencyMs": 11887,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
         "cooldownUntil": 0,
         "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
-        "lastStartedAt": "2026-12-26T19:22:03.402Z",
-        "lastFinishedAt": "2026-12-26T19:22:05.127Z",
-        "lastLatencyMs": 1725,
-        "cooldownUntil": 1798312955127,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
@@ -563,31 +520,31 @@
     "san-diego": {
       "candidateCount": 2267,
       "withWebsiteCount": 1406,
-      "qualifiedCount": 38,
+      "qualifiedCount": 39,
       "needsWebsiteCount": 861,
-      "dueCount": 156,
+      "dueCount": 155,
       "coldCount": 735,
       "lowValueCount": 425,
       "laneCounts": {
         "cold-sample": 735,
-        "event-evidence": 216,
-        "event-likely": 201,
-        "exploratory": 678,
+        "event-evidence": 218,
+        "event-likely": 198,
+        "exploratory": 679,
         "food-evidence": 12,
         "low-value": 425
       },
       "statusCounts": {
-        "qualified": 38,
-        "retry": 283,
-        "candidate": 350,
+        "qualified": 39,
+        "retry": 284,
         "needs-website": 861,
+        "candidate": 348,
         "cold": 735
       },
       "categoryCounts": {
         "nightclub": 11,
-        "observed-venue": 894,
+        "observed-venue": 897,
         "brewery": 8,
-        "bar": 58,
+        "bar": 56,
         "theatre": 12,
         "arts-centre": 4,
         "pub": 7,
@@ -597,7 +554,7 @@
         "community-centre": 11,
         "marketplace": 3,
         "stadium": 2,
-        "museum": 34,
+        "museum": 33,
         "gallery": 6,
         "attraction": 4,
         "sports-centre": 8,
@@ -607,7 +564,7 @@
         "restaurant": 853,
         "cafe": 319
       },
-      "discoveredSourceCount": 33,
+      "discoveredSourceCount": 34,
       "discoveryCells": {
         "version": 4,
         "total": 239,
@@ -624,7 +581,7 @@
         "tracked": 21,
         "completed": 16,
         "failed": 5,
-        "sweptThisRun": 3
+        "sweptThisRun": 0
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
@@ -645,36 +602,35 @@
       "withWebsiteCount": 337,
       "qualifiedCount": 0,
       "needsWebsiteCount": 114,
-      "dueCount": 332,
+      "dueCount": 324,
       "coldCount": 0,
       "lowValueCount": 0,
       "laneCounts": {
-        "event-evidence": 38,
-        "event-likely": 337,
-        "exploratory": 76
+        "event-evidence": 39,
+        "event-likely": 334,
+        "exploratory": 78
       },
       "statusCounts": {
-        "candidate": 332,
-        "retry": 5,
+        "candidate": 324,
+        "retry": 13,
         "needs-website": 114
       },
       "categoryCounts": {
         "nightclub": 4,
-        "music-venue": 1,
+        "observed-venue": 117,
         "bar": 152,
         "pub": 24,
         "arts-centre": 10,
-        "theatre": 14,
+        "theatre": 13,
         "brewery": 3,
         "events-venue": 22,
         "marketplace": 3,
         "community-centre": 17,
         "cinema": 5,
-        "observed-venue": 114,
-        "stadium": 3,
         "gallery": 25,
         "sports-centre": 18,
         "museum": 12,
+        "stadium": 2,
         "bowling-alley": 2,
         "library": 22
       },
