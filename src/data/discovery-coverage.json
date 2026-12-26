@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T10:31:49.088Z",
+  "generatedAt": "2026-12-26T12:58:50.318Z",
   "run": {
-    "startedAt": "2026-12-26T10:31:22.570Z",
+    "startedAt": "2026-12-26T12:57:53.112Z",
     "queueBefore": {
       "total": 2376,
       "withWebsite": 1396,
-      "due": 199,
-      "retry": 245,
+      "due": 188,
+      "retry": 254,
       "cold": 731,
       "lowValue": 429,
-      "qualified": 28,
+      "qualified": 29,
       "needsWebsite": 980,
       "lanes": {
         "exploratory": 759,
@@ -24,7 +24,18 @@
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
     "sweptRegionId": null,
-    "focusAreas": [],
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "coronado",
+        "name": "Coronado",
+        "group": "south-bay",
+        "gapScore": 100,
+        "equityPriority": 203.62,
+        "status": "failed",
+        "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TypeError fetch failed | https://overpass.private.coffee/api/interpreter: HTTP 504 | https://maps.mail.ru/osm/tools/overpass/api/interpreter: TimeoutError The operation was aborted due to timeout"
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,147 +65,33 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|31844204",
-        "name": "EQ San Diego",
-        "category": "nightclub",
-        "website": "https://www.eqsandiego.com/",
-        "attempts": 1,
-        "status": "qualified",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "kind": "tribe",
-          "eventCount": 44,
-          "url": "https://www.eqsandiego.com"
-        },
-        "sourceId": "discovered-san-diego-cfde83b5033f",
-        "nextCheckAt": null,
-        "checkedAt": "2026-12-26T10:31:22.887Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|way|288863217",
-        "name": "USS Recruit",
+        "key": "san-diego|osm|node|4777387244",
+        "name": "Women's Museum of California",
         "category": "museum",
-        "website": "https://libertystation.com/events/centennial/uss-recruit",
+        "website": "https://www.womensmuseumca.org/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on USS Recruit (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-29T10:31:31.997Z",
-        "checkedAt": "2026-12-26T10:31:22.929Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|12099811681",
-        "name": "CAVA",
-        "category": "restaurant",
-        "website": "https://www.cava.com/locations/one-paseo-ca",
-        "attempts": 2,
-        "status": "retry",
-        "probeLane": "low-value",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-09T10:31:32.213Z",
-        "checkedAt": "2026-12-26T10:31:31.997Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|14254045103",
-        "name": "Kiku Room",
-        "category": "bar",
-        "website": "https://www.kikuroomsd.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Kiku Room (event-likely)",
+          "detail": "fetch failed",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T10:31:34.037Z",
-        "checkedAt": "2026-12-26T10:31:32.213Z"
+        "nextCheckAt": "2026-12-27T12:58:10.091Z",
+        "checkedAt": "2026-12-26T12:58:09.925Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|14253699201",
-        "name": "F6ix",
-        "category": "bar",
-        "website": "https://f6ixsd.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on F6ix (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-29T10:31:34.877Z",
-        "checkedAt": "2026-12-26T10:31:34.037Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|way|565565166",
-        "name": "Colorado House",
-        "category": "museum",
-        "website": "https://www.parks.ca.gov/?page_id=28010",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Colorado House (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-29T10:31:35.802Z",
-        "checkedAt": "2026-12-26T10:31:34.877Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|14039830299",
-        "name": "The Pool House at Pendry San Diego",
-        "category": "bar",
-        "website": "https://www.pendry.com/san-diego/dining/pool-house/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on The Pool House at Pendry San Diego (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-29T10:31:36.559Z",
-        "checkedAt": "2026-12-26T10:31:35.802Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|9556571175",
-        "name": "Ali's Chicken & Waffles",
+        "key": "san-diego|osm|node|7345384056",
+        "name": "Fresco Pizzeria",
         "category": "restaurant",
-        "website": "https://www.alischickenandwaffles.com/",
+        "website": "https://frescosd.com/",
         "attempts": 4,
         "status": "cold",
         "probeLane": "cold-sample",
@@ -205,84 +102,198 @@
           "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-25T10:31:36.635Z",
-        "checkedAt": "2026-12-26T10:31:36.560Z"
+        "nextCheckAt": "2027-01-25T12:58:10.216Z",
+        "checkedAt": "2026-12-26T12:58:10.091Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|9793672436",
-        "name": "Visions Art Museum",
+        "key": "san-diego|osm|way|279542969",
+        "name": "James McCoy House",
         "category": "museum",
-        "website": "https://vmota.org/",
+        "website": "http://www.sandiegohistory.org/links/oldtown.htm",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Visions Art Museum (event-likely)",
-          "statusCode": null
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T10:31:46.170Z",
-        "checkedAt": "2026-12-26T10:31:36.635Z"
+        "nextCheckAt": "2026-12-29T12:58:10.245Z",
+        "checkedAt": "2026-12-26T12:58:09.927Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|9470175817",
-        "name": "The Balboa",
+        "key": "san-diego|osm|node|597059760",
+        "name": "Starbucks",
+        "category": "cafe",
+        "website": "https://www.starbucks.com/store-locator/store/1006619/broadway-ballantyne-380-broadway-101-el-cajon-ca-920215470-us",
+        "attempts": 1,
+        "status": "cold",
+        "probeLane": "cold-sample",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Starbucks (low-value)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-02-09T12:58:13.168Z",
+        "checkedAt": "2026-12-26T12:58:10.245Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|7110938323",
+        "name": "Stone Brewing Tap Room",
         "category": "bar",
-        "website": "https://www.thebalboabarandgrill.com/",
+        "website": "https://www.stonebrewing.com/visit/outposts/kettner",
         "attempts": 1,
-        "status": "retry",
+        "status": "qualified",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on The Balboa (event-likely)",
-          "statusCode": null
+          "kind": "tribe",
+          "eventCount": 1,
+          "url": "https://www.stonebrewing.com"
         },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-29T10:31:47.246Z",
-        "checkedAt": "2026-12-26T10:31:46.170Z"
+        "sourceId": "discovered-san-diego-f5879c3387b3",
+        "nextCheckAt": null,
+        "checkedAt": "2026-12-26T12:58:10.216Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|132579328",
-        "name": "Copley Symphony Hall",
-        "category": "theatre",
-        "website": "https://www.sandiegosymphony.org/plan-your-visit/jacobs-music-center/",
+        "key": "san-diego|osm|way|111267390",
+        "name": "La Casa de Machado y Stewart",
+        "category": "museum",
+        "website": "https://www.parks.ca.gov/?page_id=26884",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on Copley Symphony Hall (event-likely)",
+          "detail": "Checked 4 pages on La Casa de Machado y Stewart (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T10:31:48.280Z",
-        "checkedAt": "2026-12-26T10:31:24.382Z"
+        "nextCheckAt": "2026-12-29T12:58:14.537Z",
+        "checkedAt": "2026-12-26T12:58:13.246Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12067045169",
-        "name": "The Studio Door",
-        "category": "gallery",
-        "website": "https://thestudiodoor.com/",
+        "key": "san-diego|registry|place_san-diego-air-and-space-museum_e602cde92c",
+        "name": "San Diego Air & Space Museum",
+        "category": "museum",
+        "website": "https://www.sandiegoairandspace.org/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on The Studio Door (event-likely)",
+          "detail": "Checked 3 pages on San Diego Air & Space Museum (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2026-12-29T10:31:49.032Z",
-        "checkedAt": "2026-12-26T10:31:47.246Z"
+        "nextCheckAt": "2026-12-29T12:58:15.769Z",
+        "checkedAt": "2026-12-26T12:58:13.168Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|registry|place_san-diego-model-railroad-museum_a4cd187d74",
+        "name": "San Diego Model Railroad Museum",
+        "category": "museum",
+        "website": "https://www.sdmrm.org/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 3 pages on San Diego Model Railroad Museum (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-29T12:58:19.022Z",
+        "checkedAt": "2026-12-26T12:58:15.769Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|31808713",
+        "name": "Co-Merge",
+        "category": "events-venue",
+        "website": "https://www.co-merge.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-27T12:58:39.909Z",
+        "checkedAt": "2026-12-26T12:58:19.023Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|6970032907",
+        "name": "Liberty Public Market",
+        "category": "marketplace",
+        "website": "https://www.libertypublicmarketsd.com/",
+        "attempts": 1,
+        "status": "qualified",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "kind": "jsonld",
+          "eventCount": 79,
+          "url": "https://libertypublicmarketsd.com/happenings/"
+        },
+        "sourceId": "discovered-san-diego-20a5c69e197a",
+        "nextCheckAt": null,
+        "checkedAt": "2026-12-26T12:58:14.537Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|565567630",
+        "name": "Whaley House Museum",
+        "category": "museum",
+        "website": "https://www.whaleyhousesandiego.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 6 pages on Whaley House Museum (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-29T12:58:46.150Z",
+        "checkedAt": "2026-12-26T12:58:39.909Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|registry|place_the-lot_20359abadc",
+        "name": "THE LOT",
+        "category": "observed-venue",
+        "website": "https://libertystation.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "exploratory",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 7 pages on THE LOT (exploratory)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2026-12-29T12:58:50.271Z",
+        "checkedAt": "2026-12-26T12:58:41.280Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -294,9 +305,10 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 10,
+      "event-likely": 9,
+      "cold-sample": 1,
       "low-value": 1,
-      "cold-sample": 1
+      "exploratory": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -307,21 +319,19 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "hillcrest": 2,
-      "liberty-station": 2,
-      "bankers-hill": 1,
-      "carmel-valley": 1,
-      "uptown": 2,
-      "little-italy": 1,
-      "mission-hills": 1,
-      "east-village": 1,
-      "teralta": 1
+      "liberty-station": 3,
+      "mission-hills": 3,
+      "torrey-highlands": 1,
+      "little-italy": 2,
+      "el-cajon": 1,
+      "uptown": 2
     },
     "probeGroupCounts": {
-      "uptown-midcity": 6,
-      "central-west": 2,
-      "central-core": 3,
-      "north-central": 1
+      "central-west": 3,
+      "uptown-midcity": 5,
+      "north-central": 1,
+      "central-core": 2,
+      "east-county": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -331,7 +341,7 @@
         "zeroEventAreas": 101,
         "zeroEventRate": 0.537,
         "groupPassRateSpread": 0.182,
-        "groupGapSpread": 68,
+        "groupGapSpread": 68.5,
         "equityScore": 24,
         "groups": {
           "south-bay": {
@@ -406,10 +416,10 @@
             "passing": 0,
             "zeroEventAreas": 6,
             "passRate": 0,
-            "averageGapScore": 70.94444444444444,
-            "averageEvents": 36.611111111111114,
+            "averageGapScore": 70.83333333333333,
+            "averageEvents": 36.72222222222222,
             "averageVenues": 5.722222222222222,
-            "deficitScore": 83.16388888888888
+            "deficitScore": 83.12499999999999
           },
           "north-county-inland": {
             "group": "north-county-inland",
@@ -428,10 +438,10 @@
             "passing": 2,
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
-            "averageGapScore": 27.818181818181817,
-            "averageEvents": 113.0909090909091,
+            "averageGapScore": 27.272727272727273,
+            "averageEvents": 113,
             "averageVenues": 21.181818181818183,
-            "deficitScore": 54.736363636363635
+            "deficitScore": 54.54545454545455
           }
         }
       },
@@ -449,66 +459,66 @@
     },
     "probed": 12,
     "promoted": 1,
-    "failed": 11,
-    "finishedAt": "2026-12-26T10:31:49.034Z",
-    "durationMs": 26464,
+    "failed": 10,
+    "finishedAt": "2026-12-26T12:58:50.273Z",
+    "durationMs": 57161,
     "queueAfter": {
       "total": 2376,
       "withWebsite": 1396,
-      "due": 188,
-      "retry": 254,
-      "cold": 731,
-      "lowValue": 429,
-      "qualified": 29,
+      "due": 177,
+      "retry": 262,
+      "cold": 732,
+      "lowValue": 428,
+      "qualified": 31,
       "needsWebsite": 980,
       "lanes": {
         "exploratory": 759,
         "event-evidence": 257,
         "event-likely": 188,
-        "cold-sample": 731,
+        "cold-sample": 732,
         "food-evidence": 12,
-        "low-value": 429
+        "low-value": 428
       }
     },
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "fetch failed",
+        "lastStartedAt": "2026-12-26T12:57:53.379Z",
+        "lastFinishedAt": "2026-12-26T12:57:53.777Z",
+        "lastLatencyMs": 398,
+        "cooldownUntil": 1798289903777,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass.private.coffee/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-26T12:57:53.777Z",
+        "lastFinishedAt": "2026-12-26T12:57:54.752Z",
+        "lastLatencyMs": 975,
+        "cooldownUntil": 1798289904752,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-26T12:57:54.752Z",
+        "lastFinishedAt": "2026-12-26T12:58:09.752Z",
+        "lastLatencyMs": 15000,
+        "cooldownUntil": 1798289919752,
+        "consecutiveFailures": 1
       }
     ]
   },
@@ -516,25 +526,25 @@
     "san-diego": {
       "candidateCount": 2258,
       "withWebsiteCount": 1396,
-      "qualifiedCount": 29,
+      "qualifiedCount": 31,
       "needsWebsiteCount": 862,
-      "dueCount": 188,
-      "coldCount": 731,
-      "lowValueCount": 429,
+      "dueCount": 177,
+      "coldCount": 732,
+      "lowValueCount": 428,
       "laneCounts": {
-        "cold-sample": 731,
+        "cold-sample": 732,
         "event-evidence": 218,
         "event-likely": 188,
         "exploratory": 680,
         "food-evidence": 12,
-        "low-value": 429
+        "low-value": 428
       },
       "statusCounts": {
-        "qualified": 29,
-        "retry": 254,
-        "candidate": 382,
+        "qualified": 31,
+        "retry": 262,
+        "candidate": 371,
         "needs-website": 862,
-        "cold": 731
+        "cold": 732
       },
       "categoryCounts": {
         "nightclub": 11,
@@ -560,7 +570,7 @@
         "restaurant": 853,
         "cafe": 319
       },
-      "discoveredSourceCount": 26,
+      "discoveredSourceCount": 27,
       "discoveryCells": {
         "version": 4,
         "total": 239,
@@ -574,10 +584,10 @@
       },
       "coverageAreaSweeps": {
         "version": 2,
-        "tracked": 19,
+        "tracked": 20,
         "completed": 13,
-        "failed": 6,
-        "sweptThisRun": 0
+        "failed": 7,
+        "sweptThisRun": 1
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
