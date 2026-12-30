@@ -1,30 +1,64 @@
 {
-  "generatedAt": "2026-12-29T23:25:21.393Z",
+  "generatedAt": "2026-12-30T00:37:27.088Z",
   "run": {
-    "startedAt": "2026-12-29T23:24:40.440Z",
+    "startedAt": "2026-12-30T00:36:33.503Z",
     "queueBefore": {
       "total": 3211,
       "withWebsite": 2255,
-      "due": 781,
-      "retry": 537,
-      "cold": 752,
-      "lowValue": 408,
+      "due": 770,
+      "retry": 543,
+      "cold": 753,
+      "lowValue": 407,
       "qualified": 61,
       "needsWebsite": 956,
       "lanes": {
         "event-likely": 1031,
         "event-evidence": 255,
         "exploratory": 753,
-        "cold-sample": 752,
+        "cold-sample": 753,
         "food-evidence": 12,
-        "low-value": 408
+        "low-value": 407
       }
     },
     "seededFromRegistry": 0,
-    "seededFromRegionalSweep": 0,
+    "seededFromRegionalSweep": 37,
     "seededFromAreaSweep": 0,
-    "sweptRegionId": null,
-    "focusAreas": [],
+    "sweptRegionId": "san-diego",
+    "focusAreas": [
+      {
+        "regionId": "san-diego",
+        "id": "national-city",
+        "name": "National City",
+        "group": "south-bay",
+        "gapScore": 100,
+        "equityPriority": 203.14,
+        "status": "ok",
+        "candidateCount": 23,
+        "newCount": 0
+      },
+      {
+        "regionId": "san-diego",
+        "id": "poway",
+        "name": "Poway",
+        "group": "north-inland",
+        "gapScore": 100,
+        "equityPriority": 202.96,
+        "status": "ok",
+        "candidateCount": 9,
+        "newCount": 0
+      },
+      {
+        "regionId": "san-diego",
+        "id": "lakeside",
+        "name": "Lakeside",
+        "group": "east-county",
+        "gapScore": 100,
+        "equityPriority": 202.01,
+        "status": "ok",
+        "candidateCount": 5,
+        "newCount": 0
+      }
+    ],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -54,235 +88,235 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": false,
+    "overpassRun": true,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|528172919",
-        "name": "Junipero Serra Museum",
-        "category": "museum",
-        "website": "https://sandiegohistory.org/serramuseum/",
-        "attempts": 2,
+        "key": "san-diego|registry|place_coaster-saloon_a70d379d21",
+        "name": "Coaster Saloon",
+        "category": "bar",
+        "website": "https://www.thecoastersaloon.com/",
+        "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-12T23:24:41.092Z",
-        "checkedAt": "2026-12-29T23:24:40.776Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|14057009420",
-        "name": "Ohana Nutrition",
-        "category": "cafe",
-        "website": "https://joe.coffee/locations/ca/la-mesa/ohana-nutrition-smoothies-and-teas-la-mesa-32c3a76d-4652-4ea6-823d-bd558c0b843e",
-        "attempts": 2,
-        "status": "cold",
-        "probeLane": "cold-sample",
-        "revalidationSourceId": null,
-        "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Ohana Nutrition (cold-sample)",
+          "detail": "Checked 4 pages on Coaster Saloon (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-29T23:24:42.680Z",
-        "checkedAt": "2026-12-29T23:24:41.092Z"
+        "nextCheckAt": "2027-01-02T00:36:55.701Z",
+        "checkedAt": "2026-12-30T00:36:51.315Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|833617469",
-        "name": "Senior Community Center",
+        "key": "san-diego|osm|node|358846483",
+        "name": "South Bay Recreation Center",
         "category": "community-centre",
-        "website": "https://www.imperialbeachca.gov/568/Community-Centers",
+        "website": "https://www.sandiego.gov/park-and-recreation/centers/recctr/southbay",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Senior Community Center (event-likely)",
+          "detail": "Checked 5 pages on South Bay Recreation Center (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-01T23:24:44.001Z",
-        "checkedAt": "2026-12-29T23:24:40.737Z"
-      },
-      {
-        "regionId": "chicago",
-        "key": "chicago|osm|node|6321570014",
-        "name": "Marz Community Brewing",
-        "category": "pub",
-        "website": "http://marz.beer/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on Marz Community Brewing (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-01T23:24:45.904Z",
-        "checkedAt": "2026-12-29T23:24:44.001Z"
+        "nextCheckAt": "2027-01-02T00:36:58.009Z",
+        "checkedAt": "2026-12-30T00:36:51.313Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|12967158886",
-        "name": "Max's restaurant",
-        "category": "restaurant",
-        "website": "https://www.maxsrestaurantna.com/",
-        "attempts": 3,
+        "key": "san-diego|osm|way|111267390",
+        "name": "La Casa de Machado y Stewart",
+        "category": "museum",
+        "website": "https://www.parks.ca.gov/?page_id=26884",
+        "attempts": 2,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 4 pages on La Casa de Machado y Stewart (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-06T00:37:01.706Z",
+        "checkedAt": "2026-12-30T00:36:58.009Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|365317905",
+        "name": "Turquoise Cafe Bar Europa",
+        "category": "bar",
+        "website": "https://www.cafebareuropa.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 3 pages on Turquoise Cafe Bar Europa (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-02T00:37:02.297Z",
+        "checkedAt": "2026-12-30T00:36:55.702Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|12052321980",
+        "name": "Sunright Tea Studio",
+        "category": "cafe",
+        "website": "https://www.snrtea.com/",
+        "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
+          "reason": "no-supported-calendar",
+          "detail": "Checked 1 page on Sunright Tea Studio (cold-sample)",
+          "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-28T23:24:46.032Z",
-        "checkedAt": "2026-12-29T23:24:45.905Z"
+        "nextCheckAt": "2027-03-30T00:37:04.469Z",
+        "checkedAt": "2026-12-30T00:37:01.706Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|760635449",
-        "name": "AMC Chula Vista 10",
-        "category": "cinema",
-        "website": "https://www.amctheatres.com/movie-theatres/san-diego/amc-chula-vista-10",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "HTTP 403",
-          "statusCode": 403
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-01T23:24:46.359Z",
-        "checkedAt": "2026-12-29T23:24:46.032Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|registry|place_san-diego-model-railroad-museum_a4cd187d74",
-        "name": "San Diego Model Railroad Museum",
-        "category": "museum",
-        "website": "https://www.sdmrm.org/",
-        "attempts": 2,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on San Diego Model Railroad Museum (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-05T23:24:48.794Z",
-        "checkedAt": "2026-12-29T23:24:46.359Z"
-      },
-      {
-        "regionId": "chicago",
-        "key": "chicago|osm|node|6322586993",
-        "name": "Mesler Kitchen | Bar | Lounge",
-        "category": "bar",
-        "website": "https://sophyhotel.com/mesler-kitchen",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Mesler Kitchen | Bar | Lounge (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-01T23:24:50.293Z",
-        "checkedAt": "2026-12-29T23:24:48.794Z"
-      },
-      {
-        "regionId": "chicago",
-        "key": "chicago|osm|node|5792384427",
-        "name": "Motor Row Brewing",
-        "category": "bar",
-        "website": "https://www.motorrowbrewing.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "website-fetch-failed",
-          "detail": "fetch failed",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2026-12-30T23:24:50.493Z",
-        "checkedAt": "2026-12-29T23:24:50.293Z"
-      },
-      {
-        "regionId": "chicago",
-        "key": "chicago|osm|node|14407049694",
-        "name": "Night Heron",
-        "category": "bar",
-        "website": "https://thenightheron.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Night Heron (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-01T23:24:51.701Z",
-        "checkedAt": "2026-12-29T23:24:50.493Z"
-      },
-      {
-        "regionId": "chicago",
-        "key": "chicago|osm|node|6326147995",
-        "name": "No.18 Karaoke",
-        "category": "bar",
-        "website": "https://www.no18karaoke.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on No.18 Karaoke (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-01T23:24:53.023Z",
-        "checkedAt": "2026-12-29T23:24:51.701Z"
-      },
-      {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|node|6832952613",
-        "name": "MCRD Library",
+        "key": "san-diego|osm|node|368171007",
+        "name": "Civic Center Branch Library",
         "category": "library",
-        "website": "http://www.mccsmcrd.com/mcrd-library/",
+        "website": "https://www.chulavistaca.gov/departments/library",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-02T00:37:05.015Z",
+        "checkedAt": "2026-12-30T00:37:04.470Z"
+      },
+      {
+        "regionId": "chicago",
+        "key": "chicago|osm|node|8863604195",
+        "name": "Reggies On The Beach",
+        "category": "pub",
+        "website": "https://www.facebook.com/reggiesonthebeach/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 3 pages on Reggies On The Beach (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-02T00:37:08.484Z",
+        "checkedAt": "2026-12-30T00:37:02.297Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|registry|place_timken-museum-of-art_5a594a2f4d",
+        "name": "Timken Museum of Art",
+        "category": "museum",
+        "website": "https://www.timkenmuseum.org/",
         "attempts": 2,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on MCRD Library (event-likely)",
+          "detail": "Checked 6 pages on Timken Museum of Art (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-05T23:25:21.307Z",
-        "checkedAt": "2026-12-29T23:24:42.680Z"
+        "nextCheckAt": "2027-01-06T00:37:10.484Z",
+        "checkedAt": "2026-12-30T00:37:08.484Z"
+      },
+      {
+        "regionId": "chicago",
+        "key": "chicago|osm|node|6301077864",
+        "name": "Renaissance Bronzeville",
+        "category": "bar",
+        "website": "http://www.renaissancebronzeville.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 4 pages on Renaissance Bronzeville (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-02T00:37:11.745Z",
+        "checkedAt": "2026-12-30T00:37:10.484Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|registry|place_mavericks-beach-club_a5060bcbd5",
+        "name": "Mavericks Beach Club",
+        "category": "bar",
+        "website": "https://www.maverickssd.com/",
+        "attempts": 1,
+        "status": "qualified",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "kind": "calendar-links",
+          "eventCount": 30,
+          "url": "https://maverickssd.com/"
+        },
+        "sourceId": "discovered-san-diego-41c2686f528f",
+        "nextCheckAt": null,
+        "checkedAt": "2026-12-30T00:37:05.015Z"
+      },
+      {
+        "regionId": "chicago",
+        "key": "chicago|osm|node|6297526820",
+        "name": "Sakura Karaoke Bar",
+        "category": "bar",
+        "website": "https://www.sakurakaraokebar.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 3 pages on Sakura Karaoke Bar (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-02T00:37:20.305Z",
+        "checkedAt": "2026-12-30T00:37:19.052Z"
+      },
+      {
+        "regionId": "san-diego",
+        "key": "san-diego|osm|node|2797162633",
+        "name": "Flippers, Facts, and Fun",
+        "category": "theatre",
+        "website": "https://seaworldparks.com/en/seaworld-sandiego/attractions/shows/sea-lions-live/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "no-supported-calendar",
+          "detail": "Checked 4 pages on Flippers, Facts, and Fun (event-likely)",
+          "statusCode": null
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-02T00:37:27.018Z",
+        "checkedAt": "2026-12-30T00:37:11.745Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -294,9 +328,8 @@
     "sourceReplaced": 0,
     "coldMigrated": 0,
     "probeLaneCounts": {
-      "event-likely": 10,
-      "cold-sample": 1,
-      "low-value": 1
+      "event-likely": 11,
+      "cold-sample": 1
     },
     "probeLaneTargets": {
       "event-likely": 27,
@@ -308,25 +341,25 @@
     },
     "probeAreaCounts": {
       "imperial-beach": 1,
+      "mission-beach": 1,
+      "bird-rock": 1,
       "mission-hills": 1,
-      "lemon-grove": 1,
-      "liberty-station": 1,
-      "unmapped:chicago|osm|node|6321570014": 1,
-      "mira-mesa": 1,
+      "rancho-penasquitos": 1,
+      "unmapped:chicago|osm|node|8863604195": 1,
       "downtown-chula-vista": 1,
+      "pacific-beach": 1,
       "uptown": 1,
-      "unmapped:chicago|osm|node|6322586993": 1,
-      "unmapped:chicago|osm|node|5792384427": 1,
-      "unmapped:chicago|osm|node|14407049694": 1,
-      "unmapped:chicago|osm|node|6326147995": 1
+      "unmapped:chicago|osm|node|6301077864": 1,
+      "mission-bay": 1,
+      "unmapped:chicago|osm|node|6297526820": 1
     },
     "probeGroupCounts": {
       "south-bay": 2,
+      "central-west": 3,
+      "north-central": 1,
       "uptown-midcity": 2,
-      "east-county": 1,
-      "central-west": 1,
-      "unmapped": 5,
-      "north-central": 1
+      "north-inland": 1,
+      "unmapped": 3
     },
     "coverageEquity": {
       "san-diego": {
@@ -356,10 +389,10 @@
             "passing": 0,
             "zeroEventAreas": 4,
             "passRate": 0,
-            "averageGapScore": 66.42105263157895,
-            "averageEvents": 26.473684210526315,
-            "averageVenues": 6.052631578947368,
-            "deficitScore": 80.35263157894737
+            "averageGapScore": 66.47368421052632,
+            "averageEvents": 26.263157894736842,
+            "averageVenues": 5.947368421052632,
+            "deficitScore": 80.37105263157895
           },
           "east-county": {
             "group": "east-county",
@@ -378,10 +411,10 @@
             "passing": 0,
             "zeroEventAreas": 8,
             "passRate": 0,
-            "averageGapScore": 78.73076923076923,
-            "averageEvents": 6.6923076923076925,
-            "averageVenues": 1.3461538461538463,
-            "deficitScore": 85.63269230769231
+            "averageGapScore": 78.65384615384616,
+            "averageEvents": 6.730769230769231,
+            "averageVenues": 1.3846153846153846,
+            "deficitScore": 85.60576923076924
           },
           "north-inland": {
             "group": "north-inland",
@@ -400,10 +433,10 @@
             "passing": 0,
             "zeroEventAreas": 3,
             "passRate": 0,
-            "averageGapScore": 74.58333333333333,
-            "averageEvents": 12.25,
+            "averageGapScore": 74.08333333333333,
+            "averageEvents": 12.333333333333334,
             "averageVenues": 2.9166666666666665,
-            "deficitScore": 83.60416666666666
+            "deficitScore": 83.42916666666666
           },
           "uptown-midcity": {
             "group": "uptown-midcity",
@@ -423,7 +456,7 @@
             "zeroEventAreas": 16,
             "passRate": 0,
             "averageGapScore": 92.13636363636364,
-            "averageEvents": 3.3181818181818183,
+            "averageEvents": 3.409090909090909,
             "averageVenues": 0.7727272727272727,
             "deficitScore": 94.52045454545456
           },
@@ -434,7 +467,7 @@
             "zeroEventAreas": 0,
             "passRate": 0.18181818181818182,
             "averageGapScore": 27.454545454545453,
-            "averageEvents": 106.45454545454545,
+            "averageEvents": 106.9090909090909,
             "averageVenues": 20.363636363636363,
             "deficitScore": 54.60909090909091
           }
@@ -453,23 +486,32 @@
       }
     },
     "probed": 12,
-    "promoted": 0,
-    "failed": 12,
-    "finishedAt": "2026-12-29T23:25:21.325Z",
-    "durationMs": 40885,
+    "promoted": 1,
+    "failed": 11,
+    "discoveryCells": [
+      {
+        "id": "core:1:-1",
+        "phase": "core",
+        "status": "ok",
+        "candidateCount": 78,
+        "newCount": 37
+      }
+    ],
+    "finishedAt": "2026-12-30T00:37:27.020Z",
+    "durationMs": 53517,
     "queueAfter": {
-      "total": 3211,
-      "withWebsite": 2255,
-      "due": 770,
-      "retry": 543,
+      "total": 3248,
+      "withWebsite": 2296,
+      "due": 799,
+      "retry": 551,
       "cold": 753,
       "lowValue": 407,
-      "qualified": 61,
-      "needsWebsite": 956,
+      "qualified": 62,
+      "needsWebsite": 952,
       "lanes": {
-        "event-likely": 1031,
-        "event-evidence": 255,
-        "exploratory": 753,
+        "event-likely": 1075,
+        "event-evidence": 251,
+        "exploratory": 750,
         "cold-sample": 753,
         "food-evidence": 12,
         "low-value": 407
@@ -478,94 +520,95 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 0,
-        "successes": 0,
+        "attempts": 4,
+        "successes": 4,
         "failures": 0,
-        "lastStatus": null,
+        "lastStatus": "ok",
         "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
+        "lastStartedAt": "2026-12-30T00:36:50.813Z",
+        "lastFinishedAt": "2026-12-30T00:36:50.963Z",
+        "lastLatencyMs": 150,
         "cooldownUntil": 0,
         "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "https://overpass.private.coffee/api/interpreter returned 504",
+        "lastStartedAt": "2026-12-30T00:36:34.202Z",
+        "lastFinishedAt": "2026-12-30T00:36:35.241Z",
+        "lastLatencyMs": 1039,
+        "cooldownUntil": 1798591025241,
+        "consecutiveFailures": 1
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 0,
+        "attempts": 1,
         "successes": 0,
-        "failures": 0,
-        "lastStatus": null,
-        "lastError": null,
-        "lastStartedAt": null,
-        "lastFinishedAt": null,
-        "lastLatencyMs": null,
-        "cooldownUntil": 0,
-        "consecutiveFailures": 0
+        "failures": 1,
+        "lastStatus": "failed",
+        "lastError": "The operation was aborted due to timeout",
+        "lastStartedAt": "2026-12-30T00:36:35.241Z",
+        "lastFinishedAt": "2026-12-30T00:36:50.242Z",
+        "lastLatencyMs": 15001,
+        "cooldownUntil": 1798591040242,
+        "consecutiveFailures": 1
       }
     ]
   },
   "regions": {
     "san-diego": {
-      "candidateCount": 2331,
-      "withWebsiteCount": 1480,
-      "qualifiedCount": 47,
-      "needsWebsiteCount": 851,
-      "dueCount": 174,
+      "candidateCount": 2368,
+      "withWebsiteCount": 1521,
+      "qualifiedCount": 48,
+      "needsWebsiteCount": 847,
+      "dueCount": 206,
       "coldCount": 753,
       "lowValueCount": 407,
       "laneCounts": {
         "cold-sample": 753,
-        "event-evidence": 216,
-        "event-likely": 267,
-        "exploratory": 676,
+        "event-evidence": 212,
+        "event-likely": 311,
+        "exploratory": 673,
         "food-evidence": 12,
         "low-value": 407
       },
       "statusCounts": {
-        "qualified": 47,
-        "retry": 341,
-        "candidate": 339,
-        "needs-website": 851,
+        "qualified": 48,
+        "retry": 346,
+        "candidate": 374,
+        "needs-website": 847,
         "cold": 753
       },
       "categoryCounts": {
         "nightclub": 11,
-        "observed-venue": 892,
-        "brewery": 10,
-        "bar": 70,
-        "theatre": 14,
-        "arts-centre": 5,
-        "pub": 16,
-        "events-venue": 8,
+        "observed-venue": 883,
+        "brewery": 11,
+        "bar": 76,
+        "theatre": 17,
+        "arts-centre": 6,
+        "pub": 18,
+        "events-venue": 9,
         "conference-centre": 2,
-        "cinema": 13,
-        "community-centre": 15,
+        "cinema": 14,
+        "community-centre": 16,
         "marketplace": 6,
+        "theme_park": 2,
         "stadium": 2,
         "museum": 36,
         "gallery": 8,
-        "attraction": 4,
-        "sports-centre": 13,
+        "attraction": 31,
+        "sports-centre": 14,
         "bowling-alley": 2,
         "zoo": 1,
         "library": 31,
         "restaurant": 853,
         "cafe": 319
       },
-      "discoveredSourceCount": 36,
+      "discoveredSourceCount": 37,
       "discoveryCells": {
         "version": 4,
         "total": 239,
@@ -573,16 +616,16 @@
         "high": 89,
         "dining": 25,
         "outer": 76,
-        "completed": 7,
+        "completed": 8,
         "failed": 0,
-        "remaining": 232
+        "remaining": 231
       },
       "coverageAreaSweeps": {
         "version": 2,
         "tracked": 23,
         "completed": 18,
         "failed": 5,
-        "sweptThisRun": 0
+        "sweptThisRun": 3
       },
       "adaptiveDiscovery": {
         "mode": "bootstrap",
@@ -603,7 +646,7 @@
       "withWebsiteCount": 775,
       "qualifiedCount": 14,
       "needsWebsiteCount": 105,
-      "dueCount": 596,
+      "dueCount": 593,
       "coldCount": 0,
       "lowValueCount": 0,
       "laneCounts": {
@@ -613,8 +656,8 @@
       },
       "statusCounts": {
         "qualified": 14,
-        "candidate": 559,
-        "retry": 202,
+        "candidate": 556,
+        "retry": 205,
         "needs-website": 105
       },
       "categoryCounts": {
