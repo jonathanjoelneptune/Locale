@@ -1,64 +1,30 @@
 {
-  "generatedAt": "2026-12-31T15:41:41.956Z",
+  "generatedAt": "2026-12-31T15:42:28.891Z",
   "lastRun": {
-    "startedAt": "2026-12-31T15:37:42.755Z",
+    "startedAt": "2026-12-31T15:41:48.210Z",
     "queueBefore": {
       "total": 3345,
       "withWebsite": 2394,
-      "due": 891,
-      "retry": 638,
-      "cold": 760,
-      "lowValue": 400,
-      "qualified": 65,
+      "due": 880,
+      "retry": 646,
+      "cold": 761,
+      "lowValue": 399,
+      "qualified": 66,
       "needsWebsite": 951,
       "lanes": {
-        "event-likely": 1165,
-        "event-evidence": 257,
-        "exploratory": 751,
-        "cold-sample": 760,
+        "event-likely": 1170,
+        "event-evidence": 254,
+        "exploratory": 749,
+        "cold-sample": 761,
         "food-evidence": 12,
-        "low-value": 400
+        "low-value": 399
       }
     },
     "seededFromRegistry": 0,
     "seededFromRegionalSweep": 0,
     "seededFromAreaSweep": 0,
-    "sweptRegionId": "chicago",
-    "focusAreas": [
-      {
-        "regionId": "san-diego",
-        "id": "coronado",
-        "name": "Coronado",
-        "group": "south-bay",
-        "gapScore": 100,
-        "equityPriority": 203.62,
-        "status": "ok",
-        "candidateCount": 62,
-        "newCount": 0
-      },
-      {
-        "regionId": "san-diego",
-        "id": "rancho-bernardo",
-        "name": "Rancho Bernardo",
-        "group": "north-inland",
-        "gapScore": 100,
-        "equityPriority": 202.72,
-        "status": "ok",
-        "candidateCount": 5,
-        "newCount": 0
-      },
-      {
-        "regionId": "san-diego",
-        "id": "lemon-grove",
-        "name": "Lemon Grove",
-        "group": "east-county",
-        "gapScore": 100,
-        "equityPriority": 201.03,
-        "status": "ok",
-        "candidateCount": 12,
-        "newCount": 0
-      }
-    ],
+    "sweptRegionId": null,
+    "focusAreas": [],
     "discoveryMode": "bootstrap",
     "discoveryBudget": {
       "probeLimit": 12,
@@ -88,55 +54,93 @@
         "mediumGapCount": 0
       }
     },
-    "overpassRun": true,
+    "overpassRun": false,
     "probeResults": [
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|way|1370790016",
-        "name": "Starbucks",
+        "key": "san-diego|osm|way|995061659",
+        "name": "Cafe Bella",
         "category": "cafe",
-        "website": "https://www.starbucks.com/store-locator/store/9791-248908/massachusetts-broadway-3520-massachusetts-ave-lemon-grove-ca-919452244-us",
+        "website": "https://cafebellaob.com/",
         "attempts": 2,
         "status": "cold",
         "probeLane": "cold-sample",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 1 page on Starbucks (cold-sample)",
+          "detail": "Checked 1 page on Cafe Bella (cold-sample)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-03-31T15:38:16.780Z",
-        "checkedAt": "2026-12-31T15:38:14.844Z"
+        "nextCheckAt": "2027-03-31T15:41:53.670Z",
+        "checkedAt": "2026-12-31T15:41:48.545Z"
       },
       {
-        "regionId": "san-diego",
-        "key": "san-diego|osm|way|287774469",
-        "name": "Rescue Jr.",
-        "category": "attraction",
-        "website": "https://seaworldparks.com/en/seaworld-sandiego/attractions/exhibits/sesame-street-bay-of-play/",
+        "regionId": "chicago",
+        "key": "chicago|osm|node|6291153865",
+        "name": "Four Shadows",
+        "category": "bar",
+        "website": "https://fourshadows.net/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Rescue Jr. (event-likely)",
+          "detail": "Checked 4 pages on Four Shadows (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-03T15:38:30.918Z",
-        "checkedAt": "2026-12-31T15:38:14.845Z"
+        "nextCheckAt": "2027-01-03T15:41:56.442Z",
+        "checkedAt": "2026-12-31T15:41:53.671Z"
       },
       {
         "regionId": "san-diego",
-        "key": "san-diego|osm|node|5726167188",
-        "name": "Lokul Jamul Tap and Grill",
+        "key": "san-diego|osm|node|13971623076",
+        "name": "CAVA",
         "category": "restaurant",
-        "website": "https://www.brodysburgers.com/",
-        "attempts": 3,
-        "status": "cold",
-        "probeLane": "cold-sample",
+        "website": "https://cava.com/locations/la-jolla-ca",
+        "attempts": 2,
+        "status": "retry",
+        "probeLane": "low-value",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 403",
+          "statusCode": 403
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-14T15:41:56.703Z",
+        "checkedAt": "2026-12-31T15:41:56.442Z"
+      },
+      {
+        "regionId": "chicago",
+        "key": "chicago|osm|node|4525512613",
+        "name": "Frank’s Bar",
+        "category": "bar",
+        "website": "http://www.franksbarchicago.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
+        "revalidationSourceId": null,
+        "result": {
+          "reason": "website-fetch-failed",
+          "detail": "HTTP 523",
+          "statusCode": 523
+        },
+        "sourceId": null,
+        "nextCheckAt": "2027-01-01T15:41:58.725Z",
+        "checkedAt": "2026-12-31T15:41:56.703Z"
+      },
+      {
+        "regionId": "chicago",
+        "key": "chicago|osm|node|5443170934",
+        "name": "Fremont",
+        "category": "bar",
+        "website": "https://fremontchicago.com/",
+        "attempts": 1,
+        "status": "retry",
+        "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "website-fetch-failed",
@@ -144,34 +148,34 @@
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-30T15:38:31.082Z",
-        "checkedAt": "2026-12-31T15:38:30.918Z"
+        "nextCheckAt": "2027-01-01T15:42:01.041Z",
+        "checkedAt": "2026-12-31T15:41:58.725Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|node|6285850463",
-        "name": "Eight Bar and Patio",
+        "key": "chicago|osm|way|210321426",
+        "name": "Galway Arms",
         "category": "bar",
-        "website": "https://www.eightbarchicago.com/",
+        "website": "https://www.galwayarms.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Eight Bar and Patio (event-likely)",
+          "detail": "Checked 3 pages on Galway Arms (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-03T15:39:03.583Z",
-        "checkedAt": "2026-12-31T15:38:16.781Z"
+        "nextCheckAt": "2027-01-03T15:42:03.972Z",
+        "checkedAt": "2026-12-31T15:42:01.041Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|node|6287095694",
-        "name": "F. O’Mahony’s",
+        "key": "chicago|osm|node|6291738082",
+        "name": "Galway Bay",
         "category": "bar",
-        "website": "http://fomahonys.com/",
+        "website": "http://www.galwaybaypub.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
@@ -182,34 +186,34 @@
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-01T15:39:24.385Z",
-        "checkedAt": "2026-12-31T15:39:03.583Z"
+        "nextCheckAt": "2027-01-01T15:42:04.057Z",
+        "checkedAt": "2026-12-31T15:42:03.972Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|node|13944021327",
-        "name": "F1 Arcade Chicago",
+        "key": "chicago|osm|node|1557244581",
+        "name": "Gannon’s Pub",
         "category": "bar",
-        "website": "https://f1arcade.com/us/chicago",
+        "website": "https://www.gannonspub.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on F1 Arcade Chicago (event-likely)",
+          "detail": "Checked 4 pages on Gannon’s Pub (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-03T15:39:50.685Z",
-        "checkedAt": "2026-12-31T15:39:24.385Z"
+        "nextCheckAt": "2027-01-03T15:42:05.346Z",
+        "checkedAt": "2026-12-31T15:42:04.057Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|way|210680434",
-        "name": "Fado Irish Pub",
+        "key": "chicago|osm|node|2399641190",
+        "name": "Gaslight",
         "category": "bar",
-        "website": "https://www.fadoirishpub.com/chicago",
+        "website": "https://gaslightbar.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
@@ -220,103 +224,65 @@
           "statusCode": 403
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-03T15:39:50.949Z",
-        "checkedAt": "2026-12-31T15:39:50.685Z"
+        "nextCheckAt": "2027-01-03T15:42:05.588Z",
+        "checkedAt": "2026-12-31T15:42:05.346Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|node|2458242043",
-        "name": "Fat Cat",
+        "key": "chicago|osm|node|6291781728",
+        "name": "George Street Pub",
         "category": "bar",
-        "website": "https://www.fatcatbar.com/",
+        "website": "https://www.gspchicago.com/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 3 pages on Fat Cat (event-likely)",
+          "detail": "Checked 4 pages on George Street Pub (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-03T15:39:51.595Z",
-        "checkedAt": "2026-12-31T15:39:50.949Z"
+        "nextCheckAt": "2027-01-03T15:42:07.251Z",
+        "checkedAt": "2026-12-31T15:42:05.588Z"
       },
       {
         "regionId": "chicago",
-        "key": "chicago|osm|node|13725904602",
-        "name": "Fathom",
+        "key": "chicago|osm|node|6292012650",
+        "name": "Goldie’s Pub",
         "category": "bar",
-        "website": "https://www.fathomchicago.com/",
+        "website": "http://www.goldiespub.com/",
         "attempts": 1,
-        "status": "qualified",
+        "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
-          "kind": "ics",
-          "eventCount": 1,
-          "url": "https://www.fathomchicago.com/events/wednesday-night-trivia-nights-at-fathom-y8kt3-hdk84-4csxd-cb2kd?format=ical"
+          "reason": "website-fetch-failed",
+          "detail": "fetch failed",
+          "statusCode": null
         },
-        "sourceId": "discovered-chicago-95a64749d3f3",
-        "nextCheckAt": null,
-        "checkedAt": "2026-12-31T15:39:51.595Z"
+        "sourceId": null,
+        "nextCheckAt": "2027-01-01T15:42:07.329Z",
+        "checkedAt": "2026-12-31T15:42:07.251Z"
       },
       {
-        "regionId": "chicago",
-        "key": "chicago|osm|node|6289950585",
-        "name": "Figo Wine Bar",
-        "category": "bar",
-        "website": "https://figowinebar.com/",
+        "regionId": "san-diego",
+        "key": "san-diego|osm|way|275069243",
+        "name": "Rescue Rafter",
+        "category": "attraction",
+        "website": "https://seaworld.com/san-diego/rides/rescue-rafter/",
         "attempts": 1,
         "status": "retry",
         "probeLane": "event-likely",
         "revalidationSourceId": null,
         "result": {
           "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Figo Wine Bar (event-likely)",
+          "detail": "Checked 7 pages on Rescue Rafter (event-likely)",
           "statusCode": null
         },
         "sourceId": null,
-        "nextCheckAt": "2027-01-03T15:39:54.236Z",
-        "checkedAt": "2026-12-31T15:39:52.995Z"
-      },
-      {
-        "regionId": "chicago",
-        "key": "chicago|osm|node|2600420844",
-        "name": "Four Moon Tavern",
-        "category": "bar",
-        "website": "https://www.fourmoontavern.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 4 pages on Four Moon Tavern (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-03T15:39:56.024Z",
-        "checkedAt": "2026-12-31T15:39:54.236Z"
-      },
-      {
-        "regionId": "chicago",
-        "key": "chicago|osm|node|6286532079",
-        "name": "Elixir Lounge",
-        "category": "bar",
-        "website": "https://www.elixirchicago.com/",
-        "attempts": 1,
-        "status": "retry",
-        "probeLane": "event-likely",
-        "revalidationSourceId": null,
-        "result": {
-          "reason": "no-supported-calendar",
-          "detail": "Checked 7 pages on Elixir Lounge (event-likely)",
-          "statusCode": null
-        },
-        "sourceId": null,
-        "nextCheckAt": "2027-01-03T15:41:29.379Z",
-        "checkedAt": "2026-12-31T15:38:31.082Z"
+        "nextCheckAt": "2027-01-03T15:42:13.827Z",
+        "checkedAt": "2026-12-31T15:41:48.626Z"
       }
     ],
     "sourceDuplicatesAliased": 0,
@@ -341,23 +307,24 @@
       "cold-sample": 1
     },
     "probeAreaCounts": {
-      "lemon-grove": 1,
+      "bostonia": 1,
       "midway": 1,
-      "unmapped:chicago|osm|node|6285850463": 1,
-      "jamul": 1,
-      "unmapped:chicago|osm|node|6286532079": 1,
-      "unmapped:chicago|osm|node|6287095694": 1,
-      "unmapped:chicago|osm|node|13944021327": 1,
-      "unmapped:chicago|osm|way|210680434": 1,
-      "unmapped:chicago|osm|node|2458242043": 1,
-      "unmapped:chicago|osm|node|13725904602": 1,
-      "unmapped:chicago|osm|node|6289950585": 1,
-      "unmapped:chicago|osm|node|2600420844": 1
+      "unmapped:chicago|osm|node|6291153865": 1,
+      "university-city-utc": 1,
+      "unmapped:chicago|osm|node|4525512613": 1,
+      "unmapped:chicago|osm|node|5443170934": 1,
+      "unmapped:chicago|osm|way|210321426": 1,
+      "unmapped:chicago|osm|node|6291738082": 1,
+      "unmapped:chicago|osm|node|1557244581": 1,
+      "unmapped:chicago|osm|node|2399641190": 1,
+      "unmapped:chicago|osm|node|6291781728": 1,
+      "unmapped:chicago|osm|node|6292012650": 1
     },
     "probeGroupCounts": {
-      "east-county": 2,
+      "east-county": 1,
       "central-west": 1,
-      "unmapped": 9
+      "unmapped": 9,
+      "north-central": 1
     },
     "coverageEquity": {
       "san-diego": {
@@ -484,32 +451,23 @@
       }
     },
     "probed": 12,
-    "promoted": 1,
-    "failed": 11,
-    "discoveryCells": [
-      {
-        "id": "core:1:1",
-        "phase": "core",
-        "status": "ok",
-        "candidateCount": 18,
-        "newCount": 0
-      }
-    ],
-    "finishedAt": "2026-12-31T15:41:29.404Z",
-    "durationMs": 226649,
+    "promoted": 0,
+    "failed": 12,
+    "finishedAt": "2026-12-31T15:42:13.849Z",
+    "durationMs": 25639,
     "queueAfter": {
       "total": 3345,
       "withWebsite": 2394,
-      "due": 880,
-      "retry": 646,
+      "due": 869,
+      "retry": 656,
       "cold": 761,
       "lowValue": 399,
       "qualified": 66,
       "needsWebsite": 951,
       "lanes": {
-        "event-likely": 1170,
-        "event-evidence": 254,
-        "exploratory": 749,
+        "event-likely": 1165,
+        "event-evidence": 257,
+        "exploratory": 751,
         "cold-sample": 761,
         "food-evidence": 12,
         "low-value": 399
@@ -518,46 +476,303 @@
     "overpassEndpoints": [
       {
         "endpoint": "https://overpass-api.de/api/interpreter",
-        "attempts": 4,
-        "successes": 4,
+        "attempts": 0,
+        "successes": 0,
         "failures": 0,
-        "lastStatus": "ok",
+        "lastStatus": null,
         "lastError": null,
-        "lastStartedAt": "2026-12-31T15:38:14.451Z",
-        "lastFinishedAt": "2026-12-31T15:38:14.601Z",
-        "lastLatencyMs": 150,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
         "cooldownUntil": 0,
         "consecutiveFailures": 0
       },
       {
         "endpoint": "https://overpass.private.coffee/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-12-31T15:37:43.864Z",
-        "lastFinishedAt": "2026-12-31T15:37:58.864Z",
-        "lastLatencyMs": 15000,
-        "cooldownUntil": 1798731508864,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       },
       {
         "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "attempts": 1,
+        "attempts": 0,
         "successes": 0,
-        "failures": 1,
-        "lastStatus": "failed",
-        "lastError": "The operation was aborted due to timeout",
-        "lastStartedAt": "2026-12-31T15:37:58.864Z",
-        "lastFinishedAt": "2026-12-31T15:38:13.866Z",
-        "lastLatencyMs": 15002,
-        "cooldownUntil": 1798731523866,
-        "consecutiveFailures": 1
+        "failures": 0,
+        "lastStatus": null,
+        "lastError": null,
+        "lastStartedAt": null,
+        "lastFinishedAt": null,
+        "lastLatencyMs": null,
+        "cooldownUntil": 0,
+        "consecutiveFailures": 0
       }
     ]
   },
   "runHistory": [
+    {
+      "startedAt": "2026-12-31T15:41:48.210Z",
+      "finishedAt": "2026-12-31T15:42:13.849Z",
+      "durationMs": 25639,
+      "discoveryMode": "bootstrap",
+      "probed": 12,
+      "promoted": 0,
+      "failed": 12,
+      "overpassRun": false,
+      "overpassEndpoints": [
+        {
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "attempts": 0,
+          "successes": 0,
+          "failures": 0,
+          "lastStatus": null,
+          "lastError": null,
+          "lastStartedAt": null,
+          "lastFinishedAt": null,
+          "lastLatencyMs": null,
+          "cooldownUntil": 0,
+          "consecutiveFailures": 0
+        },
+        {
+          "endpoint": "https://overpass.private.coffee/api/interpreter",
+          "attempts": 0,
+          "successes": 0,
+          "failures": 0,
+          "lastStatus": null,
+          "lastError": null,
+          "lastStartedAt": null,
+          "lastFinishedAt": null,
+          "lastLatencyMs": null,
+          "cooldownUntil": 0,
+          "consecutiveFailures": 0
+        },
+        {
+          "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "attempts": 0,
+          "successes": 0,
+          "failures": 0,
+          "lastStatus": null,
+          "lastError": null,
+          "lastStartedAt": null,
+          "lastFinishedAt": null,
+          "lastLatencyMs": null,
+          "cooldownUntil": 0,
+          "consecutiveFailures": 0
+        }
+      ],
+      "seededFromRegistry": 0,
+      "seededFromRegionalSweep": 0,
+      "seededFromAreaSweep": 0,
+      "focusAreas": [],
+      "discoveryCells": [],
+      "queueBefore": {
+        "total": 3345,
+        "withWebsite": 2394,
+        "due": 880,
+        "retry": 646,
+        "cold": 761,
+        "lowValue": 399,
+        "qualified": 66,
+        "needsWebsite": 951,
+        "lanes": {
+          "event-likely": 1170,
+          "event-evidence": 254,
+          "exploratory": 749,
+          "cold-sample": 761,
+          "food-evidence": 12,
+          "low-value": 399
+        }
+      },
+      "queueAfter": {
+        "total": 3345,
+        "withWebsite": 2394,
+        "due": 869,
+        "retry": 656,
+        "cold": 761,
+        "lowValue": 399,
+        "qualified": 66,
+        "needsWebsite": 951,
+        "lanes": {
+          "event-likely": 1165,
+          "event-evidence": 257,
+          "exploratory": 751,
+          "cold-sample": 761,
+          "food-evidence": 12,
+          "low-value": 399
+        }
+      },
+      "coldMigrated": 0,
+      "probeLaneCounts": {
+        "cold-sample": 1,
+        "event-likely": 10,
+        "low-value": 1
+      },
+      "probeLaneTargets": {
+        "event-likely": 27,
+        "event-evidence": 9,
+        "food-evidence": 4,
+        "exploratory": 6,
+        "low-value": 1,
+        "cold-sample": 1
+      },
+      "probeAreaCounts": {
+        "bostonia": 1,
+        "midway": 1,
+        "unmapped:chicago|osm|node|6291153865": 1,
+        "university-city-utc": 1,
+        "unmapped:chicago|osm|node|4525512613": 1,
+        "unmapped:chicago|osm|node|5443170934": 1,
+        "unmapped:chicago|osm|way|210321426": 1,
+        "unmapped:chicago|osm|node|6291738082": 1,
+        "unmapped:chicago|osm|node|1557244581": 1,
+        "unmapped:chicago|osm|node|2399641190": 1,
+        "unmapped:chicago|osm|node|6291781728": 1,
+        "unmapped:chicago|osm|node|6292012650": 1
+      },
+      "probeGroupCounts": {
+        "east-county": 1,
+        "central-west": 1,
+        "unmapped": 9,
+        "north-central": 1
+      },
+      "coverageEquity": {
+        "san-diego": {
+          "measured": 188,
+          "passing": 2,
+          "metroPassRate": 0.011,
+          "zeroEventAreas": 101,
+          "zeroEventRate": 0.537,
+          "groupPassRateSpread": 0.182,
+          "groupGapSpread": 68.1,
+          "equityScore": 24,
+          "groups": {
+            "south-bay": {
+              "group": "south-bay",
+              "areas": 29,
+              "passing": 0,
+              "zeroEventAreas": 24,
+              "passRate": 0,
+              "averageGapScore": 95.06896551724138,
+              "averageEvents": 0.6896551724137931,
+              "averageVenues": 0.1724137931034483,
+              "deficitScore": 96.55000000000001
+            },
+            "central-west": {
+              "group": "central-west",
+              "areas": 19,
+              "passing": 0,
+              "zeroEventAreas": 4,
+              "passRate": 0,
+              "averageGapScore": 66.52631578947368,
+              "averageEvents": 25.57894736842105,
+              "averageVenues": 5.7894736842105265,
+              "deficitScore": 80.38947368421053
+            },
+            "east-county": {
+              "group": "east-county",
+              "areas": 40,
+              "passing": 0,
+              "zeroEventAreas": 30,
+              "passRate": 0,
+              "averageGapScore": 92.55,
+              "averageEvents": 3.25,
+              "averageVenues": 0.8,
+              "deficitScore": 94.8925
+            },
+            "north-central": {
+              "group": "north-central",
+              "areas": 26,
+              "passing": 0,
+              "zeroEventAreas": 8,
+              "passRate": 0,
+              "averageGapScore": 78.65384615384616,
+              "averageEvents": 6.846153846153846,
+              "averageVenues": 1.3846153846153846,
+              "deficitScore": 85.60576923076924
+            },
+            "north-inland": {
+              "group": "north-inland",
+              "areas": 11,
+              "passing": 0,
+              "zeroEventAreas": 10,
+              "passRate": 0,
+              "averageGapScore": 95.54545454545455,
+              "averageEvents": 0.7272727272727273,
+              "averageVenues": 0.2727272727272727,
+              "deficitScore": 97.53181818181818
+            },
+            "north-county-coast": {
+              "group": "north-county-coast",
+              "areas": 12,
+              "passing": 0,
+              "zeroEventAreas": 3,
+              "passRate": 0,
+              "averageGapScore": 74.58333333333333,
+              "averageEvents": 12.333333333333334,
+              "averageVenues": 2.9166666666666665,
+              "deficitScore": 83.60416666666666
+            },
+            "uptown-midcity": {
+              "group": "uptown-midcity",
+              "areas": 18,
+              "passing": 0,
+              "zeroEventAreas": 6,
+              "passRate": 0,
+              "averageGapScore": 71.05555555555556,
+              "averageEvents": 25.22222222222222,
+              "averageVenues": 5.222222222222222,
+              "deficitScore": 83.20277777777777
+            },
+            "north-county-inland": {
+              "group": "north-county-inland",
+              "areas": 22,
+              "passing": 0,
+              "zeroEventAreas": 16,
+              "passRate": 0,
+              "averageGapScore": 92.13636363636364,
+              "averageEvents": 3.3181818181818183,
+              "averageVenues": 0.7727272727272727,
+              "deficitScore": 94.52045454545456
+            },
+            "central-core": {
+              "group": "central-core",
+              "areas": 11,
+              "passing": 2,
+              "zeroEventAreas": 0,
+              "passRate": 0.18181818181818182,
+              "averageGapScore": 27.454545454545453,
+              "averageEvents": 100.81818181818181,
+              "averageVenues": 19.818181818181817,
+              "deficitScore": 54.60909090909091
+            }
+          }
+        },
+        "chicago": {
+          "measured": 0,
+          "passing": 0,
+          "metroPassRate": 0,
+          "zeroEventAreas": 0,
+          "zeroEventRate": 0,
+          "groupPassRateSpread": 0,
+          "groupGapSpread": 0,
+          "equityScore": 35,
+          "groups": {}
+        }
+      },
+      "sourceDuplicatesAliased": 0,
+      "sourceReferencesRemapped": 0,
+      "sourceRevalidationsQueued": 0,
+      "sourceRevalidationsMissingCandidate": 0,
+      "sourceRevalidated": 0,
+      "sourceInvalidated": 0,
+      "sourceReplaced": 0
+    },
     {
       "startedAt": "2026-12-31T15:37:42.755Z",
       "finishedAt": "2026-12-31T15:41:29.404Z",
@@ -19449,261 +19664,6 @@
       "sourceRevalidated": 0,
       "sourceInvalidated": 0,
       "sourceReplaced": 0
-    },
-    {
-      "startedAt": "2026-12-25T01:40:51.795Z",
-      "finishedAt": "2026-12-25T01:41:10.842Z",
-      "durationMs": 19047,
-      "discoveryMode": "bootstrap",
-      "probed": 2,
-      "promoted": 0,
-      "failed": 2,
-      "overpassRun": true,
-      "overpassEndpoints": [
-        {
-          "endpoint": "https://overpass-api.de/api/interpreter",
-          "attempts": 1,
-          "successes": 0,
-          "failures": 1,
-          "lastStatus": "failed",
-          "lastError": "The operation was aborted due to timeout",
-          "lastStartedAt": "2026-12-25T01:40:51.865Z",
-          "lastFinishedAt": "2026-12-25T01:41:06.869Z",
-          "lastLatencyMs": 15004,
-          "cooldownUntil": 1798162896869,
-          "consecutiveFailures": 1
-        },
-        {
-          "endpoint": "https://overpass.private.coffee/api/interpreter",
-          "attempts": 1,
-          "successes": 0,
-          "failures": 1,
-          "lastStatus": "failed",
-          "lastError": "https://overpass.private.coffee/api/interpreter returned 504",
-          "lastStartedAt": "2026-12-25T01:41:06.869Z",
-          "lastFinishedAt": "2026-12-25T01:41:07.499Z",
-          "lastLatencyMs": 630,
-          "cooldownUntil": 1798162927499,
-          "consecutiveFailures": 1
-        },
-        {
-          "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-          "attempts": 1,
-          "successes": 0,
-          "failures": 1,
-          "lastStatus": "failed",
-          "lastError": "https://maps.mail.ru/osm/tools/overpass/api/interpreter returned 504",
-          "lastStartedAt": "2026-12-25T01:41:07.499Z",
-          "lastFinishedAt": "2026-12-25T01:41:08.602Z",
-          "lastLatencyMs": 1103,
-          "cooldownUntil": 1798162898602,
-          "consecutiveFailures": 1
-        }
-      ],
-      "seededFromRegistry": 0,
-      "seededFromRegionalSweep": 0,
-      "seededFromAreaSweep": 0,
-      "focusAreas": [
-        {
-          "regionId": "san-diego",
-          "id": "otay-ranch",
-          "name": "Otay Ranch",
-          "group": "south-bay",
-          "gapScore": 100,
-          "equityPriority": 202.9,
-          "status": "failed",
-          "error": "All Overpass endpoints failed: https://overpass-api.de/api/interpreter: TimeoutError The operation was aborted due to timeout | https://overpass.private.coffee/api/interpreter: HTTP 504 | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504"
-        }
-      ],
-      "discoveryCells": [],
-      "queueBefore": {
-        "total": 2329,
-        "withWebsite": 1335,
-        "due": 160,
-        "retry": 229,
-        "cold": 719,
-        "lowValue": 442,
-        "qualified": 25,
-        "needsWebsite": 994,
-        "lanes": {
-          "exploratory": 765,
-          "event-evidence": 260,
-          "event-likely": 131,
-          "cold-sample": 719,
-          "food-evidence": 12,
-          "low-value": 442
-        }
-      },
-      "queueAfter": {
-        "total": 2329,
-        "withWebsite": 1335,
-        "due": 159,
-        "retry": 229,
-        "cold": 720,
-        "lowValue": 441,
-        "qualified": 25,
-        "needsWebsite": 994,
-        "lanes": {
-          "exploratory": 765,
-          "event-evidence": 260,
-          "event-likely": 131,
-          "cold-sample": 720,
-          "food-evidence": 12,
-          "low-value": 441
-        }
-      },
-      "coldMigrated": 0,
-      "probeLaneCounts": {
-        "cold-sample": 1,
-        "low-value": 1
-      },
-      "probeLaneTargets": {
-        "event-likely": 27,
-        "event-evidence": 9,
-        "food-evidence": 4,
-        "exploratory": 6,
-        "low-value": 1,
-        "cold-sample": 1
-      },
-      "probeAreaCounts": {
-        "casa-de-oro": 1,
-        "cherokee-point": 1
-      },
-      "probeGroupCounts": {
-        "east-county": 1,
-        "uptown-midcity": 1
-      },
-      "coverageEquity": {
-        "san-diego": {
-          "measured": 188,
-          "passing": 2,
-          "metroPassRate": 0.011,
-          "zeroEventAreas": 101,
-          "zeroEventRate": 0.537,
-          "groupPassRateSpread": 0.182,
-          "groupGapSpread": 67.8,
-          "equityScore": 24,
-          "groups": {
-            "south-bay": {
-              "group": "south-bay",
-              "areas": 29,
-              "passing": 0,
-              "zeroEventAreas": 24,
-              "passRate": 0,
-              "averageGapScore": 95.06896551724138,
-              "averageEvents": 0.6896551724137931,
-              "averageVenues": 0.1724137931034483,
-              "deficitScore": 96.55000000000001
-            },
-            "central-west": {
-              "group": "central-west",
-              "areas": 19,
-              "passing": 0,
-              "zeroEventAreas": 4,
-              "passRate": 0,
-              "averageGapScore": 67.10526315789474,
-              "averageEvents": 28,
-              "averageVenues": 6.157894736842105,
-              "deficitScore": 80.59210526315789
-            },
-            "east-county": {
-              "group": "east-county",
-              "areas": 40,
-              "passing": 0,
-              "zeroEventAreas": 30,
-              "passRate": 0,
-              "averageGapScore": 92.625,
-              "averageEvents": 3.175,
-              "averageVenues": 0.725,
-              "deficitScore": 94.91874999999999
-            },
-            "north-central": {
-              "group": "north-central",
-              "areas": 26,
-              "passing": 0,
-              "zeroEventAreas": 8,
-              "passRate": 0,
-              "averageGapScore": 78.76923076923077,
-              "averageEvents": 6.5,
-              "averageVenues": 1.3461538461538463,
-              "deficitScore": 85.64615384615385
-            },
-            "north-inland": {
-              "group": "north-inland",
-              "areas": 11,
-              "passing": 0,
-              "zeroEventAreas": 10,
-              "passRate": 0,
-              "averageGapScore": 95.81818181818181,
-              "averageEvents": 0.5454545454545454,
-              "averageVenues": 0.18181818181818182,
-              "deficitScore": 97.62727272727273
-            },
-            "north-county-coast": {
-              "group": "north-county-coast",
-              "areas": 12,
-              "passing": 0,
-              "zeroEventAreas": 3,
-              "passRate": 0,
-              "averageGapScore": 75,
-              "averageEvents": 11.333333333333334,
-              "averageVenues": 2.75,
-              "deficitScore": 83.75
-            },
-            "uptown-midcity": {
-              "group": "uptown-midcity",
-              "areas": 18,
-              "passing": 0,
-              "zeroEventAreas": 6,
-              "passRate": 0,
-              "averageGapScore": 70.5,
-              "averageEvents": 36.94444444444444,
-              "averageVenues": 5.833333333333333,
-              "deficitScore": 83.00833333333333
-            },
-            "north-county-inland": {
-              "group": "north-county-inland",
-              "areas": 22,
-              "passing": 0,
-              "zeroEventAreas": 16,
-              "passRate": 0,
-              "averageGapScore": 92.13636363636364,
-              "averageEvents": 3.3181818181818183,
-              "averageVenues": 0.7727272727272727,
-              "deficitScore": 94.52045454545456
-            },
-            "central-core": {
-              "group": "central-core",
-              "areas": 11,
-              "passing": 2,
-              "zeroEventAreas": 0,
-              "passRate": 0.18181818181818182,
-              "averageGapScore": 28,
-              "averageEvents": 110.9090909090909,
-              "averageVenues": 21.727272727272727,
-              "deficitScore": 54.8
-            }
-          }
-        },
-        "chicago": {
-          "measured": 0,
-          "passing": 0,
-          "metroPassRate": 0,
-          "zeroEventAreas": 0,
-          "zeroEventRate": 0,
-          "groupPassRateSpread": 0,
-          "groupGapSpread": 0,
-          "equityScore": 35,
-          "groups": {}
-        }
-      },
-      "sourceDuplicatesAliased": 0,
-      "sourceReferencesRemapped": 0,
-      "sourceRevalidationsQueued": 0,
-      "sourceRevalidationsMissingCandidate": 0,
-      "sourceRevalidated": 0,
-      "sourceInvalidated": 0,
-      "sourceReplaced": 0
     }
   ],
   "lastOverpassRunAt": "2026-12-31T15:38:14.603Z",
@@ -19956,6 +19916,234 @@
     }
   },
   "recentProbeResults": [
+    {
+      "regionId": "chicago",
+      "key": "chicago|osm|node|6292012650",
+      "name": "Goldie’s Pub",
+      "category": "bar",
+      "website": "http://www.goldiespub.com/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:42:07.251Z",
+      "nextCheckAt": "2027-01-01T15:42:07.329Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "website-fetch-failed",
+        "detail": "fetch failed",
+        "statusCode": null
+      }
+    },
+    {
+      "regionId": "chicago",
+      "key": "chicago|osm|node|6291781728",
+      "name": "George Street Pub",
+      "category": "bar",
+      "website": "https://www.gspchicago.com/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:42:05.588Z",
+      "nextCheckAt": "2027-01-03T15:42:07.251Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "no-supported-calendar",
+        "detail": "Checked 4 pages on George Street Pub (event-likely)",
+        "statusCode": null
+      }
+    },
+    {
+      "regionId": "chicago",
+      "key": "chicago|osm|node|2399641190",
+      "name": "Gaslight",
+      "category": "bar",
+      "website": "https://gaslightbar.com/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:42:05.346Z",
+      "nextCheckAt": "2027-01-03T15:42:05.588Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "website-fetch-failed",
+        "detail": "HTTP 403",
+        "statusCode": 403
+      }
+    },
+    {
+      "regionId": "chicago",
+      "key": "chicago|osm|node|1557244581",
+      "name": "Gannon’s Pub",
+      "category": "bar",
+      "website": "https://www.gannonspub.com/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:42:04.057Z",
+      "nextCheckAt": "2027-01-03T15:42:05.346Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "no-supported-calendar",
+        "detail": "Checked 4 pages on Gannon’s Pub (event-likely)",
+        "statusCode": null
+      }
+    },
+    {
+      "regionId": "chicago",
+      "key": "chicago|osm|node|6291738082",
+      "name": "Galway Bay",
+      "category": "bar",
+      "website": "http://www.galwaybaypub.com/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:42:03.972Z",
+      "nextCheckAt": "2027-01-01T15:42:04.057Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "website-fetch-failed",
+        "detail": "fetch failed",
+        "statusCode": null
+      }
+    },
+    {
+      "regionId": "chicago",
+      "key": "chicago|osm|way|210321426",
+      "name": "Galway Arms",
+      "category": "bar",
+      "website": "https://www.galwayarms.com/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:42:01.041Z",
+      "nextCheckAt": "2027-01-03T15:42:03.972Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "no-supported-calendar",
+        "detail": "Checked 3 pages on Galway Arms (event-likely)",
+        "statusCode": null
+      }
+    },
+    {
+      "regionId": "chicago",
+      "key": "chicago|osm|node|5443170934",
+      "name": "Fremont",
+      "category": "bar",
+      "website": "https://fremontchicago.com/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:41:58.725Z",
+      "nextCheckAt": "2027-01-01T15:42:01.041Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "website-fetch-failed",
+        "detail": "fetch failed",
+        "statusCode": null
+      }
+    },
+    {
+      "regionId": "chicago",
+      "key": "chicago|osm|node|4525512613",
+      "name": "Frank’s Bar",
+      "category": "bar",
+      "website": "http://www.franksbarchicago.com/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:41:56.703Z",
+      "nextCheckAt": "2027-01-01T15:41:58.725Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "website-fetch-failed",
+        "detail": "HTTP 523",
+        "statusCode": 523
+      }
+    },
+    {
+      "regionId": "san-diego",
+      "key": "san-diego|osm|node|13971623076",
+      "name": "CAVA",
+      "category": "restaurant",
+      "website": "https://cava.com/locations/la-jolla-ca",
+      "status": "retry",
+      "probeLane": "low-value",
+      "attempts": 2,
+      "lastCheckedAt": "2026-12-31T15:41:56.442Z",
+      "nextCheckAt": "2027-01-14T15:41:56.703Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "website-fetch-failed",
+        "detail": "HTTP 403",
+        "statusCode": 403
+      }
+    },
+    {
+      "regionId": "chicago",
+      "key": "chicago|osm|node|6291153865",
+      "name": "Four Shadows",
+      "category": "bar",
+      "website": "https://fourshadows.net/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:41:53.671Z",
+      "nextCheckAt": "2027-01-03T15:41:56.442Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "no-supported-calendar",
+        "detail": "Checked 4 pages on Four Shadows (event-likely)",
+        "statusCode": null
+      }
+    },
+    {
+      "regionId": "san-diego",
+      "key": "san-diego|osm|way|275069243",
+      "name": "Rescue Rafter",
+      "category": "attraction",
+      "website": "https://seaworld.com/san-diego/rides/rescue-rafter/",
+      "status": "retry",
+      "probeLane": "event-likely",
+      "attempts": 1,
+      "lastCheckedAt": "2026-12-31T15:41:48.626Z",
+      "nextCheckAt": "2027-01-03T15:42:13.827Z",
+      "coldUntil": null,
+      "sourceId": null,
+      "lastResult": {
+        "reason": "no-supported-calendar",
+        "detail": "Checked 7 pages on Rescue Rafter (event-likely)",
+        "statusCode": null
+      }
+    },
+    {
+      "regionId": "san-diego",
+      "key": "san-diego|osm|way|995061659",
+      "name": "Cafe Bella",
+      "category": "cafe",
+      "website": "https://cafebellaob.com/",
+      "status": "cold",
+      "probeLane": "cold-sample",
+      "attempts": 2,
+      "lastCheckedAt": "2026-12-31T15:41:48.545Z",
+      "nextCheckAt": "2027-03-31T15:41:53.670Z",
+      "coldUntil": "2027-03-31T15:41:53.670Z",
+      "sourceId": null,
+      "lastResult": {
+        "reason": "no-supported-calendar",
+        "detail": "Checked 1 page on Cafe Bella (cold-sample)",
+        "statusCode": null
+      }
+    },
     {
       "regionId": "chicago",
       "key": "chicago|osm|node|2600420844",
@@ -20865,234 +21053,6 @@
       "lastResult": {
         "reason": "no-supported-calendar",
         "detail": "Checked 1 page on Starbucks (cold-sample)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "chicago",
-      "key": "chicago|osm|node|12232127242",
-      "name": "Bunny Ears Art House",
-      "category": "arts-centre",
-      "website": "https://www.bunnyearsart.com/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 1,
-      "lastCheckedAt": "2026-12-31T07:06:47.556Z",
-      "nextCheckAt": "2027-01-03T07:06:48.665Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "no-supported-calendar",
-        "detail": "Checked 3 pages on Bunny Ears Art House (event-likely)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "chicago",
-      "key": "chicago|osm|node|5458040762",
-      "name": "Broken Shaker Chicago",
-      "category": "bar",
-      "website": "https://freehandhotels.com/chicago/broken-shaker/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 1,
-      "lastCheckedAt": "2026-12-31T07:06:44.139Z",
-      "nextCheckAt": "2027-01-03T07:06:47.556Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "no-supported-calendar",
-        "detail": "Checked 6 pages on Broken Shaker Chicago (event-likely)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "chicago",
-      "key": "chicago|osm|node|6269118585",
-      "name": "Broken Barrel Bar",
-      "category": "bar",
-      "website": "https://www.brokenbarrelbar.com/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 1,
-      "lastCheckedAt": "2026-12-31T07:06:43.897Z",
-      "nextCheckAt": "2027-01-03T07:06:44.139Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "website-fetch-failed",
-        "detail": "HTTP 403",
-        "statusCode": 403
-      }
-    },
-    {
-      "regionId": "chicago",
-      "key": "chicago|osm|node|1724444319",
-      "name": "Brehon Pub",
-      "category": "pub",
-      "website": "https://www.brehonpub.com/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 1,
-      "lastCheckedAt": "2026-12-31T07:06:42.315Z",
-      "nextCheckAt": "2027-01-03T07:06:43.897Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "no-supported-calendar",
-        "detail": "Checked 4 pages on Brehon Pub (event-likely)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "chicago",
-      "key": "chicago|osm|node|6269036962",
-      "name": "Bounce Chicago",
-      "category": "bar",
-      "website": "https://www.bouncesportingclub.com/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 1,
-      "lastCheckedAt": "2026-12-31T07:06:41.942Z",
-      "nextCheckAt": "2027-01-01T07:06:42.315Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "website-fetch-failed",
-        "detail": "fetch failed",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "chicago",
-      "key": "chicago|osm|way|209464798",
-      "name": "Blue Light",
-      "category": "bar",
-      "website": "https://bluelightchicago.com/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 1,
-      "lastCheckedAt": "2026-12-31T07:06:41.233Z",
-      "nextCheckAt": "2027-01-03T07:06:41.942Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "no-supported-calendar",
-        "detail": "Checked 3 pages on Blue Light (event-likely)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "san-diego",
-      "key": "san-diego|osm|node|2797191970",
-      "name": "Explorer's Reef",
-      "category": "attraction",
-      "website": "https://seaworldparks.com/en/seaworld-sandiego/attractions/exhibits/explorers-reef/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 1,
-      "lastCheckedAt": "2026-12-31T07:06:40.815Z",
-      "nextCheckAt": "2027-01-03T07:06:56.963Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "no-supported-calendar",
-        "detail": "Checked 4 pages on Explorer's Reef (event-likely)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "san-diego",
-      "key": "san-diego|osm|node|9215079095",
-      "name": "Metl Bar Restaurant -Gaslamp",
-      "category": "restaurant",
-      "website": "https://metlsd.com/",
-      "status": "retry",
-      "probeLane": "food-evidence",
-      "attempts": 5,
-      "lastCheckedAt": "2026-12-31T07:06:40.751Z",
-      "nextCheckAt": "2027-01-30T07:06:41.232Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "website-fetch-failed",
-        "detail": "HTTP 403",
-        "statusCode": 403
-      }
-    },
-    {
-      "regionId": "chicago",
-      "key": "chicago|osm|way|210679155",
-      "name": "Blue Chicago",
-      "category": "bar",
-      "website": "https://www.bluechicago.com/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 1,
-      "lastCheckedAt": "2026-12-31T07:06:38.499Z",
-      "nextCheckAt": "2027-01-03T07:06:40.815Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "no-supported-calendar",
-        "detail": "Checked 4 pages on Blue Chicago (event-likely)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "san-diego",
-      "key": "san-diego|osm|way|31801263",
-      "name": "Starbucks",
-      "category": "cafe",
-      "website": "https://www.starbucks.com/store-locator/store/1027510/dairy-mart-i-5-2032-dairy-mart-road-san-diego-ca-921731841-us",
-      "status": "cold",
-      "probeLane": "cold-sample",
-      "attempts": 2,
-      "lastCheckedAt": "2026-12-31T07:06:37.727Z",
-      "nextCheckAt": "2027-03-31T07:06:40.751Z",
-      "coldUntil": "2027-03-31T07:06:40.751Z",
-      "sourceId": null,
-      "lastResult": {
-        "reason": "no-supported-calendar",
-        "detail": "Checked 1 page on Starbucks (cold-sample)",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "san-diego",
-      "key": "san-diego|osm|node|4427412311",
-      "name": "Youth Aquatic Center",
-      "category": "community-centre",
-      "website": "http://camping.sdicbsa.org/YAC/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 2,
-      "lastCheckedAt": "2026-12-31T07:06:37.317Z",
-      "nextCheckAt": "2027-01-02T07:06:37.727Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "website-fetch-failed",
-        "detail": "fetch failed",
-        "statusCode": null
-      }
-    },
-    {
-      "regionId": "san-diego",
-      "key": "san-diego|osm|node|14221008293",
-      "name": "Normal Heights Masonic Center",
-      "category": "events-venue",
-      "website": "https://nhmasoniccenter.com/",
-      "status": "retry",
-      "probeLane": "event-likely",
-      "attempts": 2,
-      "lastCheckedAt": "2026-12-31T07:06:37.316Z",
-      "nextCheckAt": "2027-01-07T07:06:38.499Z",
-      "coldUntil": null,
-      "sourceId": null,
-      "lastResult": {
-        "reason": "no-supported-calendar",
-        "detail": "Checked 3 pages on Normal Heights Masonic Center (event-likely)",
         "statusCode": null
       }
     }
